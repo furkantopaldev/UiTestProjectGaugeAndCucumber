@@ -1,0 +1,255 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="14" passed="14" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-11-24T17:15:44 TRT" name="Surefire suite" finished-at="2026-11-24T17:23:27 TRT" duration-ms="462186">
+    <groups>
+      <group name="cucumber">
+        <method signature="AbstractTestNGCucumberTests.runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:com.automationexercise.bdd.cucumber.CucumberRunner@1622f1b]" name="runScenario" class="io.cucumber.testng.AbstractTestNGCucumberTests"/>
+      </group> <!-- cucumber -->
+    </groups>
+    <test started-at="2026-11-24T17:15:44 TRT" name="Surefire test" finished-at="2026-11-24T17:23:27 TRT" duration-ms="462186">
+      <class name="com.automationexercise.bdd.cucumber.CucumberRunner">
+        <test-method is-config="true" signature="setUpClass(org.testng.ITestContext)[pri:0, instance:com.automationexercise.bdd.cucumber.CucumberRunner@1622f1b]" started-at="2026-11-24T17:15:44 TRT" name="setUpClass" finished-at="2026-11-24T17:15:45 TRT" duration-ms="674" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[org.testng.TestRunner@189e96af]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUpClass -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:com.automationexercise.bdd.cucumber.CucumberRunner@1622f1b]" started-at="2026-11-24T17:15:45 TRT" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-11-24T17:16:16 TRT" duration-ms="30407" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["AUTH-019 Oturumu kapatma"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Cikis (Logout)"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:com.automationexercise.bdd.cucumber.CucumberRunner@1622f1b]" started-at="2026-11-24T17:16:16 TRT" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-11-24T17:16:33 TRT" duration-ms="17827" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["AUTH-016 Bos alanlarla giris"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Giris (Login): bos alanlar"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:com.automationexercise.bdd.cucumber.CucumberRunner@1622f1b]" started-at="2026-11-24T17:16:33 TRT" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-11-24T17:17:08 TRT" duration-ms="34262" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["AUTH-017 Bos alanlarla giris"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Giris (Login): bos alanlar"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:com.automationexercise.bdd.cucumber.CucumberRunner@1622f1b]" started-at="2026-11-24T17:17:08 TRT" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-11-24T17:17:39 TRT" duration-ms="30913" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["AUTH-018 Bos alanlarla giris"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Giris (Login): bos alanlar"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:com.automationexercise.bdd.cucumber.CucumberRunner@1622f1b]" started-at="2026-11-24T17:17:39 TRT" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-11-24T17:18:07 TRT" duration-ms="28814" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["AUTH-013 Dogru e-posta ve sifre ile giris"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Giris (Login)"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:com.automationexercise.bdd.cucumber.CucumberRunner@1622f1b]" started-at="2026-11-24T17:18:07 TRT" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-11-24T17:19:00 TRT" duration-ms="52653" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["AUTH-014 Kayitli e-posta, yanlis sifre"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Giris (Login)"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:com.automationexercise.bdd.cucumber.CucumberRunner@1622f1b]" started-at="2026-11-24T17:19:00 TRT" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-11-24T17:19:20 TRT" duration-ms="19817" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["AUTH-015 Kayitsiz e-posta ile giris"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Giris (Login)"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:com.automationexercise.bdd.cucumber.CucumberRunner@1622f1b]" started-at="2026-11-24T17:19:20 TRT" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-11-24T17:19:54 TRT" duration-ms="34552" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["AUTH-001 Yeni kullanici ile basarili kayit"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Kayit (Register)"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:com.automationexercise.bdd.cucumber.CucumberRunner@1622f1b]" started-at="2026-11-24T17:19:54 TRT" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-11-24T17:20:54 TRT" duration-ms="59506" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["AUTH-002 Kayitli e-posta ile tekrar kayit"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Kayit (Register)"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:com.automationexercise.bdd.cucumber.CucumberRunner@1622f1b]" started-at="2026-11-24T17:20:54 TRT" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-11-24T17:21:18 TRT" duration-ms="23831" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["PROD-003 Var olan urunu arama, buyuk ve kucuk harf"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Urunler (Products): arama ve harf buyuklugu"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:com.automationexercise.bdd.cucumber.CucumberRunner@1622f1b]" started-at="2026-11-24T17:21:18 TRT" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-11-24T17:21:48 TRT" duration-ms="29885" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["PROD-004 Var olan urunu arama, buyuk ve kucuk harf"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Urunler (Products): arama ve harf buyuklugu"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:com.automationexercise.bdd.cucumber.CucumberRunner@1622f1b]" started-at="2026-11-24T17:21:48 TRT" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-11-24T17:22:38 TRT" duration-ms="50030" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["PROD-004 Var olan urunu arama, buyuk ve kucuk harf"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Urunler (Products): arama ve harf buyuklugu"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:com.automationexercise.bdd.cucumber.CucumberRunner@1622f1b]" started-at="2026-11-24T17:22:38 TRT" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-11-24T17:23:21 TRT" duration-ms="43627" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["PROD-001 Tum urunlerin goruntulenmesi"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Urunler (Products)"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:com.automationexercise.bdd.cucumber.CucumberRunner@1622f1b]" started-at="2026-11-24T17:23:21 TRT" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-11-24T17:23:27 TRT" duration-ms="5272" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["PROD-006 Var olmayan urun arama"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Urunler (Products)"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method is-config="true" signature="tearDownClass()[pri:0, instance:com.automationexercise.bdd.cucumber.CucumberRunner@1622f1b]" started-at="2026-11-24T17:23:27 TRT" name="tearDownClass" finished-at="2026-11-24T17:23:27 TRT" duration-ms="28" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDownClass -->
+      </class> <!-- com.automationexercise.bdd.cucumber.CucumberRunner -->
+    </test> <!-- Surefire test -->
+  </suite> <!-- Surefire suite -->
+</testng-results>

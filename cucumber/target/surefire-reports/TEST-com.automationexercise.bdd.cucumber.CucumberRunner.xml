@@ -1,0 +1,274 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report-3.0.xsd" version="3.0" name="com.automationexercise.bdd.cucumber.CucumberRunner" time="462.674" tests="14" errors="0" skipped="0" failures="0">
+  <properties>
+    <property name="java.specification.version" value="17"/>
+    <property name="sun.cpu.isalist" value="amd64"/>
+    <property name="sun.jnu.encoding" value="Cp1254"/>
+    <property name="java.class.path" value="C:\Users\furkan.topal\Desktop\ButunProjeler\3.2Hafta_Butun_Test_Senaryolari\cucumber\target\test-classes;C:\Users\furkan.topal\Desktop\ButunProjeler\3.2Hafta_Butun_Test_Senaryolari\cucumber\target\classes;C:\Users\furkan.topal\.m2\repository\org\seleniumhq\selenium\selenium-java\4.25.0\selenium-java-4.25.0.jar;C:\Users\furkan.topal\.m2\repository\org\seleniumhq\selenium\selenium-api\4.25.0\selenium-api-4.25.0.jar;C:\Users\furkan.topal\.m2\repository\org\jspecify\jspecify\1.0.0\jspecify-1.0.0.jar;C:\Users\furkan.topal\.m2\repository\org\seleniumhq\selenium\selenium-chrome-driver\4.25.0\selenium-chrome-driver-4.25.0.jar;C:\Users\furkan.topal\.m2\repository\com\google\auto\service\auto-service-annotations\1.1.1\auto-service-annotations-1.1.1.jar;C:\Users\furkan.topal\.m2\repository\org\seleniumhq\selenium\selenium-chromium-driver\4.25.0\selenium-chromium-driver-4.25.0.jar;C:\Users\furkan.topal\.m2\repository\org\seleniumhq\selenium\selenium-json\4.25.0\selenium-json-4.25.0.jar;C:\Users\furkan.topal\.m2\repository\org\seleniumhq\selenium\selenium-manager\4.25.0\selenium-manager-4.25.0.jar;C:\Users\furkan.topal\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v127\4.25.0\selenium-devtools-v127-4.25.0.jar;C:\Users\furkan.topal\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v128\4.25.0\selenium-devtools-v128-4.25.0.jar;C:\Users\furkan.topal\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v129\4.25.0\selenium-devtools-v129-4.25.0.jar;C:\Users\furkan.topal\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v85\4.25.0\selenium-devtools-v85-4.25.0.jar;C:\Users\furkan.topal\.m2\repository\org\seleniumhq\selenium\selenium-edge-driver\4.25.0\selenium-edge-driver-4.25.0.jar;C:\Users\furkan.topal\.m2\repository\org\seleniumhq\selenium\selenium-firefox-driver\4.25.0\selenium-firefox-driver-4.25.0.jar;C:\Users\furkan.topal\.m2\repository\org\seleniumhq\selenium\selenium-http\4.25.0\selenium-http-4.25.0.jar;C:\Users\furkan.topal\.m2\repository\dev\failsafe\failsafe\3.3.2\failsafe-3.3.2.jar;C:\Users\furkan.topal\.m2\repository\org\seleniumhq\selenium\selenium-ie-driver\4.25.0\selenium-ie-driver-4.25.0.jar;C:\Users\furkan.topal\.m2\repository\org\seleniumhq\selenium\selenium-remote-driver\4.25.0\selenium-remote-driver-4.25.0.jar;C:\Users\furkan.topal\.m2\repository\com\google\guava\guava\33.3.0-jre\guava-33.3.0-jre.jar;C:\Users\furkan.topal\.m2\repository\com\google\guava\failureaccess\1.0.2\failureaccess-1.0.2.jar;C:\Users\furkan.topal\.m2\repository\com\google\guava\listenablefuture\9999.0-empty-to-avoid-conflict-with-guava\listenablefuture-9999.0-empty-to-avoid-conflict-with-guava.jar;C:\Users\furkan.topal\.m2\repository\com\google\code\findbugs\jsr305\3.0.2\jsr305-3.0.2.jar;C:\Users\furkan.topal\.m2\repository\org\checkerframework\checker-qual\3.43.0\checker-qual-3.43.0.jar;C:\Users\furkan.topal\.m2\repository\com\google\errorprone\error_prone_annotations\2.28.0\error_prone_annotations-2.28.0.jar;C:\Users\furkan.topal\.m2\repository\com\google\j2objc\j2objc-annotations\3.0.0\j2objc-annotations-3.0.0.jar;C:\Users\furkan.topal\.m2\repository\io\opentelemetry\semconv\opentelemetry-semconv\1.25.0-alpha\opentelemetry-semconv-1.25.0-alpha.jar;C:\Users\furkan.topal\.m2\repository\io\opentelemetry\opentelemetry-api\1.42.1\opentelemetry-api-1.42.1.jar;C:\Users\furkan.topal\.m2\repository\io\opentelemetry\opentelemetry-context\1.42.1\opentelemetry-context-1.42.1.jar;C:\Users\furkan.topal\.m2\repository\io\opentelemetry\opentelemetry-exporter-logging\1.42.1\opentelemetry-exporter-logging-1.42.1.jar;C:\Users\furkan.topal\.m2\repository\io\opentelemetry\opentelemetry-sdk-common\1.42.1\opentelemetry-sdk-common-1.42.1.jar;C:\Users\furkan.topal\.m2\repository\io\opentelemetry\opentelemetry-sdk-extension-autoconfigure-spi\1.42.1\opentelemetry-sdk-extension-autoconfigure-spi-1.42.1.jar;C:\Users\furkan.topal\.m2\repository\io\opentelemetry\opentelemetry-sdk-extension-autoconfigure\1.42.1\opentelemetry-sdk-extension-autoconfigure-1.42.1.jar;C:\Users\furkan.topal\.m2\repository\io\opentelemetry\opentelemetry-api-incubator\1.42.1-alpha\opentelemetry-api-incubator-1.42.1-alpha.jar;C:\Users\furkan.topal\.m2\repository\io\opentelemetry\opentelemetry-sdk-trace\1.42.1\opentelemetry-sdk-trace-1.42.1.jar;C:\Users\furkan.topal\.m2\repository\io\opentelemetry\opentelemetry-sdk\1.42.1\opentelemetry-sdk-1.42.1.jar;C:\Users\furkan.topal\.m2\repository\io\opentelemetry\opentelemetry-sdk-metrics\1.42.1\opentelemetry-sdk-metrics-1.42.1.jar;C:\Users\furkan.topal\.m2\repository\io\opentelemetry\opentelemetry-sdk-logs\1.42.1\opentelemetry-sdk-logs-1.42.1.jar;C:\Users\furkan.topal\.m2\repository\net\bytebuddy\byte-buddy\1.15.1\byte-buddy-1.15.1.jar;C:\Users\furkan.topal\.m2\repository\org\seleniumhq\selenium\selenium-os\4.25.0\selenium-os-4.25.0.jar;C:\Users\furkan.topal\.m2\repository\org\apache\commons\commons-exec\1.4.0\commons-exec-1.4.0.jar;C:\Users\furkan.topal\.m2\repository\org\seleniumhq\selenium\selenium-safari-driver\4.25.0\selenium-safari-driver-4.25.0.jar;C:\Users\furkan.topal\.m2\repository\org\seleniumhq\selenium\selenium-support\4.25.0\selenium-support-4.25.0.jar;C:\Users\furkan.topal\.m2\repository\org\testng\testng\7.10.2\testng-7.10.2.jar;C:\Users\furkan.topal\.m2\repository\org\slf4j\slf4j-api\1.7.36\slf4j-api-1.7.36.jar;C:\Users\furkan.topal\.m2\repository\com\beust\jcommander\1.82\jcommander-1.82.jar;C:\Users\furkan.topal\.m2\repository\org\webjars\jquery\3.7.1\jquery-3.7.1.jar;C:\Users\furkan.topal\.m2\repository\io\cucumber\cucumber-java\7.34.3\cucumber-java-7.34.3.jar;C:\Users\furkan.topal\.m2\repository\io\cucumber\cucumber-core\7.34.3\cucumber-core-7.34.3.jar;C:\Users\furkan.topal\.m2\repository\io\cucumber\cucumber-gherkin\7.34.3\cucumber-gherkin-7.34.3.jar;C:\Users\furkan.topal\.m2\repository\io\cucumber\cucumber-gherkin-messages\7.34.3\cucumber-gherkin-messages-7.34.3.jar;C:\Users\furkan.topal\.m2\repository\io\cucumber\gherkin\36.1.0\gherkin-36.1.0.jar;C:\Users\furkan.topal\.m2\repository\io\cucumber\messages\30.1.0\messages-30.1.0.jar;C:\Users\furkan.topal\.m2\repository\io\cucumber\messages-ndjson\0.3.2\messages-ndjson-0.3.2.jar;C:\Users\furkan.topal\.m2\repository\io\cucumber\pretty-formatter\2.4.1\pretty-formatter-2.4.1.jar;C:\Users\furkan.topal\.m2\repository\io\cucumber\query\14.7.0\query-14.7.0.jar;C:\Users\furkan.topal\.m2\repository\io\cucumber\teamcity-formatter\0.2.0\teamcity-formatter-0.2.0.jar;C:\Users\furkan.topal\.m2\repository\io\cucumber\testng-xml-formatter\0.7.0\testng-xml-formatter-0.7.0.jar;C:\Users\furkan.topal\.m2\repository\io\cucumber\usage-formatter\0.1.0\usage-formatter-0.1.0.jar;C:\Users\furkan.topal\.m2\repository\io\cucumber\tag-expressions\8.1.0\tag-expressions-8.1.0.jar;C:\Users\furkan.topal\.m2\repository\io\cucumber\cucumber-expressions\18.1.0\cucumber-expressions-18.1.0.jar;C:\Users\furkan.topal\.m2\repository\io\cucumber\cucumber-json-formatter\0.3.2\cucumber-json-formatter-0.3.2.jar;C:\Users\furkan.topal\.m2\repository\io\cucumber\datatable\7.34.3\datatable-7.34.3.jar;C:\Users\furkan.topal\.m2\repository\io\cucumber\cucumber-plugin\7.34.3\cucumber-plugin-7.34.3.jar;C:\Users\furkan.topal\.m2\repository\io\cucumber\docstring\7.34.3\docstring-7.34.3.jar;C:\Users\furkan.topal\.m2\repository\io\cucumber\html-formatter\22.3.0\html-formatter-22.3.0.jar;C:\Users\furkan.topal\.m2\repository\io\cucumber\junit-xml-formatter\0.11.0\junit-xml-formatter-0.11.0.jar;C:\Users\furkan.topal\.m2\repository\io\cucumber\ci-environment\12.0.0\ci-environment-12.0.0.jar;C:\Users\furkan.topal\.m2\repository\org\apiguardian\apiguardian-api\1.1.2\apiguardian-api-1.1.2.jar;C:\Users\furkan.topal\.m2\repository\io\cucumber\cucumber-testng\7.34.3\cucumber-testng-7.34.3.jar;"/>
+    <property name="java.vm.vendor" value="Oracle Corporation"/>
+    <property name="sun.arch.data.model" value="64"/>
+    <property name="user.variant" value=""/>
+    <property name="java.vendor.url" value="https://java.oracle.com/"/>
+    <property name="user.timezone" value="Europe/Istanbul"/>
+    <property name="os.name" value="Windows 11"/>
+    <property name="java.vm.specification.version" value="17"/>
+    <property name="sun.java.launcher" value="SUN_STANDARD"/>
+    <property name="user.country" value="TR"/>
+    <property name="sun.boot.library.path" value="C:\Program Files\Java\jdk-17\bin"/>
+    <property name="sun.java.command" value="C:\Users\furkan.topal\AppData\Local\Temp\surefire17161220951869352014\surefirebooter-20261124171544206_3.jar C:\Users\furkan.topal\AppData\Local\Temp\surefire17161220951869352014 2026-11-24T17-15-44_047-jvmRun1 surefire-20261124171544206_1tmp surefire_0-20261124171544206_2tmp"/>
+    <property name="jdk.debug" value="release"/>
+    <property name="surefire.test.class.path" value="C:\Users\furkan.topal\Desktop\ButunProjeler\3.2Hafta_Butun_Test_Senaryolari\cucumber\target\test-classes;C:\Users\furkan.topal\Desktop\ButunProjeler\3.2Hafta_Butun_Test_Senaryolari\cucumber\target\classes;C:\Users\furkan.topal\.m2\repository\org\seleniumhq\selenium\selenium-java\4.25.0\selenium-java-4.25.0.jar;C:\Users\furkan.topal\.m2\repository\org\seleniumhq\selenium\selenium-api\4.25.0\selenium-api-4.25.0.jar;C:\Users\furkan.topal\.m2\repository\org\jspecify\jspecify\1.0.0\jspecify-1.0.0.jar;C:\Users\furkan.topal\.m2\repository\org\seleniumhq\selenium\selenium-chrome-driver\4.25.0\selenium-chrome-driver-4.25.0.jar;C:\Users\furkan.topal\.m2\repository\com\google\auto\service\auto-service-annotations\1.1.1\auto-service-annotations-1.1.1.jar;C:\Users\furkan.topal\.m2\repository\org\seleniumhq\selenium\selenium-chromium-driver\4.25.0\selenium-chromium-driver-4.25.0.jar;C:\Users\furkan.topal\.m2\repository\org\seleniumhq\selenium\selenium-json\4.25.0\selenium-json-4.25.0.jar;C:\Users\furkan.topal\.m2\repository\org\seleniumhq\selenium\selenium-manager\4.25.0\selenium-manager-4.25.0.jar;C:\Users\furkan.topal\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v127\4.25.0\selenium-devtools-v127-4.25.0.jar;C:\Users\furkan.topal\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v128\4.25.0\selenium-devtools-v128-4.25.0.jar;C:\Users\furkan.topal\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v129\4.25.0\selenium-devtools-v129-4.25.0.jar;C:\Users\furkan.topal\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v85\4.25.0\selenium-devtools-v85-4.25.0.jar;C:\Users\furkan.topal\.m2\repository\org\seleniumhq\selenium\selenium-edge-driver\4.25.0\selenium-edge-driver-4.25.0.jar;C:\Users\furkan.topal\.m2\repository\org\seleniumhq\selenium\selenium-firefox-driver\4.25.0\selenium-firefox-driver-4.25.0.jar;C:\Users\furkan.topal\.m2\repository\org\seleniumhq\selenium\selenium-http\4.25.0\selenium-http-4.25.0.jar;C:\Users\furkan.topal\.m2\repository\dev\failsafe\failsafe\3.3.2\failsafe-3.3.2.jar;C:\Users\furkan.topal\.m2\repository\org\seleniumhq\selenium\selenium-ie-driver\4.25.0\selenium-ie-driver-4.25.0.jar;C:\Users\furkan.topal\.m2\repository\org\seleniumhq\selenium\selenium-remote-driver\4.25.0\selenium-remote-driver-4.25.0.jar;C:\Users\furkan.topal\.m2\repository\com\google\guava\guava\33.3.0-jre\guava-33.3.0-jre.jar;C:\Users\furkan.topal\.m2\repository\com\google\guava\failureaccess\1.0.2\failureaccess-1.0.2.jar;C:\Users\furkan.topal\.m2\repository\com\google\guava\listenablefuture\9999.0-empty-to-avoid-conflict-with-guava\listenablefuture-9999.0-empty-to-avoid-conflict-with-guava.jar;C:\Users\furkan.topal\.m2\repository\com\google\code\findbugs\jsr305\3.0.2\jsr305-3.0.2.jar;C:\Users\furkan.topal\.m2\repository\org\checkerframework\checker-qual\3.43.0\checker-qual-3.43.0.jar;C:\Users\furkan.topal\.m2\repository\com\google\errorprone\error_prone_annotations\2.28.0\error_prone_annotations-2.28.0.jar;C:\Users\furkan.topal\.m2\repository\com\google\j2objc\j2objc-annotations\3.0.0\j2objc-annotations-3.0.0.jar;C:\Users\furkan.topal\.m2\repository\io\opentelemetry\semconv\opentelemetry-semconv\1.25.0-alpha\opentelemetry-semconv-1.25.0-alpha.jar;C:\Users\furkan.topal\.m2\repository\io\opentelemetry\opentelemetry-api\1.42.1\opentelemetry-api-1.42.1.jar;C:\Users\furkan.topal\.m2\repository\io\opentelemetry\opentelemetry-context\1.42.1\opentelemetry-context-1.42.1.jar;C:\Users\furkan.topal\.m2\repository\io\opentelemetry\opentelemetry-exporter-logging\1.42.1\opentelemetry-exporter-logging-1.42.1.jar;C:\Users\furkan.topal\.m2\repository\io\opentelemetry\opentelemetry-sdk-common\1.42.1\opentelemetry-sdk-common-1.42.1.jar;C:\Users\furkan.topal\.m2\repository\io\opentelemetry\opentelemetry-sdk-extension-autoconfigure-spi\1.42.1\opentelemetry-sdk-extension-autoconfigure-spi-1.42.1.jar;C:\Users\furkan.topal\.m2\repository\io\opentelemetry\opentelemetry-sdk-extension-autoconfigure\1.42.1\opentelemetry-sdk-extension-autoconfigure-1.42.1.jar;C:\Users\furkan.topal\.m2\repository\io\opentelemetry\opentelemetry-api-incubator\1.42.1-alpha\opentelemetry-api-incubator-1.42.1-alpha.jar;C:\Users\furkan.topal\.m2\repository\io\opentelemetry\opentelemetry-sdk-trace\1.42.1\opentelemetry-sdk-trace-1.42.1.jar;C:\Users\furkan.topal\.m2\repository\io\opentelemetry\opentelemetry-sdk\1.42.1\opentelemetry-sdk-1.42.1.jar;C:\Users\furkan.topal\.m2\repository\io\opentelemetry\opentelemetry-sdk-metrics\1.42.1\opentelemetry-sdk-metrics-1.42.1.jar;C:\Users\furkan.topal\.m2\repository\io\opentelemetry\opentelemetry-sdk-logs\1.42.1\opentelemetry-sdk-logs-1.42.1.jar;C:\Users\furkan.topal\.m2\repository\net\bytebuddy\byte-buddy\1.15.1\byte-buddy-1.15.1.jar;C:\Users\furkan.topal\.m2\repository\org\seleniumhq\selenium\selenium-os\4.25.0\selenium-os-4.25.0.jar;C:\Users\furkan.topal\.m2\repository\org\apache\commons\commons-exec\1.4.0\commons-exec-1.4.0.jar;C:\Users\furkan.topal\.m2\repository\org\seleniumhq\selenium\selenium-safari-driver\4.25.0\selenium-safari-driver-4.25.0.jar;C:\Users\furkan.topal\.m2\repository\org\seleniumhq\selenium\selenium-support\4.25.0\selenium-support-4.25.0.jar;C:\Users\furkan.topal\.m2\repository\org\testng\testng\7.10.2\testng-7.10.2.jar;C:\Users\furkan.topal\.m2\repository\org\slf4j\slf4j-api\1.7.36\slf4j-api-1.7.36.jar;C:\Users\furkan.topal\.m2\repository\com\beust\jcommander\1.82\jcommander-1.82.jar;C:\Users\furkan.topal\.m2\repository\org\webjars\jquery\3.7.1\jquery-3.7.1.jar;C:\Users\furkan.topal\.m2\repository\io\cucumber\cucumber-java\7.34.3\cucumber-java-7.34.3.jar;C:\Users\furkan.topal\.m2\repository\io\cucumber\cucumber-core\7.34.3\cucumber-core-7.34.3.jar;C:\Users\furkan.topal\.m2\repository\io\cucumber\cucumber-gherkin\7.34.3\cucumber-gherkin-7.34.3.jar;C:\Users\furkan.topal\.m2\repository\io\cucumber\cucumber-gherkin-messages\7.34.3\cucumber-gherkin-messages-7.34.3.jar;C:\Users\furkan.topal\.m2\repository\io\cucumber\gherkin\36.1.0\gherkin-36.1.0.jar;C:\Users\furkan.topal\.m2\repository\io\cucumber\messages\30.1.0\messages-30.1.0.jar;C:\Users\furkan.topal\.m2\repository\io\cucumber\messages-ndjson\0.3.2\messages-ndjson-0.3.2.jar;C:\Users\furkan.topal\.m2\repository\io\cucumber\pretty-formatter\2.4.1\pretty-formatter-2.4.1.jar;C:\Users\furkan.topal\.m2\repository\io\cucumber\query\14.7.0\query-14.7.0.jar;C:\Users\furkan.topal\.m2\repository\io\cucumber\teamcity-formatter\0.2.0\teamcity-formatter-0.2.0.jar;C:\Users\furkan.topal\.m2\repository\io\cucumber\testng-xml-formatter\0.7.0\testng-xml-formatter-0.7.0.jar;C:\Users\furkan.topal\.m2\repository\io\cucumber\usage-formatter\0.1.0\usage-formatter-0.1.0.jar;C:\Users\furkan.topal\.m2\repository\io\cucumber\tag-expressions\8.1.0\tag-expressions-8.1.0.jar;C:\Users\furkan.topal\.m2\repository\io\cucumber\cucumber-expressions\18.1.0\cucumber-expressions-18.1.0.jar;C:\Users\furkan.topal\.m2\repository\io\cucumber\cucumber-json-formatter\0.3.2\cucumber-json-formatter-0.3.2.jar;C:\Users\furkan.topal\.m2\repository\io\cucumber\datatable\7.34.3\datatable-7.34.3.jar;C:\Users\furkan.topal\.m2\repository\io\cucumber\cucumber-plugin\7.34.3\cucumber-plugin-7.34.3.jar;C:\Users\furkan.topal\.m2\repository\io\cucumber\docstring\7.34.3\docstring-7.34.3.jar;C:\Users\furkan.topal\.m2\repository\io\cucumber\html-formatter\22.3.0\html-formatter-22.3.0.jar;C:\Users\furkan.topal\.m2\repository\io\cucumber\junit-xml-formatter\0.11.0\junit-xml-formatter-0.11.0.jar;C:\Users\furkan.topal\.m2\repository\io\cucumber\ci-environment\12.0.0\ci-environment-12.0.0.jar;C:\Users\furkan.topal\.m2\repository\org\apiguardian\apiguardian-api\1.1.2\apiguardian-api-1.1.2.jar;C:\Users\furkan.topal\.m2\repository\io\cucumber\cucumber-testng\7.34.3\cucumber-testng-7.34.3.jar;"/>
+    <property name="sun.cpu.endian" value="little"/>
+    <property name="user.home" value="C:\Users\furkan.topal"/>
+    <property name="user.language" value="tr"/>
+    <property name="java.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.version.date" value="2024-07-16"/>
+    <property name="java.home" value="C:\Program Files\Java\jdk-17"/>
+    <property name="file.separator" value="\"/>
+    <property name="basedir" value="C:\Users\furkan.topal\Desktop\ButunProjeler\3.2Hafta_Butun_Test_Senaryolari\cucumber"/>
+    <property name="java.vm.compressedOopsMode" value="Zero based"/>
+    <property name="line.separator" value="&#10;"/>
+    <property name="java.vm.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.specification.name" value="Java Platform API Specification"/>
+    <property name="surefire.real.class.path" value="C:\Users\furkan.topal\AppData\Local\Temp\surefire17161220951869352014\surefirebooter-20261124171544206_3.jar"/>
+    <property name="user.script" value=""/>
+    <property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers"/>
+    <property name="java.runtime.version" value="17.0.12+8-LTS-286"/>
+    <property name="user.name" value="furkan.topal"/>
+    <property name="path.separator" value=";"/>
+    <property name="os.version" value="10.0"/>
+    <property name="java.runtime.name" value="Java(TM) SE Runtime Environment"/>
+    <property name="file.encoding" value="Cp1254"/>
+    <property name="java.vm.name" value="Java HotSpot(TM) 64-Bit Server VM"/>
+    <property name="localRepository" value="C:\Users\furkan.topal\.m2\repository"/>
+    <property name="java.vendor.url.bug" value="https://bugreport.java.com/bugreport/"/>
+    <property name="java.io.tmpdir" value="C:\Users\FURKAN~1.TOP\AppData\Local\Temp\"/>
+    <property name="java.version" value="17.0.12"/>
+    <property name="user.dir" value="C:\Users\furkan.topal\Desktop\ButunProjeler\3.2Hafta_Butun_Test_Senaryolari\cucumber"/>
+    <property name="os.arch" value="amd64"/>
+    <property name="java.vm.specification.name" value="Java Virtual Machine Specification"/>
+    <property name="sun.os.patch.level" value=""/>
+    <property name="native.encoding" value="Cp1254"/>
+    <property name="java.library.path" value="C:\Program Files\Java\jdk-17\bin;C:\windows\Sun\Java\bin;C:\windows\system32;C:\windows;C:\Program Files\Common Files\Oracle\Java\javapath;C:\Program Files (x86)\Common Files\Oracle\Java\java8path;C:\Program Files (x86)\Common Files\Oracle\Java\javapath;C:\windows\system32;C:\windows;C:\windows\System32\Wbem;C:\windows\System32\WindowsPowerShell\v1.0\;C:\windows\System32\OpenSSH\;C:\Program Files\dotnet\;C:\Program Files\nodejs\;C:\Program Files\Git\cmd;C:\Users\furkan.topal\AppData\Local\Microsoft\WindowsApps;C:\Users\furkan.topal\AppData\Local\Programs\Microsoft VS Code\bin;C:\Users\furkan.topal\AppData\Local\GitHubCopilotCLI\;C:\Users\furkan.topal\AppData\Local\Programs\Microsoft VS Code\bin\copilot-shim;C:\Users\furkan.topal\.dotnet\tools;C:\Users\furkan.topal\AppData\Roaming\npm;C:\Users\furkan.topal\Downloads\apache-maven-3.10.0-bin\apache-maven-3.10.0\bin;;."/>
+    <property name="java.vm.info" value="mixed mode, sharing"/>
+    <property name="java.vendor" value="Oracle Corporation"/>
+    <property name="java.vm.version" value="17.0.12+8-LTS-286"/>
+    <property name="sun.io.unicode.encoding" value="UnicodeLittle"/>
+    <property name="java.class.version" value="61.0"/>
+  </properties>
+  <testcase name="runScenario[&quot;AUTH-019 Oturumu kapatma&quot;, &quot;Cikis (Logout)&quot;](1)" classname="com.automationexercise.bdd.cucumber.CucumberRunner" time="30.42">
+    <system-out><![CDATA[
+@kimlik-dogrulama @cikis @pozitif @kritik @AUTH-019
+&amp#27;[1mScenario:&amp#27;[22m AUTH-019 Oturumu kapatma                                 &amp#27;[90m# src/test/resources/features/01-kimlik-dogrulama/cikis.feature:6&amp#27;[39m
+  &amp#27;[32mâœ”&amp#27;[39m &amp#27;[32m&amp#27;[1mGiven &amp#27;[22mSistemde kayitli bir kullanici vardir ve giris yapmistir&amp#27;[39m &amp#27;[90m# com.automationexercise.bdd.cucumber.CucumberSteps.adim21()&amp#27;[39m
+  &amp#27;[32mâœ”&amp#27;[39m &amp#27;[32m&amp#27;[1mWhen &amp#27;[22mKullanici oturumu kapatir&amp#27;[39m                                 &amp#27;[90m# com.automationexercise.bdd.cucumber.CucumberSteps.adim22()&amp#27;[39m
+  &amp#27;[32mâœ”&amp#27;[39m &amp#27;[32m&amp#27;[1mAnd &amp#27;[22mCikis sonrasi giris izi kalmaz&amp#27;[39m                             &amp#27;[90m# com.automationexercise.bdd.cucumber.CucumberSteps.adim23()&amp#27;[39m
+]]></system-out>
+    <system-err><![CDATA[SLF4J: Failed to load class "org.slf4j.impl.StaticLoggerBinder".
+SLF4J: Defaulting to no-operation (NOP) logger implementation
+SLF4J: See http://www.slf4j.org/codes.html#StaticLoggerBinder for further details.
+Kas 24, 2026 5:15:47 ÖS org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 158
+Kas 24, 2026 5:15:47 ÖS org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 158.0.8127.37. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.25.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="runScenario[&quot;AUTH-016 Bos alanlarla giris&quot;, &quot;Giris (Login): bos alanlar&quot;](2)" classname="com.automationexercise.bdd.cucumber.CucumberRunner" time="17.827">
+    <system-out><![CDATA[
+@kimlik-dogrulama @giris @negatif @sinir-deger @AUTH-016 @AUTH-017 @AUTH-018
+&amp#27;[1mScenario Outline:&amp#27;[22m AUTH-016 Bos alanlarla giris                                                 &amp#27;[90m# src/test/resources/features/01-kimlik-dogrulama/giris-bos-alanlar.feature:16&amp#27;[39m
+  &amp#27;[32mâœ”&amp#27;[39m &amp#27;[32m&amp#27;[1mGiven &amp#27;[22mKullanici ana sayfayi acar&amp#27;[39m                                                           &amp#27;[90m# com.automationexercise.bdd.cucumber.CucumberSteps.adim01()&amp#27;[39m
+  &amp#27;[32mâœ”&amp#27;[39m &amp#27;[32m&amp#27;[1mAnd &amp#27;[22mKullanici Signup Login sayfasini acar&amp#27;[39m                                                  &amp#27;[90m# com.automationexercise.bdd.cucumber.CucumberSteps.adim02()&amp#27;[39m
+  &amp#27;[32mâœ”&amp#27;[39m &amp#27;[32m&amp#27;[1mWhen &amp#27;[22mKullanici giris formunu &amp#27;[1m"(bos)"&amp#27;[22m e-postasi ve &amp#27;[1m"(bos)"&amp#27;[22m sifresiyle gondermeyi dener&amp#27;[39m      &amp#27;[90m# com.automationexercise.bdd.cucumber.CucumberSteps.adim19(java.lang.String,java.lang.String)&amp#27;[39m
+  &amp#27;[32mâœ”&amp#27;[39m &amp#27;[32m&amp#27;[1mThen &amp#27;[22mGiris formu gonderilmez ve e-posta alani &amp#27;[1m"evet"&amp#27;[22m sifre alani &amp#27;[1m"evet"&amp#27;[22m olarak isaretlenir&amp#27;[39m &amp#27;[90m# com.automationexercise.bdd.cucumber.CucumberSteps.adim20(java.lang.String,java.lang.String)&amp#27;[39m
+]]></system-out>
+    <system-err><![CDATA[Kas 24, 2026 5:16:17 ÖS org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 158
+Kas 24, 2026 5:16:17 ÖS org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 158.0.8127.37. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.25.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="runScenario[&quot;AUTH-017 Bos alanlarla giris&quot;, &quot;Giris (Login): bos alanlar&quot;](3)" classname="com.automationexercise.bdd.cucumber.CucumberRunner" time="34.264">
+    <system-out><![CDATA[
+@kimlik-dogrulama @giris @negatif @sinir-deger @AUTH-016 @AUTH-017 @AUTH-018
+&amp#27;[1mScenario Outline:&amp#27;[22m AUTH-017 Bos alanlarla giris                                                       &amp#27;[90m# src/test/resources/features/01-kimlik-dogrulama/giris-bos-alanlar.feature:17&amp#27;[39m
+  &amp#27;[32mâœ”&amp#27;[39m &amp#27;[32m&amp#27;[1mGiven &amp#27;[22mKullanici ana sayfayi acar&amp#27;[39m                                                                 &amp#27;[90m# com.automationexercise.bdd.cucumber.CucumberSteps.adim01()&amp#27;[39m
+  &amp#27;[32mâœ”&amp#27;[39m &amp#27;[32m&amp#27;[1mAnd &amp#27;[22mKullanici Signup Login sayfasini acar&amp#27;[39m                                                        &amp#27;[90m# com.automationexercise.bdd.cucumber.CucumberSteps.adim02()&amp#27;[39m
+  &amp#27;[32mâœ”&amp#27;[39m &amp#27;[32m&amp#27;[1mWhen &amp#27;[22mKullanici giris formunu &amp#27;[1m"test@example.com"&amp#27;[22m e-postasi ve &amp#27;[1m"(bos)"&amp#27;[22m sifresiyle gondermeyi dener&amp#27;[39m &amp#27;[90m# com.automationexercise.bdd.cucumber.CucumberSteps.adim19(java.lang.String,java.lang.String)&amp#27;[39m
+  &amp#27;[32mâœ”&amp#27;[39m &amp#27;[32m&amp#27;[1mThen &amp#27;[22mGiris formu gonderilmez ve e-posta alani &amp#27;[1m"hayir"&amp#27;[22m sifre alani &amp#27;[1m"evet"&amp#27;[22m olarak isaretlenir&amp#27;[39m      &amp#27;[90m# com.automationexercise.bdd.cucumber.CucumberSteps.adim20(java.lang.String,java.lang.String)&amp#27;[39m
+]]></system-out>
+    <system-err><![CDATA[Kas 24, 2026 5:16:34 ÖS org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 158
+Kas 24, 2026 5:16:34 ÖS org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 158.0.8127.37. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.25.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="runScenario[&quot;AUTH-018 Bos alanlarla giris&quot;, &quot;Giris (Login): bos alanlar&quot;](4)" classname="com.automationexercise.bdd.cucumber.CucumberRunner" time="30.917">
+    <system-out><![CDATA[
+@kimlik-dogrulama @giris @negatif @sinir-deger @AUTH-016 @AUTH-017 @AUTH-018
+&amp#27;[1mScenario Outline:&amp#27;[22m AUTH-018 Bos alanlarla giris                                                  &amp#27;[90m# src/test/resources/features/01-kimlik-dogrulama/giris-bos-alanlar.feature:18&amp#27;[39m
+  &amp#27;[32mâœ”&amp#27;[39m &amp#27;[32m&amp#27;[1mGiven &amp#27;[22mKullanici ana sayfayi acar&amp#27;[39m                                                            &amp#27;[90m# com.automationexercise.bdd.cucumber.CucumberSteps.adim01()&amp#27;[39m
+  &amp#27;[32mâœ”&amp#27;[39m &amp#27;[32m&amp#27;[1mAnd &amp#27;[22mKullanici Signup Login sayfasini acar&amp#27;[39m                                                   &amp#27;[90m# com.automationexercise.bdd.cucumber.CucumberSteps.adim02()&amp#27;[39m
+  &amp#27;[32mâœ”&amp#27;[39m &amp#27;[32m&amp#27;[1mWhen &amp#27;[22mKullanici giris formunu &amp#27;[1m"(bos)"&amp#27;[22m e-postasi ve &amp#27;[1m"Test@12345"&amp#27;[22m sifresiyle gondermeyi dener&amp#27;[39m  &amp#27;[90m# com.automationexercise.bdd.cucumber.CucumberSteps.adim19(java.lang.String,java.lang.String)&amp#27;[39m
+  &amp#27;[32mâœ”&amp#27;[39m &amp#27;[32m&amp#27;[1mThen &amp#27;[22mGiris formu gonderilmez ve e-posta alani &amp#27;[1m"evet"&amp#27;[22m sifre alani &amp#27;[1m"hayir"&amp#27;[22m olarak isaretlenir&amp#27;[39m &amp#27;[90m# com.automationexercise.bdd.cucumber.CucumberSteps.adim20(java.lang.String,java.lang.String)&amp#27;[39m
+]]></system-out>
+    <system-err><![CDATA[Kas 24, 2026 5:17:09 ÖS org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 158
+Kas 24, 2026 5:17:09 ÖS org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 158.0.8127.37. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.25.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="runScenario[&quot;AUTH-013 Dogru e-posta ve sifre ile giris&quot;, &quot;Giris (Login)&quot;](5)" classname="com.automationexercise.bdd.cucumber.CucumberRunner" time="28.812">
+    <system-out><![CDATA[
+@kimlik-dogrulama @giris @pozitif @kritik @AUTH-013
+&amp#27;[1mScenario:&amp#27;[22m AUTH-013 Dogru e-posta ve sifre ile giris                 &amp#27;[90m# src/test/resources/features/01-kimlik-dogrulama/giris.feature:6&amp#27;[39m
+  &amp#27;[32mâœ”&amp#27;[39m &amp#27;[32m&amp#27;[1mGiven &amp#27;[22mSistemde kayitli bir kullanici vardir ve oturum kapalidir&amp#27;[39m &amp#27;[90m# com.automationexercise.bdd.cucumber.CucumberSteps.adim10()&amp#27;[39m
+  &amp#27;[32mâœ”&amp#27;[39m &amp#27;[32m&amp#27;[1mWhen &amp#27;[22mKullanici kayitli e-posta ve sifresiyle giris yapar&amp#27;[39m        &amp#27;[90m# com.automationexercise.bdd.cucumber.CucumberSteps.adim13()&amp#27;[39m
+  &amp#27;[32mâœ”&amp#27;[39m &amp#27;[32m&amp#27;[1mThen &amp#27;[22mKullanici ana sayfada giris yapmis olarak gorunur&amp#27;[39m          &amp#27;[90m# com.automationexercise.bdd.cucumber.CucumberSteps.adim14()&amp#27;[39m
+]]></system-out>
+    <system-err><![CDATA[Kas 24, 2026 5:17:40 ÖS org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 158
+Kas 24, 2026 5:17:40 ÖS org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 158.0.8127.37. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.25.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="runScenario[&quot;AUTH-014 Kayitli e-posta, yanlis sifre&quot;, &quot;Giris (Login)&quot;](6)" classname="com.automationexercise.bdd.cucumber.CucumberRunner" time="52.653">
+    <system-out><![CDATA[
+@kimlik-dogrulama @giris @negatif @kritik @AUTH-014
+&amp#27;[1mScenario:&amp#27;[22m AUTH-014 Kayitli e-posta, yanlis sifre                                        &amp#27;[90m# src/test/resources/features/01-kimlik-dogrulama/giris.feature:14&amp#27;[39m
+  &amp#27;[32mâœ”&amp#27;[39m &amp#27;[32m&amp#27;[1mGiven &amp#27;[22mSistemde kayitli bir kullanici vardir ve oturum kapalidir&amp#27;[39m                     &amp#27;[90m# com.automationexercise.bdd.cucumber.CucumberSteps.adim10()&amp#27;[39m
+  &amp#27;[32mâœ”&amp#27;[39m &amp#27;[32m&amp#27;[1mWhen &amp#27;[22mKullanici kayitli e-posta ve &amp#27;[1m"YanlisSifre!1"&amp#27;[22m sifresiyle giris yapar&amp#27;[39m            &amp#27;[90m# com.automationexercise.bdd.cucumber.CucumberSteps.adim15(java.lang.String)&amp#27;[39m
+  &amp#27;[32mâœ”&amp#27;[39m &amp#27;[32m&amp#27;[1mThen &amp#27;[22mGiris reddedilir ve &amp#27;[1m"Your email or password is incorrect!"&amp#27;[22m hata mesaji gorunur&amp#27;[39m &amp#27;[90m# com.automationexercise.bdd.cucumber.CucumberSteps.adim16(java.lang.String)&amp#27;[39m
+]]></system-out>
+    <system-err><![CDATA[Kas 24, 2026 5:18:08 ÖS org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 158
+Kas 24, 2026 5:18:08 ÖS org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 158.0.8127.37. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.25.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="runScenario[&quot;AUTH-015 Kayitsiz e-posta ile giris&quot;, &quot;Giris (Login)&quot;](7)" classname="com.automationexercise.bdd.cucumber.CucumberRunner" time="19.819">
+    <system-out><![CDATA[
+@kimlik-dogrulama @giris @negatif @kritik @AUTH-015
+&amp#27;[1mScenario:&amp#27;[22m AUTH-015 Kayitsiz e-posta ile giris                                           &amp#27;[90m# src/test/resources/features/01-kimlik-dogrulama/giris.feature:22&amp#27;[39m
+  &amp#27;[32mâœ”&amp#27;[39m &amp#27;[32m&amp#27;[1mGiven &amp#27;[22mKullanici ana sayfayi acar&amp#27;[39m                                                    &amp#27;[90m# com.automationexercise.bdd.cucumber.CucumberSteps.adim01()&amp#27;[39m
+  &amp#27;[32mâœ”&amp#27;[39m &amp#27;[32m&amp#27;[1mAnd &amp#27;[22mKullanici Signup Login sayfasini acar&amp#27;[39m                                           &amp#27;[90m# com.automationexercise.bdd.cucumber.CucumberSteps.adim02()&amp#27;[39m
+  &amp#27;[32mâœ”&amp#27;[39m &amp#27;[32m&amp#27;[1mThen &amp#27;[22mGiris hata mesaji henuz gorunmez&amp#27;[39m                                               &amp#27;[90m# com.automationexercise.bdd.cucumber.CucumberSteps.adim17()&amp#27;[39m
+  &amp#27;[32mâœ”&amp#27;[39m &amp#27;[32m&amp#27;[1mWhen &amp#27;[22mKullanici kayitsiz bir e-posta ve &amp#27;[1m"Test@12345"&amp#27;[22m sifresiyle giris yapar&amp#27;[39m          &amp#27;[90m# com.automationexercise.bdd.cucumber.CucumberSteps.adim18(java.lang.String)&amp#27;[39m
+  &amp#27;[32mâœ”&amp#27;[39m &amp#27;[32m&amp#27;[1mThen &amp#27;[22mGiris reddedilir ve &amp#27;[1m"Your email or password is incorrect!"&amp#27;[22m hata mesaji gorunur&amp#27;[39m &amp#27;[90m# com.automationexercise.bdd.cucumber.CucumberSteps.adim16(java.lang.String)&amp#27;[39m
+]]></system-out>
+    <system-err><![CDATA[Kas 24, 2026 5:19:01 ÖS org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 158
+Kas 24, 2026 5:19:01 ÖS org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 158.0.8127.37. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.25.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="runScenario[&quot;AUTH-001 Yeni kullanici ile basarili kayit&quot;, &quot;Kayit (Register)&quot;](8)" classname="com.automationexercise.bdd.cucumber.CucumberRunner" time="34.554">
+    <system-out><![CDATA[
+@kimlik-dogrulama @kayit @pozitif @kritik @AUTH-001
+&amp#27;[1mScenario:&amp#27;[22m AUTH-001 Yeni kullanici ile basarili kayit                                             &amp#27;[90m# src/test/resources/features/01-kimlik-dogrulama/kayit.feature:6&amp#27;[39m
+  &amp#27;[32mâœ”&amp#27;[39m &amp#27;[32m&amp#27;[1mGiven &amp#27;[22mKullanici ana sayfayi acar&amp#27;[39m                                                             &amp#27;[90m# com.automationexercise.bdd.cucumber.CucumberSteps.adim01()&amp#27;[39m
+  &amp#27;[32mâœ”&amp#27;[39m &amp#27;[32m&amp#27;[1mWhen &amp#27;[22mKullanici Signup Login sayfasini acar&amp#27;[39m                                                   &amp#27;[90m# com.automationexercise.bdd.cucumber.CucumberSteps.adim02()&amp#27;[39m
+  &amp#27;[32mâœ”&amp#27;[39m &amp#27;[32m&amp#27;[1mAnd &amp#27;[22mKullanici &amp#27;[1m"TestUser"&amp#27;[22m adi ve &amp#27;[1m"benzersiz bir e-posta"&amp#27;[22m e-postasi ile kayit formunu baslatir&amp#27;[39m &amp#27;[90m# com.automationexercise.bdd.cucumber.CucumberSteps.adim03(java.lang.String,java.lang.String)&amp#27;[39m
+  &amp#27;[32mâœ”&amp#27;[39m &amp#27;[32m&amp#27;[1mAnd &amp#27;[22mHesap bilgileri formu doldurulup hesap olusturulur&amp#27;[39m                                       &amp#27;[90m# com.automationexercise.bdd.cucumber.CucumberSteps.adim04()&amp#27;[39m
+  &amp#27;[32mâœ”&amp#27;[39m &amp#27;[32m&amp#27;[1mThen &amp#27;[22mHesap olusturuldu mesaji gorunur&amp#27;[39m                                                        &amp#27;[90m# com.automationexercise.bdd.cucumber.CucumberSteps.adim05()&amp#27;[39m
+  &amp#27;[32mâœ”&amp#27;[39m &amp#27;[32m&amp#27;[1mWhen &amp#27;[22mKullanici Continue butonuna basar&amp#27;[39m                                                       &amp#27;[90m# com.automationexercise.bdd.cucumber.CucumberSteps.adim06()&amp#27;[39m
+  &amp#27;[32mâœ”&amp#27;[39m &amp#27;[32m&amp#27;[1mThen &amp#27;[22mMenude giris yapan kullanicinin adi gorunur&amp#27;[39m                                             &amp#27;[90m# com.automationexercise.bdd.cucumber.CucumberSteps.adim07()&amp#27;[39m
+  &amp#27;[32mâœ”&amp#27;[39m &amp#27;[32m&amp#27;[1mWhen &amp#27;[22mKullanici hesabini siler&amp#27;[39m                                                                &amp#27;[90m# com.automationexercise.bdd.cucumber.CucumberSteps.adim08()&amp#27;[39m
+  &amp#27;[32mâœ”&amp#27;[39m &amp#27;[32m&amp#27;[1mThen &amp#27;[22mHesap silindi mesaji gorunur&amp#27;[39m                                                            &amp#27;[90m# com.automationexercise.bdd.cucumber.CucumberSteps.adim09()&amp#27;[39m
+]]></system-out>
+    <system-err><![CDATA[Kas 24, 2026 5:19:21 ÖS org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 158
+Kas 24, 2026 5:19:21 ÖS org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 158.0.8127.37. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.25.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="runScenario[&quot;AUTH-002 Kayitli e-posta ile tekrar kayit&quot;, &quot;Kayit (Register)&quot;](9)" classname="com.automationexercise.bdd.cucumber.CucumberRunner" time="59.504">
+    <system-out><![CDATA[
+@kimlik-dogrulama @kayit @negatif @kritik @AUTH-002
+&amp#27;[1mScenario:&amp#27;[22m AUTH-002 Kayitli e-posta ile tekrar kayit                                    &amp#27;[90m# src/test/resources/features/01-kimlik-dogrulama/kayit.feature:20&amp#27;[39m
+  &amp#27;[32mâœ”&amp#27;[39m &amp#27;[32m&amp#27;[1mGiven &amp#27;[22mSistemde kayitli bir kullanici vardir ve oturum kapalidir&amp#27;[39m                    &amp#27;[90m# com.automationexercise.bdd.cucumber.CucumberSteps.adim10()&amp#27;[39m
+  &amp#27;[32mâœ”&amp#27;[39m &amp#27;[32m&amp#27;[1mWhen &amp#27;[22mKullanici kayitli kullanicinin adi ve e-postasi ile tekrar kayit olmayi dener&amp#27;[39m &amp#27;[90m# com.automationexercise.bdd.cucumber.CucumberSteps.adim11()&amp#27;[39m
+  &amp#27;[32mâœ”&amp#27;[39m &amp#27;[32m&amp#27;[1mThen &amp#27;[22mKayit reddedilir ve &amp#27;[1m"Email Address already exist!"&amp#27;[22m hata mesaji gorunur&amp#27;[39m        &amp#27;[90m# com.automationexercise.bdd.cucumber.CucumberSteps.adim12(java.lang.String)&amp#27;[39m
+]]></system-out>
+    <system-err><![CDATA[Kas 24, 2026 5:19:55 ÖS org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 158
+Kas 24, 2026 5:19:55 ÖS org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 158.0.8127.37. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.25.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="runScenario[&quot;PROD-003 Var olan urunu arama, buyuk ve kucuk harf&quot;, &quot;Urunler (Products): arama ve harf buyuklugu&quot;](10)" classname="com.automationexercise.bdd.cucumber.CucumberRunner" time="23.831">
+    <system-out><![CDATA[
+@urunler @arama @pozitif @esdeger-bolum @PROD-003 @PROD-004
+&amp#27;[1mScenario Outline:&amp#27;[22m PROD-003 Var olan urunu arama, buyuk ve kucuk harf   &amp#27;[90m# src/test/resources/features/02-urunler/urun-arama.feature:16&amp#27;[39m
+  &amp#27;[32mâœ”&amp#27;[39m &amp#27;[32m&amp#27;[1mGiven &amp#27;[22mKullanici ana sayfayi acar&amp#27;[39m                                   &amp#27;[90m# com.automationexercise.bdd.cucumber.CucumberSteps.adim01()&amp#27;[39m
+  &amp#27;[32mâœ”&amp#27;[39m &amp#27;[32m&amp#27;[1mAnd &amp#27;[22mKullanici Products sayfasini acar&amp#27;[39m                              &amp#27;[90m# com.automationexercise.bdd.cucumber.CucumberSteps.adim24()&amp#27;[39m
+  &amp#27;[32mâœ”&amp#27;[39m &amp#27;[32m&amp#27;[1mWhen &amp#27;[22mKullanici &amp#27;[1m"jeans"&amp#27;[22m terimini arar ve sonuclari bekler&amp#27;[39m           &amp#27;[90m# com.automationexercise.bdd.cucumber.CucumberSteps.adim27(java.lang.String)&amp#27;[39m
+  &amp#27;[32mâœ”&amp#27;[39m &amp#27;[32m&amp#27;[1mThen &amp#27;[22mArama sonuclari bos degildir ve hepsi &amp#27;[1m"jeans"&amp#27;[22m terimini icerir&amp#27;[39m &amp#27;[90m# com.automationexercise.bdd.cucumber.CucumberSteps.adim29(java.lang.String)&amp#27;[39m
+]]></system-out>
+    <system-err><![CDATA[Kas 24, 2026 5:20:55 ÖS org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 158
+Kas 24, 2026 5:20:55 ÖS org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 158.0.8127.37. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.25.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="runScenario[&quot;PROD-004 Var olan urunu arama, buyuk ve kucuk harf&quot;, &quot;Urunler (Products): arama ve harf buyuklugu&quot;](11)" classname="com.automationexercise.bdd.cucumber.CucumberRunner" time="29.894">
+    <system-out><![CDATA[
+@urunler @arama @pozitif @esdeger-bolum @PROD-003 @PROD-004
+&amp#27;[1mScenario Outline:&amp#27;[22m PROD-004 Var olan urunu arama, buyuk ve kucuk harf   &amp#27;[90m# src/test/resources/features/02-urunler/urun-arama.feature:17&amp#27;[39m
+  &amp#27;[32mâœ”&amp#27;[39m &amp#27;[32m&amp#27;[1mGiven &amp#27;[22mKullanici ana sayfayi acar&amp#27;[39m                                   &amp#27;[90m# com.automationexercise.bdd.cucumber.CucumberSteps.adim01()&amp#27;[39m
+  &amp#27;[32mâœ”&amp#27;[39m &amp#27;[32m&amp#27;[1mAnd &amp#27;[22mKullanici Products sayfasini acar&amp#27;[39m                              &amp#27;[90m# com.automationexercise.bdd.cucumber.CucumberSteps.adim24()&amp#27;[39m
+  &amp#27;[32mâœ”&amp#27;[39m &amp#27;[32m&amp#27;[1mWhen &amp#27;[22mKullanici &amp#27;[1m"JEANS"&amp#27;[22m terimini arar ve sonuclari bekler&amp#27;[39m           &amp#27;[90m# com.automationexercise.bdd.cucumber.CucumberSteps.adim27(java.lang.String)&amp#27;[39m
+  &amp#27;[32mâœ”&amp#27;[39m &amp#27;[32m&amp#27;[1mThen &amp#27;[22mArama sonuclari bos degildir ve hepsi &amp#27;[1m"JEANS"&amp#27;[22m terimini icerir&amp#27;[39m &amp#27;[90m# com.automationexercise.bdd.cucumber.CucumberSteps.adim29(java.lang.String)&amp#27;[39m
+]]></system-out>
+    <system-err><![CDATA[Kas 24, 2026 5:21:19 ÖS org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 158
+Kas 24, 2026 5:21:19 ÖS org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 158.0.8127.37. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.25.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="runScenario[&quot;PROD-004 Var olan urunu arama, buyuk ve kucuk harf&quot;, &quot;Urunler (Products): arama ve harf buyuklugu&quot;](12)" classname="com.automationexercise.bdd.cucumber.CucumberRunner" time="50.028">
+    <system-out><![CDATA[
+@urunler @arama @pozitif @esdeger-bolum @PROD-003 @PROD-004
+&amp#27;[1mScenario Outline:&amp#27;[22m PROD-004 Var olan urunu arama, buyuk ve kucuk harf   &amp#27;[90m# src/test/resources/features/02-urunler/urun-arama.feature:18&amp#27;[39m
+  &amp#27;[32mâœ”&amp#27;[39m &amp#27;[32m&amp#27;[1mGiven &amp#27;[22mKullanici ana sayfayi acar&amp#27;[39m                                   &amp#27;[90m# com.automationexercise.bdd.cucumber.CucumberSteps.adim01()&amp#27;[39m
+  &amp#27;[32mâœ”&amp#27;[39m &amp#27;[32m&amp#27;[1mAnd &amp#27;[22mKullanici Products sayfasini acar&amp#27;[39m                              &amp#27;[90m# com.automationexercise.bdd.cucumber.CucumberSteps.adim24()&amp#27;[39m
+  &amp#27;[32mâœ”&amp#27;[39m &amp#27;[32m&amp#27;[1mWhen &amp#27;[22mKullanici &amp#27;[1m"JeAnS"&amp#27;[22m terimini arar ve sonuclari bekler&amp#27;[39m           &amp#27;[90m# com.automationexercise.bdd.cucumber.CucumberSteps.adim27(java.lang.String)&amp#27;[39m
+  &amp#27;[32mâœ”&amp#27;[39m &amp#27;[32m&amp#27;[1mThen &amp#27;[22mArama sonuclari bos degildir ve hepsi &amp#27;[1m"JeAnS"&amp#27;[22m terimini icerir&amp#27;[39m &amp#27;[90m# com.automationexercise.bdd.cucumber.CucumberSteps.adim29(java.lang.String)&amp#27;[39m
+]]></system-out>
+    <system-err><![CDATA[Kas 24, 2026 5:21:49 ÖS org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 158
+Kas 24, 2026 5:21:49 ÖS org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 158.0.8127.37. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.25.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="runScenario[&quot;PROD-001 Tum urunlerin goruntulenmesi&quot;, &quot;Urunler (Products)&quot;](13)" classname="com.automationexercise.bdd.cucumber.CucumberRunner" time="43.625">
+    <system-out><![CDATA[
+@urunler @pozitif @kritik @PROD-001
+&amp#27;[1mScenario:&amp#27;[22m PROD-001 Tum urunlerin goruntulenmesi &amp#27;[90m# src/test/resources/features/02-urunler/urunler.feature:6&amp#27;[39m
+  &amp#27;[32mâœ”&amp#27;[39m &amp#27;[32m&amp#27;[1mGiven &amp#27;[22mKullanici ana sayfayi acar&amp#27;[39m            &amp#27;[90m# com.automationexercise.bdd.cucumber.CucumberSteps.adim01()&amp#27;[39m
+  &amp#27;[32mâœ”&amp#27;[39m &amp#27;[32m&amp#27;[1mWhen &amp#27;[22mKullanici Products sayfasini acar&amp#27;[39m      &amp#27;[90m# com.automationexercise.bdd.cucumber.CucumberSteps.adim24()&amp#27;[39m
+  &amp#27;[32mâœ”&amp#27;[39m &amp#27;[32m&amp#27;[1mThen &amp#27;[22mUrun listesi birden fazla urun icerir&amp#27;[39m  &amp#27;[90m# com.automationexercise.bdd.cucumber.CucumberSteps.adim25()&amp#27;[39m
+  &amp#27;[32mâœ”&amp#27;[39m &amp#27;[32m&amp#27;[1mAnd &amp#27;[22mListede &amp#27;[1m"Blue Top"&amp#27;[22m urunu bulunur&amp#27;[39m        &amp#27;[90m# com.automationexercise.bdd.cucumber.CucumberSteps.adim26(java.lang.String)&amp#27;[39m
+]]></system-out>
+    <system-err><![CDATA[Kas 24, 2026 5:22:39 ÖS org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 158
+Kas 24, 2026 5:22:39 ÖS org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 158.0.8127.37. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.25.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="runScenario[&quot;PROD-006 Var olmayan urun arama&quot;, &quot;Urunler (Products)&quot;](14)" classname="com.automationexercise.bdd.cucumber.CucumberRunner" time="5.27">
+    <system-out><![CDATA[
+@urunler @negatif @sinir-deger @PROD-006
+&amp#27;[1mScenario:&amp#27;[22m PROD-006 Var olmayan urun arama                     &amp#27;[90m# src/test/resources/features/02-urunler/urunler.feature:15&amp#27;[39m
+  &amp#27;[32mâœ”&amp#27;[39m &amp#27;[32m&amp#27;[1mGiven &amp#27;[22mKullanici ana sayfayi acar&amp#27;[39m                          &amp#27;[90m# com.automationexercise.bdd.cucumber.CucumberSteps.adim01()&amp#27;[39m
+  &amp#27;[32mâœ”&amp#27;[39m &amp#27;[32m&amp#27;[1mAnd &amp#27;[22mKullanici Products sayfasini acar&amp#27;[39m                     &amp#27;[90m# com.automationexercise.bdd.cucumber.CucumberSteps.adim24()&amp#27;[39m
+  &amp#27;[32mâœ”&amp#27;[39m &amp#27;[32m&amp#27;[1mWhen &amp#27;[22mKullanici &amp#27;[1m"asdasd"&amp#27;[22m terimini arar ve sonuclari bekler&amp#27;[39m &amp#27;[90m# com.automationexercise.bdd.cucumber.CucumberSteps.adim27(java.lang.String)&amp#27;[39m
+  &amp#27;[32mâœ”&amp#27;[39m &amp#27;[32m&amp#27;[1mThen &amp#27;[22mArama sonuc listesi bos olur&amp#27;[39m                         &amp#27;[90m# com.automationexercise.bdd.cucumber.CucumberSteps.adim28()&amp#27;[39m
+]]></system-out>
+    <system-err><![CDATA[Kas 24, 2026 5:23:22 ÖS org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 158
+Kas 24, 2026 5:23:22 ÖS org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 158.0.8127.37. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.25.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+</testsuite>

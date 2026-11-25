@@ -1,0 +1,203 @@
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] ------------< com.automationexercise.bdd:3-2hafta-cucumber >------------
+[INFO] Building 3-2hafta-cucumber 1.0.0
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] Loaded 24605 auto-discovered prefixes for remote repository central (prefixes-central.txt)
+[INFO] Loaded 64 auto-discovered prefixes for remote repository apache.snapshots (prefixes-apache.snapshots.txt)
+[INFO] 
+[INFO] --- clean:3.5.0:clean (default-clean) @ 3-2hafta-cucumber ---
+[INFO] Deleting C:\Users\furkan.topal\Desktop\ButunProjeler\3.2Hafta_Butun_Test_Senaryolari\cucumber\target
+[INFO] 
+[INFO] --- resources:3.5.0:resources (default-resources) @ 3-2hafta-cucumber ---
+[INFO] skip non existing resourceDirectory C:\Users\furkan.topal\Desktop\ButunProjeler\3.2Hafta_Butun_Test_Senaryolari\cucumber\src\main\resources
+[INFO] 
+[INFO] --- compiler:3.13.0:compile (default-compile) @ 3-2hafta-cucumber ---
+[INFO] No sources to compile
+[INFO] 
+[INFO] --- resources:3.5.0:testResources (default-testResources) @ 3-2hafta-cucumber ---
+[INFO] Copying 9 resources from src\test\resources to target\test-classes
+[INFO] 
+[INFO] --- compiler:3.13.0:testCompile (default-testCompile) @ 3-2hafta-cucumber ---
+[INFO] Recompiling the module because of changed source code.
+[INFO] Compiling 13 source files with javac [debug release 17] to target\test-classes
+[INFO] 
+[INFO] --- surefire:3.2.5:test (default-test) @ 3-2hafta-cucumber ---
+[INFO] Using auto detected provider org.apache.maven.surefire.testng.TestNGProvider
+[INFO] 
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+[INFO] Running com.automationexercise.bdd.cucumber.CucumberRunner
+SLF4J: Failed to load class "org.slf4j.impl.StaticLoggerBinder".
+SLF4J: Defaulting to no-operation (NOP) logger implementation
+SLF4J: See http://www.slf4j.org/codes.html#StaticLoggerBinder for further details.
+
+@kimlik-dogrulama @cikis @pozitif @kritik @AUTH-019
+Scenario: AUTH-019 Oturumu kapatma                                 # src/test/resources/features/01-kimlik-dogrulama/cikis.feature:6
+Kas 24, 2026 5:15:47 ™S org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 158
+Kas 24, 2026 5:15:47 ™S org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 158.0.8127.37. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.25.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+  ƒ?? Given Sistemde kayitli bir kullanici vardir ve giris yapmistir # com.automationexercise.bdd.cucumber.CucumberSteps.adim21()
+  ƒ?? When Kullanici oturumu kapatir                                 # com.automationexercise.bdd.cucumber.CucumberSteps.adim22()
+  ƒ?? And Cikis sonrasi giris izi kalmaz                             # com.automationexercise.bdd.cucumber.CucumberSteps.adim23()
+
+@kimlik-dogrulama @giris @negatif @sinir-deger @AUTH-016 @AUTH-017 @AUTH-018
+Scenario Outline: AUTH-016 Bos alanlarla giris                                                 # src/test/resources/features/01-kimlik-dogrulama/giris-bos-alanlar.feature:16
+Kas 24, 2026 5:16:17 ™S org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 158
+Kas 24, 2026 5:16:17 ™S org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 158.0.8127.37. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.25.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+  ƒ?? Given Kullanici ana sayfayi acar                                                           # com.automationexercise.bdd.cucumber.CucumberSteps.adim01()
+  ƒ?? And Kullanici Signup Login sayfasini acar                                                  # com.automationexercise.bdd.cucumber.CucumberSteps.adim02()
+  ƒ?? When Kullanici giris formunu "(bos)" e-postasi ve "(bos)" sifresiyle gondermeyi dener      # com.automationexercise.bdd.cucumber.CucumberSteps.adim19(java.lang.String,java.lang.String)
+  ƒ?? Then Giris formu gonderilmez ve e-posta alani "evet" sifre alani "evet" olarak isaretlenir # com.automationexercise.bdd.cucumber.CucumberSteps.adim20(java.lang.String,java.lang.String)
+
+@kimlik-dogrulama @giris @negatif @sinir-deger @AUTH-016 @AUTH-017 @AUTH-018
+Scenario Outline: AUTH-017 Bos alanlarla giris                                                       # src/test/resources/features/01-kimlik-dogrulama/giris-bos-alanlar.feature:17
+Kas 24, 2026 5:16:34 ™S org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 158
+Kas 24, 2026 5:16:34 ™S org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 158.0.8127.37. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.25.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+  ƒ?? Given Kullanici ana sayfayi acar                                                                 # com.automationexercise.bdd.cucumber.CucumberSteps.adim01()
+  ƒ?? And Kullanici Signup Login sayfasini acar                                                        # com.automationexercise.bdd.cucumber.CucumberSteps.adim02()
+  ƒ?? When Kullanici giris formunu "test@example.com" e-postasi ve "(bos)" sifresiyle gondermeyi dener # com.automationexercise.bdd.cucumber.CucumberSteps.adim19(java.lang.String,java.lang.String)
+  ƒ?? Then Giris formu gonderilmez ve e-posta alani "hayir" sifre alani "evet" olarak isaretlenir      # com.automationexercise.bdd.cucumber.CucumberSteps.adim20(java.lang.String,java.lang.String)
+
+@kimlik-dogrulama @giris @negatif @sinir-deger @AUTH-016 @AUTH-017 @AUTH-018
+Scenario Outline: AUTH-018 Bos alanlarla giris                                                  # src/test/resources/features/01-kimlik-dogrulama/giris-bos-alanlar.feature:18
+Kas 24, 2026 5:17:09 ™S org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 158
+Kas 24, 2026 5:17:09 ™S org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 158.0.8127.37. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.25.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+  ƒ?? Given Kullanici ana sayfayi acar                                                            # com.automationexercise.bdd.cucumber.CucumberSteps.adim01()
+  ƒ?? And Kullanici Signup Login sayfasini acar                                                   # com.automationexercise.bdd.cucumber.CucumberSteps.adim02()
+  ƒ?? When Kullanici giris formunu "(bos)" e-postasi ve "Test@12345" sifresiyle gondermeyi dener  # com.automationexercise.bdd.cucumber.CucumberSteps.adim19(java.lang.String,java.lang.String)
+  ƒ?? Then Giris formu gonderilmez ve e-posta alani "evet" sifre alani "hayir" olarak isaretlenir # com.automationexercise.bdd.cucumber.CucumberSteps.adim20(java.lang.String,java.lang.String)
+
+@kimlik-dogrulama @giris @pozitif @kritik @AUTH-013
+Scenario: AUTH-013 Dogru e-posta ve sifre ile giris                 # src/test/resources/features/01-kimlik-dogrulama/giris.feature:6
+Kas 24, 2026 5:17:40 ™S org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 158
+Kas 24, 2026 5:17:40 ™S org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 158.0.8127.37. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.25.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+  ƒ?? Given Sistemde kayitli bir kullanici vardir ve oturum kapalidir # com.automationexercise.bdd.cucumber.CucumberSteps.adim10()
+  ƒ?? When Kullanici kayitli e-posta ve sifresiyle giris yapar        # com.automationexercise.bdd.cucumber.CucumberSteps.adim13()
+  ƒ?? Then Kullanici ana sayfada giris yapmis olarak gorunur          # com.automationexercise.bdd.cucumber.CucumberSteps.adim14()
+
+@kimlik-dogrulama @giris @negatif @kritik @AUTH-014
+Scenario: AUTH-014 Kayitli e-posta, yanlis sifre                                        # src/test/resources/features/01-kimlik-dogrulama/giris.feature:14
+Kas 24, 2026 5:18:08 ™S org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 158
+Kas 24, 2026 5:18:08 ™S org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 158.0.8127.37. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.25.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+  ƒ?? Given Sistemde kayitli bir kullanici vardir ve oturum kapalidir                     # com.automationexercise.bdd.cucumber.CucumberSteps.adim10()
+  ƒ?? When Kullanici kayitli e-posta ve "YanlisSifre!1" sifresiyle giris yapar            # com.automationexercise.bdd.cucumber.CucumberSteps.adim15(java.lang.String)
+  ƒ?? Then Giris reddedilir ve "Your email or password is incorrect!" hata mesaji gorunur # com.automationexercise.bdd.cucumber.CucumberSteps.adim16(java.lang.String)
+
+@kimlik-dogrulama @giris @negatif @kritik @AUTH-015
+Scenario: AUTH-015 Kayitsiz e-posta ile giris                                           # src/test/resources/features/01-kimlik-dogrulama/giris.feature:22
+Kas 24, 2026 5:19:01 ™S org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 158
+Kas 24, 2026 5:19:01 ™S org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 158.0.8127.37. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.25.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+  ƒ?? Given Kullanici ana sayfayi acar                                                    # com.automationexercise.bdd.cucumber.CucumberSteps.adim01()
+  ƒ?? And Kullanici Signup Login sayfasini acar                                           # com.automationexercise.bdd.cucumber.CucumberSteps.adim02()
+  ƒ?? Then Giris hata mesaji henuz gorunmez                                               # com.automationexercise.bdd.cucumber.CucumberSteps.adim17()
+  ƒ?? When Kullanici kayitsiz bir e-posta ve "Test@12345" sifresiyle giris yapar          # com.automationexercise.bdd.cucumber.CucumberSteps.adim18(java.lang.String)
+  ƒ?? Then Giris reddedilir ve "Your email or password is incorrect!" hata mesaji gorunur # com.automationexercise.bdd.cucumber.CucumberSteps.adim16(java.lang.String)
+
+@kimlik-dogrulama @kayit @pozitif @kritik @AUTH-001
+Scenario: AUTH-001 Yeni kullanici ile basarili kayit                                             # src/test/resources/features/01-kimlik-dogrulama/kayit.feature:6
+Kas 24, 2026 5:19:21 ™S org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 158
+Kas 24, 2026 5:19:21 ™S org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 158.0.8127.37. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.25.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+  ƒ?? Given Kullanici ana sayfayi acar                                                             # com.automationexercise.bdd.cucumber.CucumberSteps.adim01()
+  ƒ?? When Kullanici Signup Login sayfasini acar                                                   # com.automationexercise.bdd.cucumber.CucumberSteps.adim02()
+  ƒ?? And Kullanici "TestUser" adi ve "benzersiz bir e-posta" e-postasi ile kayit formunu baslatir # com.automationexercise.bdd.cucumber.CucumberSteps.adim03(java.lang.String,java.lang.String)
+  ƒ?? And Hesap bilgileri formu doldurulup hesap olusturulur                                       # com.automationexercise.bdd.cucumber.CucumberSteps.adim04()
+  ƒ?? Then Hesap olusturuldu mesaji gorunur                                                        # com.automationexercise.bdd.cucumber.CucumberSteps.adim05()
+  ƒ?? When Kullanici Continue butonuna basar                                                       # com.automationexercise.bdd.cucumber.CucumberSteps.adim06()
+  ƒ?? Then Menude giris yapan kullanicinin adi gorunur                                             # com.automationexercise.bdd.cucumber.CucumberSteps.adim07()
+  ƒ?? When Kullanici hesabini siler                                                                # com.automationexercise.bdd.cucumber.CucumberSteps.adim08()
+  ƒ?? Then Hesap silindi mesaji gorunur                                                            # com.automationexercise.bdd.cucumber.CucumberSteps.adim09()
+
+@kimlik-dogrulama @kayit @negatif @kritik @AUTH-002
+Scenario: AUTH-002 Kayitli e-posta ile tekrar kayit                                    # src/test/resources/features/01-kimlik-dogrulama/kayit.feature:20
+Kas 24, 2026 5:19:55 ™S org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 158
+Kas 24, 2026 5:19:55 ™S org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 158.0.8127.37. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.25.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+  ƒ?? Given Sistemde kayitli bir kullanici vardir ve oturum kapalidir                    # com.automationexercise.bdd.cucumber.CucumberSteps.adim10()
+  ƒ?? When Kullanici kayitli kullanicinin adi ve e-postasi ile tekrar kayit olmayi dener # com.automationexercise.bdd.cucumber.CucumberSteps.adim11()
+  ƒ?? Then Kayit reddedilir ve "Email Address already exist!" hata mesaji gorunur        # com.automationexercise.bdd.cucumber.CucumberSteps.adim12(java.lang.String)
+
+@urunler @arama @pozitif @esdeger-bolum @PROD-003 @PROD-004
+Scenario Outline: PROD-003 Var olan urunu arama, buyuk ve kucuk harf   # src/test/resources/features/02-urunler/urun-arama.feature:16
+Kas 24, 2026 5:20:55 ™S org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 158
+Kas 24, 2026 5:20:55 ™S org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 158.0.8127.37. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.25.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+  ƒ?? Given Kullanici ana sayfayi acar                                   # com.automationexercise.bdd.cucumber.CucumberSteps.adim01()
+  ƒ?? And Kullanici Products sayfasini acar                              # com.automationexercise.bdd.cucumber.CucumberSteps.adim24()
+  ƒ?? When Kullanici "jeans" terimini arar ve sonuclari bekler           # com.automationexercise.bdd.cucumber.CucumberSteps.adim27(java.lang.String)
+  ƒ?? Then Arama sonuclari bos degildir ve hepsi "jeans" terimini icerir # com.automationexercise.bdd.cucumber.CucumberSteps.adim29(java.lang.String)
+
+@urunler @arama @pozitif @esdeger-bolum @PROD-003 @PROD-004
+Scenario Outline: PROD-004 Var olan urunu arama, buyuk ve kucuk harf   # src/test/resources/features/02-urunler/urun-arama.feature:17
+Kas 24, 2026 5:21:19 ™S org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 158
+Kas 24, 2026 5:21:19 ™S org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 158.0.8127.37. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.25.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+  ƒ?? Given Kullanici ana sayfayi acar                                   # com.automationexercise.bdd.cucumber.CucumberSteps.adim01()
+  ƒ?? And Kullanici Products sayfasini acar                              # com.automationexercise.bdd.cucumber.CucumberSteps.adim24()
+  ƒ?? When Kullanici "JEANS" terimini arar ve sonuclari bekler           # com.automationexercise.bdd.cucumber.CucumberSteps.adim27(java.lang.String)
+  ƒ?? Then Arama sonuclari bos degildir ve hepsi "JEANS" terimini icerir # com.automationexercise.bdd.cucumber.CucumberSteps.adim29(java.lang.String)
+
+@urunler @arama @pozitif @esdeger-bolum @PROD-003 @PROD-004
+Scenario Outline: PROD-004 Var olan urunu arama, buyuk ve kucuk harf   # src/test/resources/features/02-urunler/urun-arama.feature:18
+Kas 24, 2026 5:21:49 ™S org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 158
+Kas 24, 2026 5:21:49 ™S org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 158.0.8127.37. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.25.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+  ƒ?? Given Kullanici ana sayfayi acar                                   # com.automationexercise.bdd.cucumber.CucumberSteps.adim01()
+  ƒ?? And Kullanici Products sayfasini acar                              # com.automationexercise.bdd.cucumber.CucumberSteps.adim24()
+  ƒ?? When Kullanici "JeAnS" terimini arar ve sonuclari bekler           # com.automationexercise.bdd.cucumber.CucumberSteps.adim27(java.lang.String)
+  ƒ?? Then Arama sonuclari bos degildir ve hepsi "JeAnS" terimini icerir # com.automationexercise.bdd.cucumber.CucumberSteps.adim29(java.lang.String)
+
+@urunler @pozitif @kritik @PROD-001
+Scenario: PROD-001 Tum urunlerin goruntulenmesi # src/test/resources/features/02-urunler/urunler.feature:6
+Kas 24, 2026 5:22:39 ™S org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 158
+Kas 24, 2026 5:22:39 ™S org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 158.0.8127.37. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.25.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+  ƒ?? Given Kullanici ana sayfayi acar            # com.automationexercise.bdd.cucumber.CucumberSteps.adim01()
+  ƒ?? When Kullanici Products sayfasini acar      # com.automationexercise.bdd.cucumber.CucumberSteps.adim24()
+  ƒ?? Then Urun listesi birden fazla urun icerir  # com.automationexercise.bdd.cucumber.CucumberSteps.adim25()
+  ƒ?? And Listede "Blue Top" urunu bulunur        # com.automationexercise.bdd.cucumber.CucumberSteps.adim26(java.lang.String)
+
+@urunler @negatif @sinir-deger @PROD-006
+Scenario: PROD-006 Var olmayan urun arama                     # src/test/resources/features/02-urunler/urunler.feature:15
+Kas 24, 2026 5:23:22 ™S org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 158
+Kas 24, 2026 5:23:22 ™S org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 158.0.8127.37. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.25.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+  ƒ?? Given Kullanici ana sayfayi acar                          # com.automationexercise.bdd.cucumber.CucumberSteps.adim01()
+  ƒ?? And Kullanici Products sayfasini acar                     # com.automationexercise.bdd.cucumber.CucumberSteps.adim24()
+  ƒ?? When Kullanici "asdasd" terimini arar ve sonuclari bekler # com.automationexercise.bdd.cucumber.CucumberSteps.adim27(java.lang.String)
+  ƒ?? Then Arama sonuc listesi bos olur                         # com.automationexercise.bdd.cucumber.CucumberSteps.adim28()
+[INFO] Tests run: 14, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 462.7 s -- in com.automationexercise.bdd.cucumber.CucumberRunner
+[INFO] 
+[INFO] Results:
+[INFO] 
+[INFO] Tests run: 14, Failures: 0, Errors: 0, Skipped: 0
+[INFO] 
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  07:48 min
+[INFO] Finished at: 2026-11-24T17:23:27+03:00
+[INFO] ------------------------------------------------------------------------
