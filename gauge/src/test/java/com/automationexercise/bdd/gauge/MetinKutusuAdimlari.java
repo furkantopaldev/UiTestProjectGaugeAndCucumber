@@ -57,4 +57,16 @@ public class MetinKutusuAdimlari extends AdimTabani {
         world().typeSearchTerm(terim);
         world().waitForSearchResults();
     }
+
+    /** Checkout sayfasindaki siparis notu kutusuna yazar. */
+    @Step("Siparis notu olarak <metin> yazilir")
+    public void siparisNotuYazilir(String metin) {
+        world().writeOrderComment(metin);
+    }
+
+    /** Odeme sayfasindaki kart kutularini doldurup Pay and Confirm Order butonuna basar. */
+    @Step("Kart sahibi <ad> kart no <numara> cvc <cvc> ay <ay> yil <yil> yazilip Pay and Confirm Order butonuna basilir")
+    public void kartBilgileriGirilipOdemeOnaylanir(String ad, String numara, String cvc, String ay, String yil) {
+        world().payWithCard(ad, numara, cvc, ay, yil);
+    }
 }

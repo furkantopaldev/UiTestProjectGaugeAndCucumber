@@ -3,7 +3,7 @@ package com.automationexercise.bdd.gauge;
 import com.thoughtworks.gauge.Step;
 
 /**
- * Hata ve uyari mesaji dogrulamalari.
+ * Hata, uyari ve onay dogrulamalari (hata mesajlari, misafir uyarisi, siparis onay mesaji ve fatura baglantisi).
  * Her metot, concept dosyasindaki (genel-adimlar.cpt) bir yildizli satirin calisan karsiligidir;
  * gercek is BddWorld'dedir, burada yalnizca cagrilir.
  */
@@ -31,5 +31,17 @@ public class MesajDogrulamalari extends AdimTabani {
     @Step("Misafire giris ya da kayit uyarisi gorunur")
     public void misafirUyarisiGorunur() {
         world().assertCheckoutPromptShown();
+    }
+
+    /** Siparis onay mesajinin metnini dogrular. */
+    @Step("Siparis onay mesaji <mesaj> olarak gorunur")
+    public void siparisOnayMesajiGorunur(String mesaj) {
+        world().assertOrderConfirmation(mesaj);
+    }
+
+    /** Siparis onay sayfasinda Download Invoice baglantisinin gorundugunu dogrular. */
+    @Step("Fatura indirme baglantisi gorunur")
+    public void faturaIndirmeBaglantisiGorunur() {
+        world().assertInvoiceLinkVisible();
     }
 }

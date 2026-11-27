@@ -39,4 +39,16 @@ public class ButonAdimlari extends AdimTabani {
     public void odemeButonunaMisafirOlarakBasilir() {
         world().proceedToCheckoutAsGuest();
     }
+
+    /** Sepette Proceed To Checkout butonuna basar (giris yapmis kullanici). */
+    @Step("Proceed To Checkout butonuna basilir")
+    public void odemeButonunaBasilir() {
+        world().proceedToCheckout();
+    }
+
+    /** Place Order butonuna basar ve odeme sayfasinin acilmasini bekler. */
+    @Step("Place Order butonuna basilir")
+    public void placeOrderButonunaBasilir() {
+        world().placeOrder();
+    }
 }

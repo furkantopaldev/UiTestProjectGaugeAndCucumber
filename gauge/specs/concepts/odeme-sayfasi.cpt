@@ -1,0 +1,32 @@
+Checkout ve Payment sayfalari: siparisi tamamlama.
+Locator sinifi (bdd/pages): CheckoutPage, PaymentPage, OrderPlacedPage. Bu dosyadaki adimlarin Java karsiliklari (bdd/gauge): ButonAdimlari, MetinKutusuAdimlari, BaslikDogrulamalari, MesajDogrulamalari.
+Bu dosyada 4 concept var. Concept basligi spec satiriyla ayni cumledir; spec'teki tirnakli degerler (ornek "asdasd") basliktaki &lt;parametre&gt; yerine gelir.
+Her concept'in altindaki yildizli satirlar, Java'da gercekten calisan adimlardir.
+
+# Kullanici odemeye gecer
+Giris yapmis kullanici sepet sayfasinda Proceed To Checkout butonuna basar; teslimat ve fatura adresiyle siparis ozeti sayfasi acilir.
+Spec dosyalari: siparis-akisi.spec. Senaryolar: CHK-001, E2E-001.
+
+* Proceed To Checkout butonuna basilir
+* Checkout sayfasi acilir ve teslimat ile fatura adresi gorunur
+
+# Kullanici siparis notuna <metin> yazip Place Order butonuna basar
+Siparis notu kutusuna yazi yazilir ve Place Order butonuyla odeme (Payment) sayfasina gecilir.
+Spec dosyalari: siparis-akisi.spec. Senaryolar: CHK-001, E2E-001.
+
+* Siparis notu olarak <metin> yazilir
+* Place Order butonuna basilir
+
+# Kullanici kart sahibi <ad> kart no <numara> cvc <cvc> son kullanma <ay> ve <yil> ile odemeyi onaylar
+Odeme sayfasindaki kart bilgileri (sahte test karti) doldurulur ve siparis Pay and Confirm Order butonuyla onaylanir.
+Spec dosyalari: siparis-akisi.spec. Senaryolar: CHK-001, E2E-001.
+
+* Kart sahibi <ad> kart no <numara> cvc <cvc> ay <ay> yil <yil> yazilip Pay and Confirm Order butonuna basilir
+
+# Siparis basariyla tamamlanir
+Siparis tamamlaninca "ORDER PLACED!" basligi, "Congratulations! Your order has been confirmed!" mesaji ve Download Invoice baglantisi gorunur.
+Spec dosyalari: siparis-akisi.spec. Senaryolar: CHK-001, E2E-001.
+
+* Siparis verildi basligi "Order Placed!" olarak gorunur
+* Siparis onay mesaji "Congratulations! Your order has been confirmed!" olarak gorunur
+* Fatura indirme baglantisi gorunur

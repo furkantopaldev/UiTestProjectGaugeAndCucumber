@@ -25,6 +25,10 @@ import static com.automationexercise.bdd.pages.HomePage.*;
 import static com.automationexercise.bdd.pages.LoginPage.*;
 import static com.automationexercise.bdd.pages.ProductsPage.*;
 import static com.automationexercise.bdd.pages.SignupPage.*;
+import static com.automationexercise.bdd.pages.CheckoutPage.*;
+import static com.automationexercise.bdd.pages.OrderPlacedPage.*;
+import static com.automationexercise.bdd.pages.PaymentPage.*;
+
 
 /**
  * BDD senaryolarinin ortak "dunyasi": hem Gauge hem Cucumber adimlari bu siniftaki metotlari cagirir.
@@ -423,4 +427,47 @@ public final class BddWorld {
     public void assertStillOnCartPage() {
         Assert.assertTrue(driver.getCurrentUrl().contains("/view_cart"), "Misafir odeme sayfasina gecmemeli");
     }
+
+     /** Giris yapmis kullanici: sepetten odeme adimina gecer. */
+    public void proceedToCheckout() {
+        click(CHECKOUT_BUTTON);
+    }
+
+    public void assertCheckoutPageOpened() {
+        visible(ADDRESS_DELIVERY);
+        visible(ADDRESS_INVOICE);
+    }
+
+    public void writeOrderComment(String text) {
+        type(ORDER_COMMENT, text);
+    }
+
+    /** Place Order: odeme (Payment) sayfasina gecer ve kart alaninin gorunmesini bekler. */
+    public void placeOrder() {
+        click(PLACE_ORDER_BUTTON);
+        until(ExpectedConditions.urlContains("/payment"));
+        visible(CARD_NAME);
+    }
+
+    public void payWithCard(String name, String number, String cvc, String month, String year) {
+        type(CARD_NAME, name);
+        type(CARD_NUMBER, number);
+        type(CARD_CVC, cvc);
+        type(CARD_EXPIRY_MONTH, month);
+        type(CARD_EXPIRY_YEAR, year);
+        click(PAY_BUTTON);
+    }
+
+    public void assertOrderPlacedTitle(String expected) {
+        Assert.assertTrue(text(ORDER_PLACED_TITLE).equalsIgnoreCase(expected), "Siparis basligi: " + expected);
+    }
+
+    public void assertOrderConfirmation(String expected) {
+        Assert.assertTrue(text(ORDER_CONFIRMATION).contains(expected), "Siparis onay mesaji: " + expected);
+    }
+
+    public void assertInvoiceLinkVisible() {
+        visible(DOWNLOAD_INVOICE);
+    }
+
 }

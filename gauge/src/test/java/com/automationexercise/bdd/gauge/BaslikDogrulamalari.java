@@ -26,4 +26,16 @@ public class BaslikDogrulamalari extends AdimTabani {
     public void girisFormuGorunur() {
         world().assertLoginFormDisplayed();
     }
+
+    /** Checkout sayfasinda teslimat adresinin ve fatura adresinin gorundugunu dogrular. */
+    @Step("Checkout sayfasi acilir ve teslimat ile fatura adresi gorunur")
+    public void checkoutSayfasiAcilirVeAdreslerGorunur() {
+        world().assertCheckoutPageOpened();
+    }
+
+    /** Siparis onay sayfasinin basligini dogrular. */
+    @Step("Siparis verildi basligi <baslik> olarak gorunur")
+    public void siparisVerildiBasligiGorunur(String baslik) {
+        world().assertOrderPlacedTitle(baslik);
+    }
 }

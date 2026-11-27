@@ -6,7 +6,7 @@ import org.openqa.selenium.By;
 public final class CartPage {
     public static final By CART_TABLE = By.id("cart_info_table");
     public static final By CART_ROWS = By.cssSelector("#cart_info_table tbody tr");
-    public static final By CHECKOUT_BUTTON = By.cssSelector(".check_out");
+    public static final By CHECKOUT_BUTTON = By.xpath("//a[normalize-space()='Proceed To Checkout']");
     public static final By CHECKOUT_PROMPT = By.xpath("//div[contains(@class,'modal-body')]//p[contains(., 'Register / Login account to proceed on checkout')]");
     public static final By PROMPT_LOGIN_LINK = By.cssSelector(".modal-content a[href='/login']");
 
