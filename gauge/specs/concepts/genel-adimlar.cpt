@@ -1,0 +1,300 @@
+Bu dosya projedeki BUTUN concept'leri tek yerde toplar (daha once dort ayri dosyaydi).
+Concept'ler, spec dosyalarinda ilk kullanildiklari siraya gore dizilidir: spec'i yukaridan asagi okurken burada da yukaridan asagi ilerlersiniz.
+Her concept'in altindaki yildizli satirlar, Java'da gercekten calisan adimlardir (bdd/gauge altindaki adim siniflari).
+Bir spec satirinin concept'ini bulmak icin satirin metnini bu dosyada arayin: concept basligi satirla birebir ayni metindir.
+
+ICINDEKILER (spec dosyasina gore, spec'teki kullanim sirasiyla)
+
+kayit.spec
+   concept: Kullanici ana sayfayi acar
+   concept: Kullanici Signup Login sayfasini acar
+   concept: Kullanici &lt;ad&gt; adi ve &lt;eposta&gt; e-postasi ile kayit formunu baslatir
+   concept: Hesap bilgileri formu doldurulup hesap olusturulur
+   concept: Hesap olusturuldu mesaji gorunur
+   concept: Kullanici Continue butonuna basar
+   concept: Menude giris yapan kullanicinin adi gorunur
+   concept: Kullanici hesabini siler
+   concept: Hesap silindi mesaji gorunur
+   concept: Sistemde kayitli bir kullanici vardir ve oturum kapalidir
+   concept: Kullanici kayitli kullanicinin adi ve e-postasi ile tekrar kayit olmayi dener
+   concept: Kayit reddedilir ve &lt;mesaj&gt; hata mesaji gorunur
+giris.spec
+   concept: Sistemde kayitli bir kullanici vardir ve oturum kapalidir
+   concept: Kullanici kayitli e-posta ve sifresiyle giris yapar
+   concept: Kullanici ana sayfada giris yapmis olarak gorunur
+   concept: Kullanici kayitli e-posta ve &lt;sifre&gt; sifresiyle giris yapar
+   concept: Giris reddedilir ve &lt;mesaj&gt; hata mesaji gorunur
+   concept: Kullanici ana sayfayi acar
+   concept: Kullanici Signup Login sayfasini acar
+   concept: Giris hata mesaji henuz gorunmez
+   concept: Kullanici kayitsiz bir e-posta ve &lt;sifre&gt; sifresiyle giris yapar
+giris-bos-alanlar.spec
+   concept: Kullanici ana sayfayi acar
+   concept: Kullanici Signup Login sayfasini acar
+   concept: Kullanici giris formunu &lt;eposta&gt; e-postasi ve &lt;sifre&gt; sifresiyle gondermeyi dener
+   concept: Giris formu gonderilmez ve e-posta alani &lt;eposta_eksik&gt; sifre alani &lt;sifre_eksik&gt; olarak isaretlenir
+cikis.spec
+   concept: Sistemde kayitli bir kullanici vardir ve giris yapmistir
+   concept: Kullanici oturumu kapatir
+   concept: Cikis sonrasi giris izi kalmaz
+urunler.spec
+   concept: Kullanici ana sayfayi acar
+   concept: Kullanici Products sayfasini acar
+   concept: Urun listesi birden fazla urun icerir
+   concept: Listede &lt;urun&gt; urunu bulunur
+   concept: Kullanici &lt;terim&gt; terimini arar ve sonuclari bekler
+   concept: Arama sonuc listesi bos olur
+urun-arama.spec
+   concept: Kullanici ana sayfayi acar
+   concept: Kullanici Products sayfasini acar
+   concept: Kullanici &lt;terim&gt; terimini arar ve sonuclari bekler
+   concept: Arama sonuclari bos degildir ve hepsi &lt;terim&gt; terimini icerir
+sepet-odeme.spec
+   concept: Kullanici ana sayfayi acar
+   concept: Kullanici Products sayfasini acar
+   concept: Kullanici &lt;id&gt; numarali urunu sepete ekleyip sepete gider
+   concept: Sepette &lt;adet&gt; urun satiri vardir
+   concept: &lt;id&gt; numarali urunun adi &lt;ad&gt; kategorisi &lt;kategori&gt; fiyati &lt;fiyat&gt; adedi &lt;adet&gt; toplami &lt;toplam&gt; olarak gorunur
+   concept: Kullanici misafir olarak odemeye gecmeyi dener
+   concept: Odeme icin giris uyarisi gorunur
+   concept: Kullanici sepet sayfasinda kalir
+
+# Kullanici ana sayfayi acar
+Tarayici acilir ve test sitesinin ana sayfasi yuklenir. Hemen her senaryonun ilk adimidir.
+Spec dosyalari: giris-bos-alanlar.spec, giris.spec, kayit.spec, sepet-odeme.spec, urun-arama.spec, urunler.spec. Senaryolar: 11 case'te kullanilir (ornek: AUTH-001, AUTH-015, AUTH-016, AUTH-017, AUTH-018 ve digerleri).
+
+* Ana sayfa acilir ve dogrulanir
+
+# Kullanici Signup Login sayfasini acar
+Ustteki menuden giris ve kayit sayfasi acilir. Sayfada solda giris (Login to your account), sagda yeni kayit (New User Signup!) bolumu bulunur.
+Spec dosyalari: giris-bos-alanlar.spec, giris.spec, kayit.spec. Senaryolar: AUTH-001, AUTH-015, AUTH-016, AUTH-017, AUTH-018.
+
+* Signup Login sayfasi acilir
+
+# Kullanici <ad> adi ve <eposta> e-postasi ile kayit formunu baslatir
+Giris sayfasinin sag tarafindaki yeni kayit bolumune ad ve e-posta yazilir ve Signup butonuna basilir.
+Spec dosyalari: kayit.spec. Senaryolar: AUTH-001.
+
+* Kayit formuna <ad> adi ve <eposta> e-postasi yazilip Signup butonuna basilir
+
+# Hesap bilgileri formu doldurulup hesap olusturulur
+Hesap bilgileri formundaki butun zorunlu alanlar gecerli degerlerle doldurulur ve Create Account butonuna basilir.
+Spec dosyalari: kayit.spec. Senaryolar: AUTH-001.
+
+* Hesap bilgileri formu doldurulup Create Account butonuna basilir
+
+# Hesap olusturuldu mesaji gorunur
+Hesap basariyla olusunca "ACCOUNT CREATED!" sayfasi gorunur.
+Spec dosyalari: kayit.spec. Senaryolar: AUTH-001.
+
+* Hesap olusturuldu basligi "Account Created!" olarak gorunur
+
+# Kullanici Continue butonuna basar
+Hesap olusturuldu sayfasindan ana sayfaya donulur ve kullanici giris yapmis olur.
+Spec dosyalari: kayit.spec. Senaryolar: AUTH-001.
+
+* Continue butonuna basilir
+
+# Menude giris yapan kullanicinin adi gorunur
+Giris yapmis kullanicinin adi ustteki menude "Logged in as" yazisiyla birlikte gosterilir ve kayit sirasinda girilen adla ayni olmalidir.
+Spec dosyalari: kayit.spec. Senaryolar: AUTH-001.
+
+* Menudeki kullanici adi kayit adiyla ayni gorunur
+
+# Kullanici hesabini siler
+Test hesabi menudeki "Delete Account" baglantisiyla silinir (sitede cop veri birakmamak icin).
+Spec dosyalari: kayit.spec. Senaryolar: AUTH-001.
+
+* Hesap silinir
+
+# Hesap silindi mesaji gorunur
+Hesap silinince "ACCOUNT DELETED!" sayfasi gorunur.
+Spec dosyalari: kayit.spec. Senaryolar: AUTH-001.
+
+* Hesap silindi basligi "Account Deleted!" olarak gorunur
+
+# Yeni bir kullanici kaydedilir
+Sifirdan yeni bir kullanici olusturulur: Signup, hesap bilgileri formu, hesabi olusturma ve ana sayfaya donus. Sonunda kullanici giris yapmis halde ana sayfadadir. Bircok senaryonun hazirlik adimidir. Test bitince hesap otomatik silinir.
+Spec dosyalari: cikis.spec, giris.spec, kayit.spec. Senaryolar: AUTH-002, AUTH-013, AUTH-014, AUTH-019.
+
+* Ana sayfa acilir ve dogrulanir
+* Signup Login sayfasi acilir
+* Kayit formuna "benzersiz bir ad" adi ve "benzersiz bir e-posta" e-postasi yazilip Signup butonuna basilir
+* Hesap bilgileri formu doldurulup Create Account butonuna basilir
+* Hesap olusturuldu basligi "Account Created!" olarak gorunur
+* Continue butonuna basilir
+* Menudeki kullanici adi kayit adiyla ayni gorunur
+
+# Sistemde kayitli bir kullanici vardir ve oturum kapalidir
+Senaryonun baslangic durumu: sistemde kayitli bir kullanici var ama oturumu kapali. Once kullanici kaydedilir, sonra cikis yapilir.
+Spec dosyalari: giris.spec, kayit.spec. Senaryolar: AUTH-002, AUTH-013, AUTH-014.
+
+* Yeni bir kullanici kaydedilir
+* Logout baglantisina basilir
+* Menude Signup Login baglantisi gorunur
+
+# Kullanici kayitli kullanicinin adi ve e-postasi ile tekrar kayit olmayi dener
+Daha once kayit olmus kullanicinin adi ve e-postasi, yeni kayit bolumune yazilir ve Signup butonuna basilir.
+Spec dosyalari: kayit.spec. Senaryolar: AUTH-002.
+
+* Kayitli kullanicinin adi ve e-postasi kayit formuna yazilip Signup butonuna basilir
+
+# Kayit reddedilir ve <mesaj> hata mesaji gorunur
+Kayit reddedilir: hesap bilgileri formu acilmaz, sayfada hata mesaji gorunur ve kullanici giris sayfasinda kalir.
+Spec dosyalari: kayit.spec. Senaryolar: AUTH-002.
+
+* Kayit hata mesaji <mesaj> olarak gorunur
+* Login sayfasinda giris formu gorunur
+
+# Kullanici kayitli e-posta ve sifresiyle giris yapar
+Kayitli kullanici, kayit olurken kullandigi e-posta ve sifreyle giris yapar.
+Spec dosyalari: giris.spec. Senaryolar: AUTH-013.
+
+* Signup Login sayfasi acilir
+* Kayitli e-posta ve sifre yazilip Login butonuna basilir
+
+# Kullanici ana sayfada giris yapmis olarak gorunur
+Basarili giristen sonra menude kullanicinin adi ve Logout baglantisi gorunur.
+Spec dosyalari: giris.spec. Senaryolar: AUTH-013.
+
+* Menudeki kullanici adi kayit adiyla ayni gorunur
+* Menude Logout baglantisi gorunur
+
+# Kullanici kayitli e-posta ve <sifre> sifresiyle giris yapar
+Kayitli e-posta ile, ama kayitli olmayan bir sifreyle giris denenir.
+Spec dosyalari: giris.spec. Senaryolar: AUTH-014.
+
+* Signup Login sayfasi acilir
+* Kayitli e-posta ve <sifre> sifresi yazilip Login butonuna basilir
+
+# Giris reddedilir ve <mesaj> hata mesaji gorunur
+Giris basarisiz olur: hata mesaji gosterilir ve oturum acilmaz.
+Spec dosyalari: giris.spec. Senaryolar: AUTH-014, AUTH-015.
+
+* Giris hata mesaji <mesaj> olarak gorunur
+* Login sayfasinda kalinir
+* Kullanici giris yapmamis durumdadir
+
+# Giris hata mesaji henuz gorunmez
+Giris denenmeden once ekranda hata mesaji olmadigi kontrol edilir ("once yoktu, sonra cikti" kaniti).
+Spec dosyalari: giris.spec. Senaryolar: AUTH-015.
+
+* Giris hata mesaji gorunmez
+
+# Kullanici kayitsiz bir e-posta ve <sifre> sifresiyle giris yapar
+Sistemde kayitli olmayan bir e-posta ve verilen sifreyle giris denenir.
+Spec dosyalari: giris.spec. Senaryolar: AUTH-015.
+
+* Signup Login sayfasi acilir
+* Kayitsiz e-posta ve <sifre> sifresi yazilip Login butonuna basilir
+
+# Kullanici giris formunu <eposta> e-postasi ve <sifre> sifresiyle gondermeyi dener
+Giris formu verilen degerlerle doldurulup gonderilir. Deger "(bos)" ise o alan bos birakilir. Giris sayfasi onceden acik olmalidir.
+Spec dosyalari: giris-bos-alanlar.spec. Senaryolar: AUTH-016, AUTH-017, AUTH-018.
+
+* Giris formuna <eposta> e-postasi ve <sifre> sifresi yazilip Login butonuna basilir; bos verilen alan bos birakilir
+
+# Giris formu gonderilmez ve e-posta alani <eposta_eksik> sifre alani <sifre_eksik> olarak isaretlenir
+Bos alan nedeniyle tarayici formu gondermez: bos birakilan alan zorunlu alan uyarisi verir, sayfa degismez ve sunucudan hata mesaji gelmez. Durumlar evet ya da hayir olarak verilir.
+Spec dosyalari: giris-bos-alanlar.spec. Senaryolar: AUTH-016, AUTH-017, AUTH-018.
+
+* E-posta alani zorunlu alan durumu <eposta_eksik> olur
+* Sifre alani zorunlu alan durumu <sifre_eksik> olur
+* Login sayfasinda kalinir
+* Giris hata mesaji gorunmez
+
+# Sistemde kayitli bir kullanici vardir ve giris yapmistir
+Senaryonun baslangic durumu: sistemde kayitli bir kullanici var ve oturumu acik.
+Spec dosyalari: cikis.spec. Senaryolar: AUTH-019.
+
+* Yeni bir kullanici kaydedilir
+
+# Kullanici oturumu kapatir
+Giris yapmis kullanici menuden cikis yapar ve giris sayfasina doner.
+Spec dosyalari: cikis.spec. Senaryolar: AUTH-019.
+
+* Logout baglantisina basilir
+* Login sayfasinda giris formu gorunur
+
+# Cikis sonrasi giris izi kalmaz
+Cikis yapildiktan sonra menude giris izi kalmadigi, ana sayfaya gidilince de oturumun kapali oldugu kontrol edilir.
+Spec dosyalari: cikis.spec. Senaryolar: AUTH-019.
+
+* Menude Signup Login baglantisi gorunur
+* Menude Logged in as yazisi gorunmez
+* Ana sayfaya gidilir
+* Menude Signup Login baglantisi gorunur
+* Kullanici giris yapmamis durumdadir
+
+# Kullanici Products sayfasini acar
+Ustteki menuden urunler sayfasi acilir ve "ALL PRODUCTS" basliginin gorundugu kontrol edilir.
+Spec dosyalari: sepet-odeme.spec, urun-arama.spec, urunler.spec. Senaryolar: CART-001, CHK-002, PROD-001, PROD-003, PROD-004, PROD-006.
+
+* Products sayfasi acilir
+
+# Urun listesi birden fazla urun icerir
+Urun listesinin bos ya da tek urunlu olmadigi kontrol edilir (belirli bir sayi beklenmez, katalog degisebilir).
+Spec dosyalari: urunler.spec. Senaryolar: PROD-001.
+
+* Urun listesinde birden fazla urun bulunur
+
+# Listede <urun> urunu bulunur
+Bilinen bir urunun listede yer aldigi kontrol edilir.
+Spec dosyalari: urunler.spec. Senaryolar: PROD-001.
+
+* Urun listesinde <urun> urunu vardir
+
+# Kullanici <terim> terimini arar ve sonuclari bekler
+Arama kutusuna terim yazilir, arama butonuna basilir ve sonuc sayfasinin yuklenmesi beklenir.
+Spec dosyalari: urun-arama.spec, urunler.spec. Senaryolar: PROD-003, PROD-004, PROD-006.
+
+* Arama kutusuna <terim> yazilip arama yapilir
+
+# Arama sonuc listesi bos olur
+Var olmayan bir terim aratilinca hicbir urun listelenmez ve sayfa hata vermez.
+Spec dosyalari: urunler.spec. Senaryolar: PROD-006.
+
+* Arama sonuc listesi bostur
+
+# Arama sonuclari bos degildir ve hepsi <terim> terimini icerir
+Arama sonucunda en az bir urun listelenir ve listelenen her urunun adinda aranan terim gecer (harf buyuklugu onemsizdir).
+Spec dosyalari: urun-arama.spec. Senaryolar: PROD-003, PROD-004.
+
+* Arama sonuc listesi bos degildir
+* Sonuc listesindeki her urun <terim> terimini icerir
+
+# Kullanici <id> numarali urunu sepete ekleyip sepete gider
+Urun kartinin uzerine gelinince cikan "Add to cart" butonuna basilir, "Added!" penceresindeki "View Cart" baglantisiyla sepete gidilir.
+Spec dosyalari: sepet-odeme.spec. Senaryolar: CART-001, CHK-002.
+
+* <id> numarali urun sepete eklenir ve sepete gidilir
+
+# Sepette <adet> urun satiri vardir
+Sepet tablosundaki satir sayisi kontrol edilir.
+Spec dosyalari: sepet-odeme.spec. Senaryolar: CART-001.
+
+* Sepet tablosunda <adet> satir bulunur
+
+# <id> numarali urunun adi <ad> kategorisi <kategori> fiyati <fiyat> adedi <adet> toplami <toplam> olarak gorunur
+Sepet satirinda urunun adi, kategorisi, birim fiyati, adedi ve satir toplami kontrol edilir.
+Spec dosyalari: sepet-odeme.spec. Senaryolar: CART-001.
+
+* <id> numarali urunun sepet satirinda ad <ad> kategori <kategori> fiyat <fiyat> adet <adet> ve toplam <toplam> degerleri vardir
+
+# Kullanici misafir olarak odemeye gecmeyi dener
+Giris yapmamis (misafir) kullanici sepet sayfasinda "Proceed To Checkout" butonuna basar.
+Spec dosyalari: sepet-odeme.spec. Senaryolar: CHK-002.
+
+* Proceed To Checkout butonuna misafir olarak basilir
+
+# Odeme icin giris uyarisi gorunur
+Misafir odemeye gecemez; "Register / Login account to proceed on checkout" uyarisi ve giris baglantisi gorunur.
+Spec dosyalari: sepet-odeme.spec. Senaryolar: CHK-002.
+
+* Misafire giris ya da kayit uyarisi gorunur
+
+# Kullanici sepet sayfasinda kalir
+Misafir odeme sayfasina gecemedigi icin sepet sayfasinda kalir.
+Spec dosyalari: sepet-odeme.spec. Senaryolar: CHK-002.
+
+* Sepet sayfasinda kalinir

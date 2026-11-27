@@ -1,0 +1,129 @@
+{
+  "uuid": "7fb25f09-c57b-435a-85aa-33667d9f92e9",
+  "historyId": "35e4c69e4f5c01b70a171bd0943eaca9687be7c810f92f70b922dc39449c28c7",
+  "testCaseId": "35e4c69e4f5c01b70a171bd0943eaca9687be7c810f92f70b922dc39449c28c7",
+  "fullName": "specs/02-urunler/urun-arama:13",
+  "name": "PROD-003 PROD-004 Var olan urunu arama, buyuk ve kucuk harf",
+  "links": [],
+  "labels": [
+    {
+      "name": "host",
+      "value": "N101146"
+    },
+    {
+      "name": "thread",
+      "value": "runner-0"
+    },
+    {
+      "name": "framework",
+      "value": "gauge"
+    },
+    {
+      "name": "suite",
+      "value": "Urunler (Products): arama ve harf buyuklugu"
+    },
+    {
+      "name": "parentSuite",
+      "value": "specs/02-urunler"
+    },
+    {
+      "name": "package",
+      "value": "specs.02-urunler.urun-arama"
+    },
+    {
+      "name": "tag",
+      "value": "urunler"
+    },
+    {
+      "name": "tag",
+      "value": "arama"
+    },
+    {
+      "name": "tag",
+      "value": "pozitif"
+    },
+    {
+      "name": "tag",
+      "value": "esdeger-bolum"
+    },
+    {
+      "name": "tag",
+      "value": "PROD-003"
+    },
+    {
+      "name": "tag",
+      "value": "PROD-004"
+    },
+    {
+      "name": "feature",
+      "value": "Urunler (Products): arama ve harf buyuklugu"
+    }
+  ],
+  "status": "passed",
+  "start": 1795698861657,
+  "stop": 1795698865779,
+  "steps": [
+    {
+      "name": "Kullanici ana sayfayi acar",
+      "status": "passed",
+      "start": 1795698861657,
+      "stop": 1795698861700,
+      "steps": [
+        {
+          "name": "Ana sayfa acilir ve dogrulanir",
+          "status": "passed",
+          "start": 1795698861669,
+          "stop": 1795698861700
+        }
+      ]
+    },
+    {
+      "name": "Kullanici Products sayfasini acar",
+      "status": "passed",
+      "start": 1795698861701,
+      "stop": 1795698864268,
+      "steps": [
+        {
+          "name": "Products sayfasi acilir",
+          "status": "passed",
+          "start": 1795698861709,
+          "stop": 1795698864267
+        }
+      ]
+    },
+    {
+      "name": "Kullanici \u0060JEANS\u0060 terimini arar ve sonuclari bekler",
+      "status": "passed",
+      "start": 1795698864269,
+      "stop": 1795698865524,
+      "steps": [
+        {
+          "name": "Arama kutusuna \u0060JEANS\u0060 yazilip arama yapilir",
+          "status": "passed",
+          "start": 1795698864275,
+          "stop": 1795698865524
+        }
+      ]
+    },
+    {
+      "name": "Arama sonuclari bos degildir ve hepsi \u0060JEANS\u0060 terimini icerir",
+      "status": "passed",
+      "start": 1795698865525,
+      "stop": 1795698865540,
+      "steps": [
+        {
+          "name": "Arama sonuc listesi bos degildir",
+          "status": "passed",
+          "start": 1795698865529,
+          "stop": 1795698865533
+        },
+        {
+          "name": "Sonuc listesindeki her urun \u0060JEANS\u0060 terimini icerir",
+          "status": "passed",
+          "start": 1795698865536,
+          "stop": 1795698865539
+        }
+      ]
+    }
+  ]
+}

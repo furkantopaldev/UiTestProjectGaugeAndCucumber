@@ -1,0 +1,167 @@
+{
+  "uuid": "07967bb1-33a2-4649-8826-39f0c1cbc986",
+  "historyId": "eb1bd054a135269aa4f2e7f5c2a5a93e859aa9bc06ca826b1db5ae9eeb3b3e79",
+  "testCaseId": "eb1bd054a135269aa4f2e7f5c2a5a93e859aa9bc06ca826b1db5ae9eeb3b3e79",
+  "fullName": "specs/01-kimlik-dogrulama/kayit:24",
+  "name": "AUTH-002 Kayitli e-posta ile tekrar kayit",
+  "links": [],
+  "labels": [
+    {
+      "name": "host",
+      "value": "N101146"
+    },
+    {
+      "name": "thread",
+      "value": "runner-0"
+    },
+    {
+      "name": "framework",
+      "value": "gauge"
+    },
+    {
+      "name": "suite",
+      "value": "Kayit (Register)"
+    },
+    {
+      "name": "parentSuite",
+      "value": "specs/01-kimlik-dogrulama"
+    },
+    {
+      "name": "package",
+      "value": "specs.01-kimlik-dogrulama.kayit"
+    },
+    {
+      "name": "tag",
+      "value": "kimlik-dogrulama"
+    },
+    {
+      "name": "tag",
+      "value": "kayit"
+    },
+    {
+      "name": "tag",
+      "value": "negatif"
+    },
+    {
+      "name": "tag",
+      "value": "kritik"
+    },
+    {
+      "name": "tag",
+      "value": "AUTH-002"
+    },
+    {
+      "name": "feature",
+      "value": "Kayit (Register)"
+    }
+  ],
+  "status": "passed",
+  "start": 1795698838351,
+  "stop": 1795698848996,
+  "steps": [
+    {
+      "name": "Sistemde kayitli bir kullanici vardir ve oturum kapalidir",
+      "status": "passed",
+      "start": 1795698838352,
+      "stop": 1795698844939,
+      "steps": [
+        {
+          "name": "Yeni bir kullanici kaydedilir",
+          "status": "passed",
+          "start": 1795698838352,
+          "stop": 1795698844118,
+          "steps": [
+            {
+              "name": "Ana sayfa acilir ve dogrulanir",
+              "status": "passed",
+              "start": 1795698838358,
+              "stop": 1795698838389
+            },
+            {
+              "name": "Signup Login sayfasi acilir",
+              "status": "passed",
+              "start": 1795698838399,
+              "stop": 1795698839310
+            },
+            {
+              "name": "Kayit formuna \u0060benzersiz bir ad\u0060 adi ve \u0060benzersiz bir e-posta\u0060 e-postasi yazilip Signup butonuna basilir",
+              "status": "passed",
+              "start": 1795698839317,
+              "stop": 1795698839972
+            },
+            {
+              "name": "Hesap bilgileri formu doldurulup Create Account butonuna basilir",
+              "status": "passed",
+              "start": 1795698839980,
+              "stop": 1795698842028
+            },
+            {
+              "name": "Hesap olusturuldu basligi \u0060Account Created!\u0060 olarak gorunur",
+              "status": "passed",
+              "start": 1795698842041,
+              "stop": 1795698842066
+            },
+            {
+              "name": "Continue butonuna basilir",
+              "status": "passed",
+              "start": 1795698842080,
+              "stop": 1795698844009
+            },
+            {
+              "name": "Menudeki kullanici adi kayit adiyla ayni gorunur",
+              "status": "passed",
+              "start": 1795698844041,
+              "stop": 1795698844115
+            }
+          ]
+        },
+        {
+          "name": "Logout baglantisina basilir",
+          "status": "passed",
+          "start": 1795698844132,
+          "stop": 1795698844918
+        },
+        {
+          "name": "Menude Signup Login baglantisi gorunur",
+          "status": "passed",
+          "start": 1795698844923,
+          "stop": 1795698844938
+        }
+      ]
+    },
+    {
+      "name": "Kullanici kayitli kullanicinin adi ve e-postasi ile tekrar kayit olmayi dener",
+      "status": "passed",
+      "start": 1795698844940,
+      "stop": 1795698845179,
+      "steps": [
+        {
+          "name": "Kayitli kullanicinin adi ve e-postasi kayit formuna yazilip Signup butonuna basilir",
+          "status": "passed",
+          "start": 1795698844949,
+          "stop": 1795698845178
+        }
+      ]
+    },
+    {
+      "name": "Kayit reddedilir ve \u0060Email Address already exist!\u0060 hata mesaji gorunur",
+      "status": "passed",
+      "start": 1795698845186,
+      "stop": 1795698845574,
+      "steps": [
+        {
+          "name": "Kayit hata mesaji \u0060Email Address already exist!\u0060 olarak gorunur",
+          "status": "passed",
+          "start": 1795698845191,
+          "stop": 1795698845554
+        },
+        {
+          "name": "Login sayfasinda giris formu gorunur",
+          "status": "passed",
+          "start": 1795698845559,
+          "stop": 1795698845573
+        }
+      ]
+    }
+  ]
+}

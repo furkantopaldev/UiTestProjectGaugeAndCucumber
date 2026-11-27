@@ -1,0 +1,317 @@
+{"logLevel":"debug","message":"multithreading is set to false"}
+{"logLevel":"debug","message":"Using reflection to scan dependencies for gauge implementations..."}
+SLF4J: Failed to load class "org.slf4j.impl.StaticLoggerBinder".
+SLF4J: Defaulting to no-operation (NOP) logger implementation
+SLF4J: See http://www.slf4j.org/codes.html#StaticLoggerBinder for further details.
+{"logLevel":"debug","message":"gauge-java took 1666milliseconds to load and scan. This should be less than 'runner_connection_timeout' config value."}
+{"logLevel":"debug","message":"run 'gauge config runner_connection_timeout' and verify that it is < 1666"}
+{"logLevel":"debug","message":"starting gRPC server..."}
+{"logLevel":"debug","message":"started gRPC server on port 51254"}
+{"logLevel":"info","message":"Listening on port:51254"}
+{"logLevel":"debug","message":"Scanning packages for steps"}
+{"logLevel":"debug","message":"Comparing 'com.automationexercise.bdd.gauge.SepetDogrulamalari.sepetSatiriDogrulanir' and 'com.automationexercise.bdd.gauge.SepetDogrulamalari.sepetSatiriDogrulanir'"}
+{"logLevel":"debug","message":"Found {} numarali urunun sepet satirinda ad {} kategori {} fiyat {} adet {} ve toplam {} degerleri vardir in current project scope."}
+{"logLevel":"debug","message":"Comparing 'com.automationexercise.bdd.gauge.MenuDogrulamalari.kullaniciAdiMenudeGorunmez' and 'com.automationexercise.bdd.gauge.MenuDogrulamalari.kullaniciAdiMenudeGorunmez'"}
+{"logLevel":"debug","message":"Found Menude Logged in as yazisi gorunmez in current project scope."}
+{"logLevel":"debug","message":"Comparing 'com.automationexercise.bdd.gauge.MenuDogrulamalari.kullaniciAdiMenudeGorunur' and 'com.automationexercise.bdd.gauge.MenuDogrulamalari.kullaniciAdiMenudeGorunur'"}
+{"logLevel":"debug","message":"Found Menudeki kullanici adi kayit adiyla ayni gorunur in current project scope."}
+{"logLevel":"debug","message":"Comparing 'com.automationexercise.bdd.gauge.BaslikDogrulamalari.girisFormuGorunur' and 'com.automationexercise.bdd.gauge.BaslikDogrulamalari.girisFormuGorunur'"}
+{"logLevel":"debug","message":"Found Login sayfasinda giris formu gorunur in current project scope."}
+{"logLevel":"debug","message":"Comparing 'com.automationexercise.bdd.gauge.ButonAdimlari.continueButonunaBasilir' and 'com.automationexercise.bdd.gauge.ButonAdimlari.continueButonunaBasilir'"}
+{"logLevel":"debug","message":"Found Continue butonuna basilir in current project scope."}
+{"logLevel":"debug","message":"Comparing 'com.automationexercise.bdd.gauge.MesajDogrulamalari.girisHataMesajiGorunur' and 'com.automationexercise.bdd.gauge.MesajDogrulamalari.girisHataMesajiGorunur'"}
+{"logLevel":"debug","message":"Found Giris hata mesaji {} olarak gorunur in current project scope."}
+{"logLevel":"debug","message":"Comparing 'com.automationexercise.bdd.gauge.MetinKutusuAdimlari.kayitliBilgilerleGirisYapilir' and 'com.automationexercise.bdd.gauge.MetinKutusuAdimlari.kayitliBilgilerleGirisYapilir'"}
+{"logLevel":"debug","message":"Found Kayitli e-posta ve sifre yazilip Login butonuna basilir in current project scope."}
+{"logLevel":"debug","message":"Comparing 'com.automationexercise.bdd.gauge.NavigasyonAdimlari.anaSayfayaGidilir' and 'com.automationexercise.bdd.gauge.NavigasyonAdimlari.anaSayfayaGidilir'"}
+{"logLevel":"debug","message":"Found Ana sayfaya gidilir in current project scope."}
+{"logLevel":"debug","message":"Comparing 'com.automationexercise.bdd.gauge.MetinKutusuAdimlari.girisFormuGonderilir' and 'com.automationexercise.bdd.gauge.MetinKutusuAdimlari.girisFormuGonderilir'"}
+{"logLevel":"debug","message":"Found Giris formuna {} e-postasi ve {} sifresi yazilip Login butonuna basilir; bos verilen alan bos birakilir in current project scope."}
+{"logLevel":"debug","message":"Comparing 'com.automationexercise.bdd.gauge.FormVeAdresDogrulamalari.epostaAlaniZorunluDurumu' and 'com.automationexercise.bdd.gauge.FormVeAdresDogrulamalari.epostaAlaniZorunluDurumu'"}
+{"logLevel":"debug","message":"Found E-posta alani zorunlu alan durumu {} olur in current project scope."}
+{"logLevel":"debug","message":"Comparing 'com.automationexercise.bdd.gauge.UrunListesiDogrulamalari.aramaSonuclariBostur' and 'com.automationexercise.bdd.gauge.UrunListesiDogrulamalari.aramaSonuclariBostur'"}
+{"logLevel":"debug","message":"Found Arama sonuc listesi bostur in current project scope."}
+{"logLevel":"debug","message":"Comparing 'com.automationexercise.bdd.gauge.MetinKutusuAdimlari.urunAranir' and 'com.automationexercise.bdd.gauge.MetinKutusuAdimlari.urunAranir'"}
+{"logLevel":"debug","message":"Found Arama kutusuna {} yazilip arama yapilir in current project scope."}
+{"logLevel":"debug","message":"Comparing 'com.automationexercise.bdd.gauge.ButonAdimlari.urunSepeteEklenipSepeteGidilir' and 'com.automationexercise.bdd.gauge.ButonAdimlari.urunSepeteEklenipSepeteGidilir'"}
+{"logLevel":"debug","message":"Found {} numarali urun sepete eklenir ve sepete gidilir in current project scope."}
+{"logLevel":"debug","message":"Comparing 'com.automationexercise.bdd.gauge.UrunListesiDogrulamalari.sonuclarTerimiIcerir' and 'com.automationexercise.bdd.gauge.UrunListesiDogrulamalari.sonuclarTerimiIcerir'"}
+{"logLevel":"debug","message":"Found Sonuc listesindeki her urun {} terimini icerir in current project scope."}
+{"logLevel":"debug","message":"Comparing 'com.automationexercise.bdd.gauge.NavigasyonAdimlari.anaSayfaAcilirVeDogrulanir' and 'com.automationexercise.bdd.gauge.NavigasyonAdimlari.anaSayfaAcilirVeDogrulanir'"}
+{"logLevel":"debug","message":"Found Ana sayfa acilir ve dogrulanir in current project scope."}
+{"logLevel":"debug","message":"Comparing 'com.automationexercise.bdd.gauge.ButonAdimlari.logoutBaglantisinaBasilir' and 'com.automationexercise.bdd.gauge.ButonAdimlari.logoutBaglantisinaBasilir'"}
+{"logLevel":"debug","message":"Found Logout baglantisina basilir in current project scope."}
+{"logLevel":"debug","message":"Comparing 'com.automationexercise.bdd.gauge.MesajDogrulamalari.misafirUyarisiGorunur' and 'com.automationexercise.bdd.gauge.MesajDogrulamalari.misafirUyarisiGorunur'"}
+{"logLevel":"debug","message":"Found Misafire giris ya da kayit uyarisi gorunur in current project scope."}
+{"logLevel":"debug","message":"Comparing 'com.automationexercise.bdd.gauge.FormVeAdresDogrulamalari.sifreAlaniZorunluDurumu' and 'com.automationexercise.bdd.gauge.FormVeAdresDogrulamalari.sifreAlaniZorunluDurumu'"}
+{"logLevel":"debug","message":"Found Sifre alani zorunlu alan durumu {} olur in current project scope."}
+{"logLevel":"debug","message":"Comparing 'com.automationexercise.bdd.gauge.FormVeAdresDogrulamalari.sepetSayfasindaKalinir' and 'com.automationexercise.bdd.gauge.FormVeAdresDogrulamalari.sepetSayfasindaKalinir'"}
+{"logLevel":"debug","message":"Found Sepet sayfasinda kalinir in current project scope."}
+{"logLevel":"debug","message":"Comparing 'com.automationexercise.bdd.gauge.MenuDogrulamalari.signupLoginBaglantisiGorunur' and 'com.automationexercise.bdd.gauge.MenuDogrulamalari.signupLoginBaglantisiGorunur'"}
+{"logLevel":"debug","message":"Found Menude Signup Login baglantisi gorunur in current project scope."}
+{"logLevel":"debug","message":"Comparing 'com.automationexercise.bdd.gauge.MetinKutusuAdimlari.mevcutKullaniciIleTekrarKayitDenenir' and 'com.automationexercise.bdd.gauge.MetinKutusuAdimlari.mevcutKullaniciIleTekrarKayitDenenir'"}
+{"logLevel":"debug","message":"Found Kayitli kullanicinin adi ve e-postasi kayit formuna yazilip Signup butonuna basilir in current project scope."}
+{"logLevel":"debug","message":"Comparing 'com.automationexercise.bdd.gauge.BaslikDogrulamalari.hesapOlusturulduBasligiGorunur' and 'com.automationexercise.bdd.gauge.BaslikDogrulamalari.hesapOlusturulduBasligiGorunur'"}
+{"logLevel":"debug","message":"Found Hesap olusturuldu basligi {} olarak gorunur in current project scope."}
+{"logLevel":"debug","message":"Comparing 'com.automationexercise.bdd.gauge.MesajDogrulamalari.kayitHataMesajiGorunur' and 'com.automationexercise.bdd.gauge.MesajDogrulamalari.kayitHataMesajiGorunur'"}
+{"logLevel":"debug","message":"Found Kayit hata mesaji {} olarak gorunur in current project scope."}
+{"logLevel":"debug","message":"Comparing 'com.automationexercise.bdd.gauge.ButonAdimlari.odemeButonunaMisafirOlarakBasilir' and 'com.automationexercise.bdd.gauge.ButonAdimlari.odemeButonunaMisafirOlarakBasilir'"}
+{"logLevel":"debug","message":"Found Proceed To Checkout butonuna misafir olarak basilir in current project scope."}
+{"logLevel":"debug","message":"Comparing 'com.automationexercise.bdd.gauge.NavigasyonAdimlari.urunlerSayfasiAcilir' and 'com.automationexercise.bdd.gauge.NavigasyonAdimlari.urunlerSayfasiAcilir'"}
+{"logLevel":"debug","message":"Found Products sayfasi acilir in current project scope."}
+{"logLevel":"debug","message":"Comparing 'com.automationexercise.bdd.gauge.MesajDogrulamalari.girisHataMesajiGorunmez' and 'com.automationexercise.bdd.gauge.MesajDogrulamalari.girisHataMesajiGorunmez'"}
+{"logLevel":"debug","message":"Found Giris hata mesaji gorunmez in current project scope."}
+{"logLevel":"debug","message":"Comparing 'com.automationexercise.bdd.gauge.UrunListesiDogrulamalari.aramaSonuclariBosDegildir' and 'com.automationexercise.bdd.gauge.UrunListesiDogrulamalari.aramaSonuclariBosDegildir'"}
+{"logLevel":"debug","message":"Found Arama sonuc listesi bos degildir in current project scope."}
+{"logLevel":"debug","message":"Comparing 'com.automationexercise.bdd.gauge.UrunListesiDogrulamalari.urunListesiBirdenFazlaUrunIcerir' and 'com.automationexercise.bdd.gauge.UrunListesiDogrulamalari.urunListesiBirdenFazlaUrunIcerir'"}
+{"logLevel":"debug","message":"Found Urun listesinde birden fazla urun bulunur in current project scope."}
+{"logLevel":"debug","message":"Comparing 'com.automationexercise.bdd.gauge.ButonAdimlari.hesapSilinir' and 'com.automationexercise.bdd.gauge.ButonAdimlari.hesapSilinir'"}
+{"logLevel":"debug","message":"Found Hesap silinir in current project scope."}
+{"logLevel":"debug","message":"Comparing 'com.automationexercise.bdd.gauge.MetinKutusuAdimlari.kayitFormuBaslatilir' and 'com.automationexercise.bdd.gauge.MetinKutusuAdimlari.kayitFormuBaslatilir'"}
+{"logLevel":"debug","message":"Found Kayit formuna {} adi ve {} e-postasi yazilip Signup butonuna basilir in current project scope."}
+{"logLevel":"debug","message":"Comparing 'com.automationexercise.bdd.gauge.SepetDogrulamalari.sepetSatirSayisiDogrulanir' and 'com.automationexercise.bdd.gauge.SepetDogrulamalari.sepetSatirSayisiDogrulanir'"}
+{"logLevel":"debug","message":"Found Sepet tablosunda {} satir bulunur in current project scope."}
+{"logLevel":"debug","message":"Comparing 'com.automationexercise.bdd.gauge.MetinKutusuAdimlari.kayitsizEpostaIleGirisYapilir' and 'com.automationexercise.bdd.gauge.MetinKutusuAdimlari.kayitsizEpostaIleGirisYapilir'"}
+{"logLevel":"debug","message":"Found Kayitsiz e-posta ve {} sifresi yazilip Login butonuna basilir in current project scope."}
+{"logLevel":"debug","message":"Comparing 'com.automationexercise.bdd.gauge.UrunListesiDogrulamalari.listedeUrunVardir' and 'com.automationexercise.bdd.gauge.UrunListesiDogrulamalari.listedeUrunVardir'"}
+{"logLevel":"debug","message":"Found Urun listesinde {} urunu vardir in current project scope."}
+{"logLevel":"debug","message":"Comparing 'com.automationexercise.bdd.gauge.NavigasyonAdimlari.signupLoginSayfasiAcilir' and 'com.automationexercise.bdd.gauge.NavigasyonAdimlari.signupLoginSayfasiAcilir'"}
+{"logLevel":"debug","message":"Found Signup Login sayfasi acilir in current project scope."}
+{"logLevel":"debug","message":"Comparing 'com.automationexercise.bdd.gauge.MenuDogrulamalari.logoutBaglantisiGorunur' and 'com.automationexercise.bdd.gauge.MenuDogrulamalari.logoutBaglantisiGorunur'"}
+{"logLevel":"debug","message":"Found Menude Logout baglantisi gorunur in current project scope."}
+{"logLevel":"debug","message":"Comparing 'com.automationexercise.bdd.gauge.FormVeAdresDogrulamalari.loginSayfasindaKalinir' and 'com.automationexercise.bdd.gauge.FormVeAdresDogrulamalari.loginSayfasindaKalinir'"}
+{"logLevel":"debug","message":"Found Login sayfasinda kalinir in current project scope."}
+{"logLevel":"debug","message":"Comparing 'com.automationexercise.bdd.gauge.MenuDogrulamalari.kullaniciGirisYapmamistir' and 'com.automationexercise.bdd.gauge.MenuDogrulamalari.kullaniciGirisYapmamistir'"}
+{"logLevel":"debug","message":"Found Kullanici giris yapmamis durumdadir in current project scope."}
+{"logLevel":"debug","message":"Comparing 'com.automationexercise.bdd.gauge.MetinKutusuAdimlari.hesapFormuDoldurulur' and 'com.automationexercise.bdd.gauge.MetinKutusuAdimlari.hesapFormuDoldurulur'"}
+{"logLevel":"debug","message":"Found Hesap bilgileri formu doldurulup Create Account butonuna basilir in current project scope."}
+{"logLevel":"debug","message":"Comparing 'com.automationexercise.bdd.gauge.MetinKutusuAdimlari.kayitliEpostaIleGirisYapilir' and 'com.automationexercise.bdd.gauge.MetinKutusuAdimlari.kayitliEpostaIleGirisYapilir'"}
+{"logLevel":"debug","message":"Found Kayitli e-posta ve {} sifresi yazilip Login butonuna basilir in current project scope."}
+{"logLevel":"debug","message":"Comparing 'com.automationexercise.bdd.gauge.BaslikDogrulamalari.hesapSilindiBasligiGorunur' and 'com.automationexercise.bdd.gauge.BaslikDogrulamalari.hesapSilindiBasligiGorunur'"}
+{"logLevel":"debug","message":"Found Hesap silindi basligi {} olarak gorunur in current project scope."}
+{"logLevel":"debug","message":"Scanning packages for hooks"}
+{"logLevel":"debug","message":"Scanned steps (using static parsing + reflections): "}
+{"logLevel":"debug","message":"\t{} numarali urunun sepet satirinda ad {} kategori {} fiyat {} adet {} ve toplam {} degerleri vardir : public void sepetSatiriDogrulanir(String id, String ad, String kategori, String fiyat, String adet, String toplam)"}
+{"logLevel":"debug","message":"\tContinue butonuna basilir : public void continueButonunaBasilir()"}
+{"logLevel":"debug","message":"\tGiris hata mesaji {} olarak gorunur : public void girisHataMesajiGorunur(String mesaj)"}
+{"logLevel":"debug","message":"\tSignup Login sayfasi acilir : public void signupLoginSayfasiAcilir()"}
+{"logLevel":"debug","message":"\tKayitsiz e-posta ve {} sifresi yazilip Login butonuna basilir : public void kayitsizEpostaIleGirisYapilir(String sifre)"}
+{"logLevel":"debug","message":"\tSepet sayfasinda kalinir : public void sepetSayfasindaKalinir()"}
+{"logLevel":"debug","message":"\tMenude Signup Login baglantisi gorunur : public void signupLoginBaglantisiGorunur()"}
+{"logLevel":"debug","message":"\tSonuc listesindeki her urun {} terimini icerir : public void sonuclarTerimiIcerir(String terim)"}
+{"logLevel":"debug","message":"\tArama sonuc listesi bos degildir : public void aramaSonuclariBosDegildir()"}
+{"logLevel":"debug","message":"\tKayitli e-posta ve sifre yazilip Login butonuna basilir : public void kayitliBilgilerleGirisYapilir()"}
+{"logLevel":"debug","message":"\tHesap silindi basligi {} olarak gorunur : public void hesapSilindiBasligiGorunur(String baslik)"}
+{"logLevel":"debug","message":"\tKayitli kullanicinin adi ve e-postasi kayit formuna yazilip Signup butonuna basilir : public void mevcutKullaniciIleTekrarKayitDenenir()"}
+{"logLevel":"debug","message":"\tLogin sayfasinda giris formu gorunur : public void girisFormuGorunur()"}
+{"logLevel":"debug","message":"\tMenudeki kullanici adi kayit adiyla ayni gorunur : public void kullaniciAdiMenudeGorunur()"}
+{"logLevel":"debug","message":"\tKullanici giris yapmamis durumdadir : public void kullaniciGirisYapmamistir()"}
+{"logLevel":"debug","message":"\tArama sonuc listesi bostur : public void aramaSonuclariBostur()"}
+{"logLevel":"debug","message":"\tLogout baglantisina basilir : public void logoutBaglantisinaBasilir()"}
+{"logLevel":"debug","message":"\tProceed To Checkout butonuna misafir olarak basilir : public void odemeButonunaMisafirOlarakBasilir()"}
+{"logLevel":"debug","message":"\tHesap bilgileri formu doldurulup Create Account butonuna basilir : public void hesapFormuDoldurulur()"}
+{"logLevel":"debug","message":"\t{} numarali urun sepete eklenir ve sepete gidilir : public void urunSepeteEklenipSepeteGidilir(String id)"}
+{"logLevel":"debug","message":"\tLogin sayfasinda kalinir : public void loginSayfasindaKalinir()"}
+{"logLevel":"debug","message":"\tMenude Logged in as yazisi gorunmez : public void kullaniciAdiMenudeGorunmez()"}
+{"logLevel":"debug","message":"\tKayit hata mesaji {} olarak gorunur : public void kayitHataMesajiGorunur(String mesaj)"}
+{"logLevel":"debug","message":"\tMenude Logout baglantisi gorunur : public void logoutBaglantisiGorunur()"}
+{"logLevel":"debug","message":"\tGiris hata mesaji gorunmez : public void girisHataMesajiGorunmez()"}
+{"logLevel":"debug","message":"\tUrun listesinde birden fazla urun bulunur : public void urunListesiBirdenFazlaUrunIcerir()"}
+{"logLevel":"debug","message":"\tProducts sayfasi acilir : public void urunlerSayfasiAcilir()"}
+{"logLevel":"debug","message":"\tKayit formuna {} adi ve {} e-postasi yazilip Signup butonuna basilir : public void kayitFormuBaslatilir(String ad, String eposta)"}
+{"logLevel":"debug","message":"\tAna sayfa acilir ve dogrulanir : public void anaSayfaAcilirVeDogrulanir()"}
+{"logLevel":"debug","message":"\tUrun listesinde {} urunu vardir : public void listedeUrunVardir(String urun)"}
+{"logLevel":"debug","message":"\tE-posta alani zorunlu alan durumu {} olur : public void epostaAlaniZorunluDurumu(String durum)"}
+{"logLevel":"debug","message":"\tSifre alani zorunlu alan durumu {} olur : public void sifreAlaniZorunluDurumu(String durum)"}
+{"logLevel":"debug","message":"\tHesap silinir : public void hesapSilinir()"}
+{"logLevel":"debug","message":"\tSepet tablosunda {} satir bulunur : public void sepetSatirSayisiDogrulanir(String adet)"}
+{"logLevel":"debug","message":"\tKayitli e-posta ve {} sifresi yazilip Login butonuna basilir : public void kayitliEpostaIleGirisYapilir(String sifre)"}
+{"logLevel":"debug","message":"\tMisafire giris ya da kayit uyarisi gorunur : public void misafirUyarisiGorunur()"}
+{"logLevel":"debug","message":"\tGiris formuna {} e-postasi ve {} sifresi yazilip Login butonuna basilir; bos verilen alan bos birakilir : public void girisFormuGonderilir(String eposta, String sifre)"}
+{"logLevel":"debug","message":"\tAna sayfaya gidilir : public void anaSayfayaGidilir()"}
+{"logLevel":"debug","message":"\tHesap olusturuldu basligi {} olarak gorunur : public void hesapOlusturulduBasligiGorunur(String baslik)"}
+{"logLevel":"debug","message":"\tArama kutusuna {} yazilip arama yapilir : public void urunAranir(String terim)"}
+Kas 26, 2026 3:43:25 ÖS org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 158
+Kas 26, 2026 3:43:25 ÖS org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 158.0.8127.37. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.25.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+{"logLevel":"debug","message":"Executing 'Ana sayfa acilir ve dogrulanir' using 'class com.automationexercise.bdd.gauge.NavigasyonAdimlari.anaSayfaAcilirVeDogrulanir"}
+{"logLevel":"debug","message":"Executing 'Signup Login sayfasi acilir' using 'class com.automationexercise.bdd.gauge.NavigasyonAdimlari.signupLoginSayfasiAcilir"}
+{"logLevel":"debug","message":"Executing 'Kayit formuna {} adi ve {} e-postasi yazilip Signup butonuna basilir' using 'class com.automationexercise.bdd.gauge.MetinKutusuAdimlari.kayitFormuBaslatilir"}
+{"logLevel":"debug","message":"Executing 'Hesap bilgileri formu doldurulup Create Account butonuna basilir' using 'class com.automationexercise.bdd.gauge.MetinKutusuAdimlari.hesapFormuDoldurulur"}
+{"logLevel":"debug","message":"Executing 'Hesap olusturuldu basligi {} olarak gorunur' using 'class com.automationexercise.bdd.gauge.BaslikDogrulamalari.hesapOlusturulduBasligiGorunur"}
+{"logLevel":"debug","message":"Executing 'Continue butonuna basilir' using 'class com.automationexercise.bdd.gauge.ButonAdimlari.continueButonunaBasilir"}
+{"logLevel":"debug","message":"Executing 'Menudeki kullanici adi kayit adiyla ayni gorunur' using 'class com.automationexercise.bdd.gauge.MenuDogrulamalari.kullaniciAdiMenudeGorunur"}
+{"logLevel":"debug","message":"Executing 'Logout baglantisina basilir' using 'class com.automationexercise.bdd.gauge.ButonAdimlari.logoutBaglantisinaBasilir"}
+{"logLevel":"debug","message":"Executing 'Login sayfasinda giris formu gorunur' using 'class com.automationexercise.bdd.gauge.BaslikDogrulamalari.girisFormuGorunur"}
+{"logLevel":"debug","message":"Executing 'Menude Signup Login baglantisi gorunur' using 'class com.automationexercise.bdd.gauge.MenuDogrulamalari.signupLoginBaglantisiGorunur"}
+{"logLevel":"debug","message":"Executing 'Menude Logged in as yazisi gorunmez' using 'class com.automationexercise.bdd.gauge.MenuDogrulamalari.kullaniciAdiMenudeGorunmez"}
+{"logLevel":"debug","message":"Executing 'Ana sayfaya gidilir' using 'class com.automationexercise.bdd.gauge.NavigasyonAdimlari.anaSayfayaGidilir"}
+{"logLevel":"debug","message":"Executing 'Menude Signup Login baglantisi gorunur' using 'class com.automationexercise.bdd.gauge.MenuDogrulamalari.signupLoginBaglantisiGorunur"}
+[BASARISIZ] BDD senaryosu: AUTH-019 Oturumu kapatma | URL: https://automationexercise.com/
+Kas 26, 2026 3:44:01 ÖS org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 158
+Kas 26, 2026 3:44:01 ÖS org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 158.0.8127.37. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.25.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+{"logLevel":"debug","message":"Executing 'Ana sayfa acilir ve dogrulanir' using 'class com.automationexercise.bdd.gauge.NavigasyonAdimlari.anaSayfaAcilirVeDogrulanir"}
+{"logLevel":"debug","message":"Executing 'Signup Login sayfasi acilir' using 'class com.automationexercise.bdd.gauge.NavigasyonAdimlari.signupLoginSayfasiAcilir"}
+{"logLevel":"debug","message":"Executing 'Giris formuna {} e-postasi ve {} sifresi yazilip Login butonuna basilir; bos verilen alan bos birakilir' using 'class com.automationexercise.bdd.gauge.MetinKutusuAdimlari.girisFormuGonderilir"}
+{"logLevel":"debug","message":"Executing 'E-posta alani zorunlu alan durumu {} olur' using 'class com.automationexercise.bdd.gauge.FormVeAdresDogrulamalari.epostaAlaniZorunluDurumu"}
+{"logLevel":"debug","message":"Executing 'Sifre alani zorunlu alan durumu {} olur' using 'class com.automationexercise.bdd.gauge.FormVeAdresDogrulamalari.sifreAlaniZorunluDurumu"}
+{"logLevel":"debug","message":"Executing 'Login sayfasinda kalinir' using 'class com.automationexercise.bdd.gauge.FormVeAdresDogrulamalari.loginSayfasindaKalinir"}
+{"logLevel":"debug","message":"Executing 'Giris hata mesaji gorunmez' using 'class com.automationexercise.bdd.gauge.MesajDogrulamalari.girisHataMesajiGorunmez"}
+Kas 26, 2026 3:44:07 ÖS org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 158
+Kas 26, 2026 3:44:07 ÖS org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 158.0.8127.37. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.25.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+{"logLevel":"debug","message":"Executing 'Ana sayfa acilir ve dogrulanir' using 'class com.automationexercise.bdd.gauge.NavigasyonAdimlari.anaSayfaAcilirVeDogrulanir"}
+{"logLevel":"debug","message":"Executing 'Signup Login sayfasi acilir' using 'class com.automationexercise.bdd.gauge.NavigasyonAdimlari.signupLoginSayfasiAcilir"}
+{"logLevel":"debug","message":"Executing 'Giris formuna {} e-postasi ve {} sifresi yazilip Login butonuna basilir; bos verilen alan bos birakilir' using 'class com.automationexercise.bdd.gauge.MetinKutusuAdimlari.girisFormuGonderilir"}
+{"logLevel":"debug","message":"Executing 'E-posta alani zorunlu alan durumu {} olur' using 'class com.automationexercise.bdd.gauge.FormVeAdresDogrulamalari.epostaAlaniZorunluDurumu"}
+{"logLevel":"debug","message":"Executing 'Sifre alani zorunlu alan durumu {} olur' using 'class com.automationexercise.bdd.gauge.FormVeAdresDogrulamalari.sifreAlaniZorunluDurumu"}
+{"logLevel":"debug","message":"Executing 'Login sayfasinda kalinir' using 'class com.automationexercise.bdd.gauge.FormVeAdresDogrulamalari.loginSayfasindaKalinir"}
+{"logLevel":"debug","message":"Executing 'Giris hata mesaji gorunmez' using 'class com.automationexercise.bdd.gauge.MesajDogrulamalari.girisHataMesajiGorunmez"}
+Kas 26, 2026 3:44:15 ÖS org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 158
+Kas 26, 2026 3:44:15 ÖS org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 158.0.8127.37. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.25.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+{"logLevel":"debug","message":"Executing 'Ana sayfa acilir ve dogrulanir' using 'class com.automationexercise.bdd.gauge.NavigasyonAdimlari.anaSayfaAcilirVeDogrulanir"}
+{"logLevel":"debug","message":"Executing 'Signup Login sayfasi acilir' using 'class com.automationexercise.bdd.gauge.NavigasyonAdimlari.signupLoginSayfasiAcilir"}
+{"logLevel":"debug","message":"Executing 'Giris formuna {} e-postasi ve {} sifresi yazilip Login butonuna basilir; bos verilen alan bos birakilir' using 'class com.automationexercise.bdd.gauge.MetinKutusuAdimlari.girisFormuGonderilir"}
+{"logLevel":"debug","message":"Executing 'E-posta alani zorunlu alan durumu {} olur' using 'class com.automationexercise.bdd.gauge.FormVeAdresDogrulamalari.epostaAlaniZorunluDurumu"}
+{"logLevel":"debug","message":"Executing 'Sifre alani zorunlu alan durumu {} olur' using 'class com.automationexercise.bdd.gauge.FormVeAdresDogrulamalari.sifreAlaniZorunluDurumu"}
+{"logLevel":"debug","message":"Executing 'Login sayfasinda kalinir' using 'class com.automationexercise.bdd.gauge.FormVeAdresDogrulamalari.loginSayfasindaKalinir"}
+{"logLevel":"debug","message":"Executing 'Giris hata mesaji gorunmez' using 'class com.automationexercise.bdd.gauge.MesajDogrulamalari.girisHataMesajiGorunmez"}
+Kas 26, 2026 3:44:32 ÖS org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 158
+Kas 26, 2026 3:44:32 ÖS org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 158.0.8127.37. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.25.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+{"logLevel":"debug","message":"Executing 'Ana sayfa acilir ve dogrulanir' using 'class com.automationexercise.bdd.gauge.NavigasyonAdimlari.anaSayfaAcilirVeDogrulanir"}
+{"logLevel":"debug","message":"Executing 'Signup Login sayfasi acilir' using 'class com.automationexercise.bdd.gauge.NavigasyonAdimlari.signupLoginSayfasiAcilir"}
+{"logLevel":"debug","message":"Executing 'Kayit formuna {} adi ve {} e-postasi yazilip Signup butonuna basilir' using 'class com.automationexercise.bdd.gauge.MetinKutusuAdimlari.kayitFormuBaslatilir"}
+[BASARISIZ] BDD senaryosu: AUTH-013 Dogru e-posta ve sifre ile giris | URL: https://automationexercise.com/signup
+Kas 26, 2026 3:44:50 ÖS org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 158
+Kas 26, 2026 3:44:50 ÖS org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 158.0.8127.37. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.25.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+{"logLevel":"debug","message":"Executing 'Ana sayfa acilir ve dogrulanir' using 'class com.automationexercise.bdd.gauge.NavigasyonAdimlari.anaSayfaAcilirVeDogrulanir"}
+{"logLevel":"debug","message":"Executing 'Signup Login sayfasi acilir' using 'class com.automationexercise.bdd.gauge.NavigasyonAdimlari.signupLoginSayfasiAcilir"}
+{"logLevel":"debug","message":"Executing 'Kayit formuna {} adi ve {} e-postasi yazilip Signup butonuna basilir' using 'class com.automationexercise.bdd.gauge.MetinKutusuAdimlari.kayitFormuBaslatilir"}
+{"logLevel":"debug","message":"Executing 'Hesap bilgileri formu doldurulup Create Account butonuna basilir' using 'class com.automationexercise.bdd.gauge.MetinKutusuAdimlari.hesapFormuDoldurulur"}
+{"logLevel":"debug","message":"Executing 'Hesap olusturuldu basligi {} olarak gorunur' using 'class com.automationexercise.bdd.gauge.BaslikDogrulamalari.hesapOlusturulduBasligiGorunur"}
+{"logLevel":"debug","message":"Executing 'Continue butonuna basilir' using 'class com.automationexercise.bdd.gauge.ButonAdimlari.continueButonunaBasilir"}
+{"logLevel":"debug","message":"Executing 'Menudeki kullanici adi kayit adiyla ayni gorunur' using 'class com.automationexercise.bdd.gauge.MenuDogrulamalari.kullaniciAdiMenudeGorunur"}
+{"logLevel":"debug","message":"Executing 'Logout baglantisina basilir' using 'class com.automationexercise.bdd.gauge.ButonAdimlari.logoutBaglantisinaBasilir"}
+{"logLevel":"debug","message":"Executing 'Menude Signup Login baglantisi gorunur' using 'class com.automationexercise.bdd.gauge.MenuDogrulamalari.signupLoginBaglantisiGorunur"}
+{"logLevel":"debug","message":"Executing 'Signup Login sayfasi acilir' using 'class com.automationexercise.bdd.gauge.NavigasyonAdimlari.signupLoginSayfasiAcilir"}
+{"logLevel":"debug","message":"Executing 'Kayitli e-posta ve {} sifresi yazilip Login butonuna basilir' using 'class com.automationexercise.bdd.gauge.MetinKutusuAdimlari.kayitliEpostaIleGirisYapilir"}
+{"logLevel":"debug","message":"Executing 'Giris hata mesaji {} olarak gorunur' using 'class com.automationexercise.bdd.gauge.MesajDogrulamalari.girisHataMesajiGorunur"}
+{"logLevel":"debug","message":"Executing 'Login sayfasinda kalinir' using 'class com.automationexercise.bdd.gauge.FormVeAdresDogrulamalari.loginSayfasindaKalinir"}
+{"logLevel":"debug","message":"Executing 'Kullanici giris yapmamis durumdadir' using 'class com.automationexercise.bdd.gauge.MenuDogrulamalari.kullaniciGirisYapmamistir"}
+Kas 26, 2026 3:45:18 ÖS org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 158
+Kas 26, 2026 3:45:18 ÖS org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 158.0.8127.37. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.25.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+{"logLevel":"debug","message":"Executing 'Ana sayfa acilir ve dogrulanir' using 'class com.automationexercise.bdd.gauge.NavigasyonAdimlari.anaSayfaAcilirVeDogrulanir"}
+{"logLevel":"debug","message":"Executing 'Signup Login sayfasi acilir' using 'class com.automationexercise.bdd.gauge.NavigasyonAdimlari.signupLoginSayfasiAcilir"}
+{"logLevel":"debug","message":"Executing 'Giris hata mesaji gorunmez' using 'class com.automationexercise.bdd.gauge.MesajDogrulamalari.girisHataMesajiGorunmez"}
+{"logLevel":"debug","message":"Executing 'Signup Login sayfasi acilir' using 'class com.automationexercise.bdd.gauge.NavigasyonAdimlari.signupLoginSayfasiAcilir"}
+{"logLevel":"debug","message":"Executing 'Kayitsiz e-posta ve {} sifresi yazilip Login butonuna basilir' using 'class com.automationexercise.bdd.gauge.MetinKutusuAdimlari.kayitsizEpostaIleGirisYapilir"}
+{"logLevel":"debug","message":"Executing 'Giris hata mesaji {} olarak gorunur' using 'class com.automationexercise.bdd.gauge.MesajDogrulamalari.girisHataMesajiGorunur"}
+{"logLevel":"debug","message":"Executing 'Login sayfasinda kalinir' using 'class com.automationexercise.bdd.gauge.FormVeAdresDogrulamalari.loginSayfasindaKalinir"}
+{"logLevel":"debug","message":"Executing 'Kullanici giris yapmamis durumdadir' using 'class com.automationexercise.bdd.gauge.MenuDogrulamalari.kullaniciGirisYapmamistir"}
+Kas 26, 2026 3:45:29 ÖS org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 158
+Kas 26, 2026 3:45:29 ÖS org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 158.0.8127.37. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.25.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+{"logLevel":"debug","message":"Executing 'Ana sayfa acilir ve dogrulanir' using 'class com.automationexercise.bdd.gauge.NavigasyonAdimlari.anaSayfaAcilirVeDogrulanir"}
+{"logLevel":"debug","message":"Executing 'Signup Login sayfasi acilir' using 'class com.automationexercise.bdd.gauge.NavigasyonAdimlari.signupLoginSayfasiAcilir"}
+{"logLevel":"debug","message":"Executing 'Kayit formuna {} adi ve {} e-postasi yazilip Signup butonuna basilir' using 'class com.automationexercise.bdd.gauge.MetinKutusuAdimlari.kayitFormuBaslatilir"}
+{"logLevel":"debug","message":"Executing 'Hesap bilgileri formu doldurulup Create Account butonuna basilir' using 'class com.automationexercise.bdd.gauge.MetinKutusuAdimlari.hesapFormuDoldurulur"}
+{"logLevel":"debug","message":"Executing 'Hesap olusturuldu basligi {} olarak gorunur' using 'class com.automationexercise.bdd.gauge.BaslikDogrulamalari.hesapOlusturulduBasligiGorunur"}
+{"logLevel":"debug","message":"Executing 'Continue butonuna basilir' using 'class com.automationexercise.bdd.gauge.ButonAdimlari.continueButonunaBasilir"}
+{"logLevel":"debug","message":"Executing 'Menudeki kullanici adi kayit adiyla ayni gorunur' using 'class com.automationexercise.bdd.gauge.MenuDogrulamalari.kullaniciAdiMenudeGorunur"}
+{"logLevel":"debug","message":"Executing 'Hesap silinir' using 'class com.automationexercise.bdd.gauge.ButonAdimlari.hesapSilinir"}
+{"logLevel":"debug","message":"Executing 'Hesap silindi basligi {} olarak gorunur' using 'class com.automationexercise.bdd.gauge.BaslikDogrulamalari.hesapSilindiBasligiGorunur"}
+Kas 26, 2026 3:45:48 ÖS org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 158
+Kas 26, 2026 3:45:48 ÖS org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 158.0.8127.37. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.25.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+{"logLevel":"debug","message":"Executing 'Ana sayfa acilir ve dogrulanir' using 'class com.automationexercise.bdd.gauge.NavigasyonAdimlari.anaSayfaAcilirVeDogrulanir"}
+{"logLevel":"debug","message":"Executing 'Signup Login sayfasi acilir' using 'class com.automationexercise.bdd.gauge.NavigasyonAdimlari.signupLoginSayfasiAcilir"}
+{"logLevel":"debug","message":"Executing 'Kayit formuna {} adi ve {} e-postasi yazilip Signup butonuna basilir' using 'class com.automationexercise.bdd.gauge.MetinKutusuAdimlari.kayitFormuBaslatilir"}
+{"logLevel":"debug","message":"Executing 'Hesap bilgileri formu doldurulup Create Account butonuna basilir' using 'class com.automationexercise.bdd.gauge.MetinKutusuAdimlari.hesapFormuDoldurulur"}
+{"logLevel":"debug","message":"Executing 'Hesap olusturuldu basligi {} olarak gorunur' using 'class com.automationexercise.bdd.gauge.BaslikDogrulamalari.hesapOlusturulduBasligiGorunur"}
+{"logLevel":"debug","message":"Executing 'Continue butonuna basilir' using 'class com.automationexercise.bdd.gauge.ButonAdimlari.continueButonunaBasilir"}
+{"logLevel":"debug","message":"Executing 'Menudeki kullanici adi kayit adiyla ayni gorunur' using 'class com.automationexercise.bdd.gauge.MenuDogrulamalari.kullaniciAdiMenudeGorunur"}
+{"logLevel":"debug","message":"Executing 'Logout baglantisina basilir' using 'class com.automationexercise.bdd.gauge.ButonAdimlari.logoutBaglantisinaBasilir"}
+{"logLevel":"debug","message":"Executing 'Menude Signup Login baglantisi gorunur' using 'class com.automationexercise.bdd.gauge.MenuDogrulamalari.signupLoginBaglantisiGorunur"}
+{"logLevel":"debug","message":"Executing 'Kayitli kullanicinin adi ve e-postasi kayit formuna yazilip Signup butonuna basilir' using 'class com.automationexercise.bdd.gauge.MetinKutusuAdimlari.mevcutKullaniciIleTekrarKayitDenenir"}
+{"logLevel":"debug","message":"Executing 'Kayit hata mesaji {} olarak gorunur' using 'class com.automationexercise.bdd.gauge.MesajDogrulamalari.kayitHataMesajiGorunur"}
+{"logLevel":"debug","message":"Executing 'Login sayfasinda giris formu gorunur' using 'class com.automationexercise.bdd.gauge.BaslikDogrulamalari.girisFormuGorunur"}
+Kas 26, 2026 3:46:12 ÖS org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 158
+Kas 26, 2026 3:46:12 ÖS org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 158.0.8127.37. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.25.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+{"logLevel":"debug","message":"Executing 'Ana sayfa acilir ve dogrulanir' using 'class com.automationexercise.bdd.gauge.NavigasyonAdimlari.anaSayfaAcilirVeDogrulanir"}
+{"logLevel":"debug","message":"Executing 'Products sayfasi acilir' using 'class com.automationexercise.bdd.gauge.NavigasyonAdimlari.urunlerSayfasiAcilir"}
+{"logLevel":"debug","message":"Executing 'Arama kutusuna {} yazilip arama yapilir' using 'class com.automationexercise.bdd.gauge.MetinKutusuAdimlari.urunAranir"}
+{"logLevel":"debug","message":"Executing 'Arama sonuc listesi bos degildir' using 'class com.automationexercise.bdd.gauge.UrunListesiDogrulamalari.aramaSonuclariBosDegildir"}
+{"logLevel":"debug","message":"Executing 'Sonuc listesindeki her urun {} terimini icerir' using 'class com.automationexercise.bdd.gauge.UrunListesiDogrulamalari.sonuclarTerimiIcerir"}
+Kas 26, 2026 3:46:22 ÖS org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 158
+Kas 26, 2026 3:46:22 ÖS org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 158.0.8127.37. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.25.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+{"logLevel":"debug","message":"Executing 'Ana sayfa acilir ve dogrulanir' using 'class com.automationexercise.bdd.gauge.NavigasyonAdimlari.anaSayfaAcilirVeDogrulanir"}
+{"logLevel":"debug","message":"Executing 'Products sayfasi acilir' using 'class com.automationexercise.bdd.gauge.NavigasyonAdimlari.urunlerSayfasiAcilir"}
+{"logLevel":"debug","message":"Executing 'Arama kutusuna {} yazilip arama yapilir' using 'class com.automationexercise.bdd.gauge.MetinKutusuAdimlari.urunAranir"}
+{"logLevel":"debug","message":"Executing 'Arama sonuc listesi bos degildir' using 'class com.automationexercise.bdd.gauge.UrunListesiDogrulamalari.aramaSonuclariBosDegildir"}
+{"logLevel":"debug","message":"Executing 'Sonuc listesindeki her urun {} terimini icerir' using 'class com.automationexercise.bdd.gauge.UrunListesiDogrulamalari.sonuclarTerimiIcerir"}
+Kas 26, 2026 3:46:33 ÖS org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 158
+Kas 26, 2026 3:46:33 ÖS org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 158.0.8127.37. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.25.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+{"logLevel":"debug","message":"Executing 'Ana sayfa acilir ve dogrulanir' using 'class com.automationexercise.bdd.gauge.NavigasyonAdimlari.anaSayfaAcilirVeDogrulanir"}
+{"logLevel":"debug","message":"Executing 'Products sayfasi acilir' using 'class com.automationexercise.bdd.gauge.NavigasyonAdimlari.urunlerSayfasiAcilir"}
+{"logLevel":"debug","message":"Executing 'Arama kutusuna {} yazilip arama yapilir' using 'class com.automationexercise.bdd.gauge.MetinKutusuAdimlari.urunAranir"}
+{"logLevel":"debug","message":"Executing 'Arama sonuc listesi bos degildir' using 'class com.automationexercise.bdd.gauge.UrunListesiDogrulamalari.aramaSonuclariBosDegildir"}
+{"logLevel":"debug","message":"Executing 'Sonuc listesindeki her urun {} terimini icerir' using 'class com.automationexercise.bdd.gauge.UrunListesiDogrulamalari.sonuclarTerimiIcerir"}
+Kas 26, 2026 3:46:46 ÖS org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 158
+Kas 26, 2026 3:46:46 ÖS org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 158.0.8127.37. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.25.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+{"logLevel":"debug","message":"Executing 'Ana sayfa acilir ve dogrulanir' using 'class com.automationexercise.bdd.gauge.NavigasyonAdimlari.anaSayfaAcilirVeDogrulanir"}
+{"logLevel":"debug","message":"Executing 'Products sayfasi acilir' using 'class com.automationexercise.bdd.gauge.NavigasyonAdimlari.urunlerSayfasiAcilir"}
+{"logLevel":"debug","message":"Executing 'Urun listesinde birden fazla urun bulunur' using 'class com.automationexercise.bdd.gauge.UrunListesiDogrulamalari.urunListesiBirdenFazlaUrunIcerir"}
+{"logLevel":"debug","message":"Executing 'Urun listesinde {} urunu vardir' using 'class com.automationexercise.bdd.gauge.UrunListesiDogrulamalari.listedeUrunVardir"}
+Kas 26, 2026 3:46:57 ÖS org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 158
+Kas 26, 2026 3:46:57 ÖS org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 158.0.8127.37. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.25.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+{"logLevel":"debug","message":"Executing 'Ana sayfa acilir ve dogrulanir' using 'class com.automationexercise.bdd.gauge.NavigasyonAdimlari.anaSayfaAcilirVeDogrulanir"}
+{"logLevel":"debug","message":"Executing 'Products sayfasi acilir' using 'class com.automationexercise.bdd.gauge.NavigasyonAdimlari.urunlerSayfasiAcilir"}
+{"logLevel":"debug","message":"Executing 'Arama kutusuna {} yazilip arama yapilir' using 'class com.automationexercise.bdd.gauge.MetinKutusuAdimlari.urunAranir"}
+{"logLevel":"debug","message":"Executing 'Arama sonuc listesi bostur' using 'class com.automationexercise.bdd.gauge.UrunListesiDogrulamalari.aramaSonuclariBostur"}
+Kas 26, 2026 3:47:09 ÖS org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 158
+Kas 26, 2026 3:47:09 ÖS org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 158.0.8127.37. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.25.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+{"logLevel":"debug","message":"Executing 'Ana sayfa acilir ve dogrulanir' using 'class com.automationexercise.bdd.gauge.NavigasyonAdimlari.anaSayfaAcilirVeDogrulanir"}
+{"logLevel":"debug","message":"Executing 'Products sayfasi acilir' using 'class com.automationexercise.bdd.gauge.NavigasyonAdimlari.urunlerSayfasiAcilir"}
+{"logLevel":"debug","message":"Executing '{} numarali urun sepete eklenir ve sepete gidilir' using 'class com.automationexercise.bdd.gauge.ButonAdimlari.urunSepeteEklenipSepeteGidilir"}
+{"logLevel":"debug","message":"Executing 'Sepet tablosunda {} satir bulunur' using 'class com.automationexercise.bdd.gauge.SepetDogrulamalari.sepetSatirSayisiDogrulanir"}
+{"logLevel":"debug","message":"Executing '{} numarali urunun sepet satirinda ad {} kategori {} fiyat {} adet {} ve toplam {} degerleri vardir' using 'class com.automationexercise.bdd.gauge.SepetDogrulamalari.sepetSatiriDogrulanir"}
+Kas 26, 2026 3:47:21 ÖS org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 158
+Kas 26, 2026 3:47:21 ÖS org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 158.0.8127.37. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.25.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+{"logLevel":"debug","message":"Executing 'Ana sayfa acilir ve dogrulanir' using 'class com.automationexercise.bdd.gauge.NavigasyonAdimlari.anaSayfaAcilirVeDogrulanir"}
+{"logLevel":"debug","message":"Executing 'Products sayfasi acilir' using 'class com.automationexercise.bdd.gauge.NavigasyonAdimlari.urunlerSayfasiAcilir"}
+{"logLevel":"debug","message":"Executing '{} numarali urun sepete eklenir ve sepete gidilir' using 'class com.automationexercise.bdd.gauge.ButonAdimlari.urunSepeteEklenipSepeteGidilir"}
+{"logLevel":"debug","message":"Executing 'Proceed To Checkout butonuna misafir olarak basilir' using 'class com.automationexercise.bdd.gauge.ButonAdimlari.odemeButonunaMisafirOlarakBasilir"}
+{"logLevel":"debug","message":"Executing 'Misafire giris ya da kayit uyarisi gorunur' using 'class com.automationexercise.bdd.gauge.MesajDogrulamalari.misafirUyarisiGorunur"}
+{"logLevel":"debug","message":"Executing 'Sepet sayfasinda kalinir' using 'class com.automationexercise.bdd.gauge.FormVeAdresDogrulamalari.sepetSayfasindaKalinir"}
+{"logLevel":"debug","message":"Killing Java runner..."}
+{"logLevel":"debug","message":"Stopping execution pool..."}
+{"logLevel":"debug","message":"Shutting down grpc server..."}
+{"logLevel":"debug","message":"Runner killed gracefully."}

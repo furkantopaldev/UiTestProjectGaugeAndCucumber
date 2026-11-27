@@ -1,0 +1,35 @@
+package com.automationexercise.bdd.gauge;
+
+import com.thoughtworks.gauge.Step;
+
+/**
+ * Hata ve uyari mesaji dogrulamalari.
+ * Her metot, concept dosyasindaki (genel-adimlar.cpt) bir yildizli satirin calisan karsiligidir;
+ * gercek is BddWorld'dedir, burada yalnizca cagrilir.
+ */
+public class MesajDogrulamalari extends AdimTabani {
+
+    /** Kayit sirasindaki hata mesajinin metnini dogrular. */
+    @Step("Kayit hata mesaji <mesaj> olarak gorunur")
+    public void kayitHataMesajiGorunur(String mesaj) {
+        world().assertSignupError(mesaj);
+    }
+
+    /** Giris sirasindaki hata mesajinin metnini dogrular. */
+    @Step("Giris hata mesaji <mesaj> olarak gorunur")
+    public void girisHataMesajiGorunur(String mesaj) {
+        world().assertLoginError(mesaj);
+    }
+
+    /** Giris hata mesajinin ekranda olmadigini dogrular. */
+    @Step("Giris hata mesaji gorunmez")
+    public void girisHataMesajiGorunmez() {
+        world().assertLoginErrorHidden();
+    }
+
+    /** Odeme icin giris ya da kayit uyarisinin ve baglantisinin gorundugunu dogrular. */
+    @Step("Misafire giris ya da kayit uyarisi gorunur")
+    public void misafirUyarisiGorunur() {
+        world().assertCheckoutPromptShown();
+    }
+}

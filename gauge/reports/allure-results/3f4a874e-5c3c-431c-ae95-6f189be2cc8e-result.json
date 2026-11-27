@@ -1,0 +1,179 @@
+{
+  "uuid": "3f4a874e-5c3c-431c-ae95-6f189be2cc8e",
+  "historyId": "6883e0b6ecc19afcac9b8e369fcaa4f143b98a0fe498d4621289f1a2f7609d56",
+  "testCaseId": "6883e0b6ecc19afcac9b8e369fcaa4f143b98a0fe498d4621289f1a2f7609d56",
+  "fullName": "specs/01-kimlik-dogrulama/cikis:7",
+  "name": "AUTH-019 Oturumu kapatma",
+  "links": [],
+  "labels": [
+    {
+      "name": "host",
+      "value": "N101146"
+    },
+    {
+      "name": "thread",
+      "value": "runner-0"
+    },
+    {
+      "name": "framework",
+      "value": "gauge"
+    },
+    {
+      "name": "suite",
+      "value": "Cikis (Logout)"
+    },
+    {
+      "name": "parentSuite",
+      "value": "specs/01-kimlik-dogrulama"
+    },
+    {
+      "name": "package",
+      "value": "specs.01-kimlik-dogrulama.cikis"
+    },
+    {
+      "name": "tag",
+      "value": "kimlik-dogrulama"
+    },
+    {
+      "name": "tag",
+      "value": "cikis"
+    },
+    {
+      "name": "tag",
+      "value": "pozitif"
+    },
+    {
+      "name": "tag",
+      "value": "kritik"
+    },
+    {
+      "name": "tag",
+      "value": "AUTH-019"
+    },
+    {
+      "name": "feature",
+      "value": "Cikis (Logout)"
+    }
+  ],
+  "status": "passed",
+  "start": 1795698761733,
+  "stop": 1795698774194,
+  "steps": [
+    {
+      "name": "Sistemde kayitli bir kullanici vardir ve giris yapmistir",
+      "status": "passed",
+      "start": 1795698761734,
+      "stop": 1795698768074,
+      "steps": [
+        {
+          "name": "Yeni bir kullanici kaydedilir",
+          "status": "passed",
+          "start": 1795698761735,
+          "stop": 1795698768073,
+          "steps": [
+            {
+              "name": "Ana sayfa acilir ve dogrulanir",
+              "status": "passed",
+              "start": 1795698761757,
+              "stop": 1795698761805
+            },
+            {
+              "name": "Signup Login sayfasi acilir",
+              "status": "passed",
+              "start": 1795698761814,
+              "stop": 1795698762769
+            },
+            {
+              "name": "Kayit formuna \u0060benzersiz bir ad\u0060 adi ve \u0060benzersiz bir e-posta\u0060 e-postasi yazilip Signup butonuna basilir",
+              "status": "passed",
+              "start": 1795698762782,
+              "stop": 1795698763754
+            },
+            {
+              "name": "Hesap bilgileri formu doldurulup Create Account butonuna basilir",
+              "status": "passed",
+              "start": 1795698763762,
+              "stop": 1795698765982
+            },
+            {
+              "name": "Hesap olusturuldu basligi \u0060Account Created!\u0060 olarak gorunur",
+              "status": "passed",
+              "start": 1795698765998,
+              "stop": 1795698766051
+            },
+            {
+              "name": "Continue butonuna basilir",
+              "status": "passed",
+              "start": 1795698766069,
+              "stop": 1795698767996
+            },
+            {
+              "name": "Menudeki kullanici adi kayit adiyla ayni gorunur",
+              "status": "passed",
+              "start": 1795698768024,
+              "stop": 1795698768071
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Kullanici oturumu kapatir",
+      "status": "passed",
+      "start": 1795698768074,
+      "stop": 1795698768902,
+      "steps": [
+        {
+          "name": "Logout baglantisina basilir",
+          "status": "passed",
+          "start": 1795698768084,
+          "stop": 1795698768876
+        },
+        {
+          "name": "Login sayfasinda giris formu gorunur",
+          "status": "passed",
+          "start": 1795698768883,
+          "stop": 1795698768901
+        }
+      ]
+    },
+    {
+      "name": "Cikis sonrasi giris izi kalmaz",
+      "status": "passed",
+      "start": 1795698768903,
+      "stop": 1795698770198,
+      "steps": [
+        {
+          "name": "Menude Signup Login baglantisi gorunur",
+          "status": "passed",
+          "start": 1795698768913,
+          "stop": 1795698768925
+        },
+        {
+          "name": "Menude Logged in as yazisi gorunmez",
+          "status": "passed",
+          "start": 1795698768941,
+          "stop": 1795698768952
+        },
+        {
+          "name": "Ana sayfaya gidilir",
+          "status": "passed",
+          "start": 1795698768963,
+          "stop": 1795698770145
+        },
+        {
+          "name": "Menude Signup Login baglantisi gorunur",
+          "status": "passed",
+          "start": 1795698770153,
+          "stop": 1795698770177
+        },
+        {
+          "name": "Kullanici giris yapmamis durumdadir",
+          "status": "passed",
+          "start": 1795698770186,
+          "stop": 1795698770197
+        }
+      ]
+    }
+  ]
+}

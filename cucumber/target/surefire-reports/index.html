@@ -25,7 +25,7 @@
       <span class="top-banner-title-font">Test results</span>
       <button id="button" class="button">Switch Retro Theme</button> <!-- button -->
       <br/>
-      <span class="top-banner-font-1">1 suite</span>
+      <span class="top-banner-font-1">1 suite, 3 failed tests</span>
     </div> <!-- top-banner-root -->
     <div class="navigator-root">
       <div class="navigator-suite-header">
@@ -39,7 +39,7 @@
         <div class="rounded-window">
           <div class="suite-header light-rounded-window-top">
             <a href="#" panel-name="suite-Surefire_suite" class="navigator-link">
-              <span class="suite-name border-passed">Surefire suite</span>
+              <span class="suite-name border-failed">Surefire suite</span>
             </a> <!-- navigator-link -->
           </div> <!-- suite-header light-rounded-window-top -->
           <div class="navigator-suite-content">
@@ -92,7 +92,31 @@
               <div class="suite-section-content">
                 <ul>
                   <li>
-                    <span class="method-stats">14 methods,   14 passed</span>
+                    <span class="method-stats">16 methods, 3 failed,   13 passed</span>
+                  </li>
+                  <li>
+                    <span class="method-list-title failed">Failed methods</span>
+                    <span class="show-or-hide-methods failed">
+                      <a href="#" panel-name="suite-Surefire_suite" class="hide-methods failed suite-Surefire_suite"> (hide)</a> <!-- hide-methods failed suite-Surefire_suite -->
+                      <a href="#" panel-name="suite-Surefire_suite" class="show-methods failed suite-Surefire_suite"> (show)</a> <!-- show-methods failed suite-Surefire_suite -->
+                    </span>
+                    <div class="method-list-content failed suite-Surefire_suite">
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Surefire_suite" title="com.automationexercise.bdd.cucumber.CucumberRunner" class="method navigator-link" hash-for-method="runScenario(&quot;AUTH-014 Kayitli e-posta, yanlis sifre&quot;, &quot;Giris (Login)&quot;)">runScenario("AUTH-014 Kayitli e-posta, yanlis sifre", "Giris (Login)")</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Surefire_suite" title="com.automationexercise.bdd.cucumber.CucumberRunner" class="method navigator-link" hash-for-method="runScenario(&quot;AUTH-019 Oturumu kapatma&quot;, &quot;Cikis (Logout)&quot;)">runScenario("AUTH-019 Oturumu kapatma", "Cikis (Logout)")</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Surefire_suite" title="com.automationexercise.bdd.cucumber.CucumberRunner" class="method navigator-link" hash-for-method="runScenario(&quot;AUTH-015 Kayitsiz e-posta ile giris&quot;, &quot;Giris (Login)&quot;)">runScenario("AUTH-015 Kayitsiz e-posta ile giris", "Giris (Login)")</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                    </div> <!-- method-list-content failed suite-Surefire_suite -->
                   </li>
                   <li>
                     <span class="method-list-title passed">Passed methods</span>
@@ -103,7 +127,37 @@
                     <div class="method-list-content passed suite-Surefire_suite">
                       <span>
                         <img src="passed.png" width="3%"/>
-                        <a href="#" panel-name="suite-Surefire_suite" title="com.automationexercise.bdd.cucumber.CucumberRunner" class="method navigator-link" hash-for-method="runScenario(&quot;AUTH-016 Bos alanlarla giris&quot;, &quot;Giris (Login): bos alanlar&quot;)">runScenario("AUTH-016 Bos alanlarla giris", "Giris (Login): bos alanlar")</a> <!-- method navigator-link -->
+                        <a href="#" panel-name="suite-Surefire_suite" title="com.automationexercise.bdd.cucumber.CucumberKnownIssueRunner" class="method navigator-link" hash-for-method="runScenario(&quot;CHK-002 Misafir kullanici odeme akisi engeli&quot;, &quot;Sepet ve Odeme (karantina)&quot;)">runScenario("CHK-002 Misafir kullanici odeme akisi engeli", "Sepet ve Odeme (karantina)")</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Surefire_suite" title="com.automationexercise.bdd.cucumber.CucumberKnownIssueRunner" class="method navigator-link" hash-for-method="runScenario(&quot;CART-001 Urun listesinden sepete ekleme&quot;, &quot;Sepet ve Odeme (karantina)&quot;)">runScenario("CART-001 Urun listesinden sepete ekleme", "Sepet ve Odeme (karantina)")</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Surefire_suite" title="com.automationexercise.bdd.cucumber.CucumberRunner" class="method navigator-link" hash-for-method="runScenario(&quot;AUTH-013 Dogru e-posta ve sifre ile giris&quot;, &quot;Giris (Login)&quot;)">runScenario("AUTH-013 Dogru e-posta ve sifre ile giris", "Giris (Login)")</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Surefire_suite" title="com.automationexercise.bdd.cucumber.CucumberRunner" class="method navigator-link" hash-for-method="runScenario(&quot;PROD-003 Var olan urunu arama, buyuk ve kucuk harf&quot;, &quot;Urunler (Products): arama ve harf buyuklugu&quot;)">runScenario("PROD-003 Var olan urunu arama, buyuk ve kucuk harf", "Urunler (Products): arama ve harf buyuklugu")</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Surefire_suite" title="com.automationexercise.bdd.cucumber.CucumberRunner" class="method navigator-link" hash-for-method="runScenario(&quot;PROD-006 Var olmayan urun arama&quot;, &quot;Urunler (Products)&quot;)">runScenario("PROD-006 Var olmayan urun arama", "Urunler (Products)")</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Surefire_suite" title="com.automationexercise.bdd.cucumber.CucumberRunner" class="method navigator-link" hash-for-method="runScenario(&quot;AUTH-017 Bos alanlarla giris&quot;, &quot;Giris (Login): bos alanlar&quot;)">runScenario("AUTH-017 Bos alanlarla giris", "Giris (Login): bos alanlar")</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Surefire_suite" title="com.automationexercise.bdd.cucumber.CucumberRunner" class="method navigator-link" hash-for-method="runScenario(&quot;PROD-004 Var olan urunu arama, buyuk ve kucuk harf&quot;, &quot;Urunler (Products): arama ve harf buyuklugu&quot;)">runScenario("PROD-004 Var olan urunu arama, buyuk ve kucuk harf", "Urunler (Products): arama ve harf buyuklugu")</a> <!-- method navigator-link -->
                       </span>
                       <br/>
                       <span>
@@ -118,7 +172,12 @@
                       <br/>
                       <span>
                         <img src="passed.png" width="3%"/>
-                        <a href="#" panel-name="suite-Surefire_suite" title="com.automationexercise.bdd.cucumber.CucumberRunner" class="method navigator-link" hash-for-method="runScenario(&quot;PROD-004 Var olan urunu arama, buyuk ve kucuk harf&quot;, &quot;Urunler (Products): arama ve harf buyuklugu&quot;)">runScenario("PROD-004 Var olan urunu arama, buyuk ve kucuk harf", "Urunler (Products): arama ve harf buyuklugu")</a> <!-- method navigator-link -->
+                        <a href="#" panel-name="suite-Surefire_suite" title="com.automationexercise.bdd.cucumber.CucumberRunner" class="method navigator-link" hash-for-method="runScenario(&quot;PROD-001 Tum urunlerin goruntulenmesi&quot;, &quot;Urunler (Products)&quot;)">runScenario("PROD-001 Tum urunlerin goruntulenmesi", "Urunler (Products)")</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Surefire_suite" title="com.automationexercise.bdd.cucumber.CucumberRunner" class="method navigator-link" hash-for-method="runScenario(&quot;AUTH-016 Bos alanlarla giris&quot;, &quot;Giris (Login): bos alanlar&quot;)">runScenario("AUTH-016 Bos alanlarla giris", "Giris (Login): bos alanlar")</a> <!-- method navigator-link -->
                       </span>
                       <br/>
                       <span>
@@ -128,47 +187,7 @@
                       <br/>
                       <span>
                         <img src="passed.png" width="3%"/>
-                        <a href="#" panel-name="suite-Surefire_suite" title="com.automationexercise.bdd.cucumber.CucumberRunner" class="method navigator-link" hash-for-method="runScenario(&quot;AUTH-014 Kayitli e-posta, yanlis sifre&quot;, &quot;Giris (Login)&quot;)">runScenario("AUTH-014 Kayitli e-posta, yanlis sifre", "Giris (Login)")</a> <!-- method navigator-link -->
-                      </span>
-                      <br/>
-                      <span>
-                        <img src="passed.png" width="3%"/>
-                        <a href="#" panel-name="suite-Surefire_suite" title="com.automationexercise.bdd.cucumber.CucumberRunner" class="method navigator-link" hash-for-method="runScenario(&quot;AUTH-019 Oturumu kapatma&quot;, &quot;Cikis (Logout)&quot;)">runScenario("AUTH-019 Oturumu kapatma", "Cikis (Logout)")</a> <!-- method navigator-link -->
-                      </span>
-                      <br/>
-                      <span>
-                        <img src="passed.png" width="3%"/>
-                        <a href="#" panel-name="suite-Surefire_suite" title="com.automationexercise.bdd.cucumber.CucumberRunner" class="method navigator-link" hash-for-method="runScenario(&quot;PROD-003 Var olan urunu arama, buyuk ve kucuk harf&quot;, &quot;Urunler (Products): arama ve harf buyuklugu&quot;)">runScenario("PROD-003 Var olan urunu arama, buyuk ve kucuk harf", "Urunler (Products): arama ve harf buyuklugu")</a> <!-- method navigator-link -->
-                      </span>
-                      <br/>
-                      <span>
-                        <img src="passed.png" width="3%"/>
-                        <a href="#" panel-name="suite-Surefire_suite" title="com.automationexercise.bdd.cucumber.CucumberRunner" class="method navigator-link" hash-for-method="runScenario(&quot;AUTH-013 Dogru e-posta ve sifre ile giris&quot;, &quot;Giris (Login)&quot;)">runScenario("AUTH-013 Dogru e-posta ve sifre ile giris", "Giris (Login)")</a> <!-- method navigator-link -->
-                      </span>
-                      <br/>
-                      <span>
-                        <img src="passed.png" width="3%"/>
-                        <a href="#" panel-name="suite-Surefire_suite" title="com.automationexercise.bdd.cucumber.CucumberRunner" class="method navigator-link" hash-for-method="runScenario(&quot;PROD-006 Var olmayan urun arama&quot;, &quot;Urunler (Products)&quot;)">runScenario("PROD-006 Var olmayan urun arama", "Urunler (Products)")</a> <!-- method navigator-link -->
-                      </span>
-                      <br/>
-                      <span>
-                        <img src="passed.png" width="3%"/>
                         <a href="#" panel-name="suite-Surefire_suite" title="com.automationexercise.bdd.cucumber.CucumberRunner" class="method navigator-link" hash-for-method="runScenario(&quot;PROD-004 Var olan urunu arama, buyuk ve kucuk harf&quot;, &quot;Urunler (Products): arama ve harf buyuklugu&quot;)">runScenario("PROD-004 Var olan urunu arama, buyuk ve kucuk harf", "Urunler (Products): arama ve harf buyuklugu")</a> <!-- method navigator-link -->
-                      </span>
-                      <br/>
-                      <span>
-                        <img src="passed.png" width="3%"/>
-                        <a href="#" panel-name="suite-Surefire_suite" title="com.automationexercise.bdd.cucumber.CucumberRunner" class="method navigator-link" hash-for-method="runScenario(&quot;PROD-001 Tum urunlerin goruntulenmesi&quot;, &quot;Urunler (Products)&quot;)">runScenario("PROD-001 Tum urunlerin goruntulenmesi", "Urunler (Products)")</a> <!-- method navigator-link -->
-                      </span>
-                      <br/>
-                      <span>
-                        <img src="passed.png" width="3%"/>
-                        <a href="#" panel-name="suite-Surefire_suite" title="com.automationexercise.bdd.cucumber.CucumberRunner" class="method navigator-link" hash-for-method="runScenario(&quot;AUTH-015 Kayitsiz e-posta ile giris&quot;, &quot;Giris (Login)&quot;)">runScenario("AUTH-015 Kayitsiz e-posta ile giris", "Giris (Login)")</a> <!-- method navigator-link -->
-                      </span>
-                      <br/>
-                      <span>
-                        <img src="passed.png" width="3%"/>
-                        <a href="#" panel-name="suite-Surefire_suite" title="com.automationexercise.bdd.cucumber.CucumberRunner" class="method navigator-link" hash-for-method="runScenario(&quot;AUTH-017 Bos alanlarla giris&quot;, &quot;Giris (Login): bos alanlar&quot;)">runScenario("AUTH-017 Bos alanlarla giris", "Giris (Login): bos alanlar")</a> <!-- method navigator-link -->
                       </span>
                       <br/>
                     </div> <!-- method-list-content passed suite-Surefire_suite -->
@@ -183,6 +202,127 @@
     <div class="wrapper">
       <div class="main-panel-root">
         <div panel-name="suite-Surefire_suite" class="panel Surefire_suite">
+          <div class="suite-Surefire_suite-class-failed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="failed.png"/>
+              <span class="class-name">com.automationexercise.bdd.cucumber.CucumberRunner</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="runScenario(&quot;AUTH-014 Kayitli e-posta, yanlis sifre&quot;, &quot;Giris (Login)&quot;)">
+                  </a> <!-- runScenario("AUTH-014 Kayitli e-posta, yanlis sifre", "Giris (Login)") -->
+                  <span class="method-name">runScenario</span>
+                  <span class="parameters">("AUTH-014 Kayitli e-posta, yanlis sifre","Giris (Login)")</span>
+                  <div class="stack-trace">org.openqa.selenium.TimeoutException: 10 saniye icinde kosul saglanmadi | URL: https://automationexercise.com/login | Sayfa basligi:  | ORTAM SORUNU: site &apos;heavy load&apos; sayfasi donduruyor, test kodu degil
+	at com.automationexercise.bdd.BddWorld.until(BddWorld.java:119)
+	at com.automationexercise.bdd.BddWorld.visible(BddWorld.java:124)
+	at com.automationexercise.bdd.BddWorld.assertLoginFormDisplayed(BddWorld.java:196)
+	at com.automationexercise.bdd.cucumber.CucumberSteps.adim10(CucumberSteps.java:69)
+	at ✽.Sistemde kayitli bir kullanici vardir ve oturum kapalidir(file:///C:/Users/furkan.topal/Desktop/ButunProjeler/3.2Hafta_Butun_Test_Senaryolari/cucumber/src/test/resources/features/01-kimlik-dogrulama/giris.feature:17)
+Caused by: org.openqa.selenium.TimeoutException: Expected condition failed: waiting for visibility of element located by By.cssSelector: .login-form h2 (tried for 10 second(s) with 500 milliseconds interval)
+Build info: version: &apos;4.25.0&apos;, revision: &apos;8a8aea2337&apos;
+System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;17.0.12&apos;
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 158.0.8127.37, chrome: {chromedriverVersion: 158.0.8127.88 (0cefb18236a2..., userDataDir: C:\Users\FURKAN~1.TOP\AppDa...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:63825}, goog:processID: 1500, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:63825/devtoo..., se:cdpVersion: 158.0.8127.37, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 8c06a49bd66ee33281c098c0609c491e
+	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:84)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:228)
+	at com.automationexercise.bdd.BddWorld.until(BddWorld.java:116)
+	... 4 more
+
+</div> <!-- stack-trace -->
+                  <em>
+(Runs Cucumber Scenarios)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="runScenario(&quot;AUTH-019 Oturumu kapatma&quot;, &quot;Cikis (Logout)&quot;)">
+                  </a> <!-- runScenario("AUTH-019 Oturumu kapatma", "Cikis (Logout)") -->
+                  <span class="method-name">runScenario</span>
+                  <span class="parameters">("AUTH-019 Oturumu kapatma","Cikis (Logout)")</span>
+                  <div class="stack-trace">org.openqa.selenium.TimeoutException: 10 saniye icinde kosul saglanmadi | URL: https://automationexercise.com/signup | Sayfa basligi:  | ORTAM SORUNU: site &apos;heavy load&apos; sayfasi donduruyor, test kodu degil
+	at com.automationexercise.bdd.BddWorld.until(BddWorld.java:119)
+	at com.automationexercise.bdd.BddWorld.visible(BddWorld.java:124)
+	at com.automationexercise.bdd.BddWorld.text(BddWorld.java:142)
+	at com.automationexercise.bdd.BddWorld.assertAccountCreatedTitle(BddWorld.java:232)
+	at com.automationexercise.bdd.cucumber.CucumberSteps.adim21(CucumberSteps.java:149)
+	at ✽.Sistemde kayitli bir kullanici vardir ve giris yapmistir(file:///C:/Users/furkan.topal/Desktop/ButunProjeler/3.2Hafta_Butun_Test_Senaryolari/cucumber/src/test/resources/features/01-kimlik-dogrulama/cikis.feature:9)
+Caused by: org.openqa.selenium.TimeoutException: Expected condition failed: waiting for visibility of element located by By.cssSelector: [data-qa=&apos;account-created&apos;] (tried for 10 second(s) with 500 milliseconds interval)
+Build info: version: &apos;4.25.0&apos;, revision: &apos;8a8aea2337&apos;
+System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;17.0.12&apos;
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 158.0.8127.37, chrome: {chromedriverVersion: 158.0.8127.88 (0cefb18236a2..., userDataDir: C:\Users\FURKAN~1.TOP\AppDa...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:59858}, goog:processID: 8456, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:59858/devtoo..., se:cdpVersion: 158.0.8127.37, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 7cbfc959c51baf28d98f727689ba26a1
+	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:84)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:228)
+	at com.automationexercise.bdd.BddWorld.until(BddWorld.java:116)
+	... 5 more
+
+</div> <!-- stack-trace -->
+                  <em>
+(Runs Cucumber Scenarios)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="runScenario(&quot;AUTH-015 Kayitsiz e-posta ile giris&quot;, &quot;Giris (Login)&quot;)">
+                  </a> <!-- runScenario("AUTH-015 Kayitsiz e-posta ile giris", "Giris (Login)") -->
+                  <span class="method-name">runScenario</span>
+                  <span class="parameters">("AUTH-015 Kayitsiz e-posta ile giris","Giris (Login)")</span>
+                  <div class="stack-trace">org.openqa.selenium.TimeoutException: 10 saniye icinde kosul saglanmadi | URL: https://automationexercise.com/login | Sayfa basligi:  | ORTAM SORUNU: site &apos;heavy load&apos; sayfasi donduruyor, test kodu degil
+	at com.automationexercise.bdd.BddWorld.until(BddWorld.java:119)
+	at com.automationexercise.bdd.BddWorld.visible(BddWorld.java:124)
+	at com.automationexercise.bdd.BddWorld.assertLoginFormDisplayed(BddWorld.java:196)
+	at com.automationexercise.bdd.cucumber.CucumberSteps.adim02(CucumberSteps.java:27)
+	at ✽.Kullanici Signup Login sayfasini acar(file:///C:/Users/furkan.topal/Desktop/ButunProjeler/3.2Hafta_Butun_Test_Senaryolari/cucumber/src/test/resources/features/01-kimlik-dogrulama/giris.feature:26)
+Caused by: org.openqa.selenium.TimeoutException: Expected condition failed: waiting for visibility of element located by By.cssSelector: .login-form h2 (tried for 10 second(s) with 500 milliseconds interval)
+Build info: version: &apos;4.25.0&apos;, revision: &apos;8a8aea2337&apos;
+System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;17.0.12&apos;
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 158.0.8127.37, chrome: {chromedriverVersion: 158.0.8127.88 (0cefb18236a2..., userDataDir: C:\Users\FURKAN~1.TOP\AppDa...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:53556}, goog:processID: 13904, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:53556/devtoo..., se:cdpVersion: 158.0.8127.37, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 0fc58e52a847509a75c0bc0ee61364aa
+	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:84)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:228)
+	at com.automationexercise.bdd.BddWorld.until(BddWorld.java:116)
+	... 4 more
+
+</div> <!-- stack-trace -->
+                  <em>
+(Runs Cucumber Scenarios)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Surefire_suite-class-failed -->
+          <div class="suite-Surefire_suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">com.automationexercise.bdd.cucumber.CucumberKnownIssueRunner</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="runScenario(&quot;CHK-002 Misafir kullanici odeme akisi engeli&quot;, &quot;Sepet ve Odeme (karantina)&quot;)">
+                  </a> <!-- runScenario("CHK-002 Misafir kullanici odeme akisi engeli", "Sepet ve Odeme (karantina)") -->
+                  <span class="method-name">runScenario</span>
+                  <span class="parameters">("CHK-002 Misafir kullanici odeme akisi engeli","Sepet ve Odeme (karantina)")</span>
+                  <em>
+(Runs Cucumber Scenarios)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="runScenario(&quot;CART-001 Urun listesinden sepete ekleme&quot;, &quot;Sepet ve Odeme (karantina)&quot;)">
+                  </a> <!-- runScenario("CART-001 Urun listesinden sepete ekleme", "Sepet ve Odeme (karantina)") -->
+                  <span class="method-name">runScenario</span>
+                  <span class="parameters">("CART-001 Urun listesinden sepete ekleme","Sepet ve Odeme (karantina)")</span>
+                  <em>
+(Runs Cucumber Scenarios)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Surefire_suite-class-passed -->
           <div class="suite-Surefire_suite-class-passed">
             <div class="main-panel-header rounded-window-top">
               <img src="passed.png"/>
@@ -191,10 +331,50 @@
             <div class="main-panel-content rounded-window-bottom">
               <div class="method">
                 <div class="method-content">
-                  <a name="runScenario(&quot;AUTH-016 Bos alanlarla giris&quot;, &quot;Giris (Login): bos alanlar&quot;)">
-                  </a> <!-- runScenario("AUTH-016 Bos alanlarla giris", "Giris (Login): bos alanlar") -->
+                  <a name="runScenario(&quot;AUTH-013 Dogru e-posta ve sifre ile giris&quot;, &quot;Giris (Login)&quot;)">
+                  </a> <!-- runScenario("AUTH-013 Dogru e-posta ve sifre ile giris", "Giris (Login)") -->
                   <span class="method-name">runScenario</span>
-                  <span class="parameters">("AUTH-016 Bos alanlarla giris","Giris (Login): bos alanlar")</span>
+                  <span class="parameters">("AUTH-013 Dogru e-posta ve sifre ile giris","Giris (Login)")</span>
+                  <em>
+(Runs Cucumber Scenarios)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="runScenario(&quot;PROD-003 Var olan urunu arama, buyuk ve kucuk harf&quot;, &quot;Urunler (Products): arama ve harf buyuklugu&quot;)">
+                  </a> <!-- runScenario("PROD-003 Var olan urunu arama, buyuk ve kucuk harf", "Urunler (Products): arama ve harf buyuklugu") -->
+                  <span class="method-name">runScenario</span>
+                  <span class="parameters">("PROD-003 Var olan urunu arama, buyuk ve kucuk harf","Urunler (Products): arama ve harf buyuklugu")</span>
+                  <em>
+(Runs Cucumber Scenarios)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="runScenario(&quot;PROD-006 Var olmayan urun arama&quot;, &quot;Urunler (Products)&quot;)">
+                  </a> <!-- runScenario("PROD-006 Var olmayan urun arama", "Urunler (Products)") -->
+                  <span class="method-name">runScenario</span>
+                  <span class="parameters">("PROD-006 Var olmayan urun arama","Urunler (Products)")</span>
+                  <em>
+(Runs Cucumber Scenarios)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="runScenario(&quot;AUTH-017 Bos alanlarla giris&quot;, &quot;Giris (Login): bos alanlar&quot;)">
+                  </a> <!-- runScenario("AUTH-017 Bos alanlarla giris", "Giris (Login): bos alanlar") -->
+                  <span class="method-name">runScenario</span>
+                  <span class="parameters">("AUTH-017 Bos alanlarla giris","Giris (Login): bos alanlar")</span>
+                  <em>
+(Runs Cucumber Scenarios)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="runScenario(&quot;PROD-004 Var olan urunu arama, buyuk ve kucuk harf&quot;, &quot;Urunler (Products): arama ve harf buyuklugu&quot;)">
+                  </a> <!-- runScenario("PROD-004 Var olan urunu arama, buyuk ve kucuk harf", "Urunler (Products): arama ve harf buyuklugu") -->
+                  <span class="method-name">runScenario</span>
+                  <span class="parameters">("PROD-004 Var olan urunu arama, buyuk ve kucuk harf","Urunler (Products): arama ve harf buyuklugu")</span>
                   <em>
 (Runs Cucumber Scenarios)                  </em>
                 </div> <!-- method-content -->
@@ -221,10 +401,20 @@
               </div> <!-- method -->
               <div class="method">
                 <div class="method-content">
-                  <a name="runScenario(&quot;PROD-004 Var olan urunu arama, buyuk ve kucuk harf&quot;, &quot;Urunler (Products): arama ve harf buyuklugu&quot;)">
-                  </a> <!-- runScenario("PROD-004 Var olan urunu arama, buyuk ve kucuk harf", "Urunler (Products): arama ve harf buyuklugu") -->
+                  <a name="runScenario(&quot;PROD-001 Tum urunlerin goruntulenmesi&quot;, &quot;Urunler (Products)&quot;)">
+                  </a> <!-- runScenario("PROD-001 Tum urunlerin goruntulenmesi", "Urunler (Products)") -->
                   <span class="method-name">runScenario</span>
-                  <span class="parameters">("PROD-004 Var olan urunu arama, buyuk ve kucuk harf","Urunler (Products): arama ve harf buyuklugu")</span>
+                  <span class="parameters">("PROD-001 Tum urunlerin goruntulenmesi","Urunler (Products)")</span>
+                  <em>
+(Runs Cucumber Scenarios)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="runScenario(&quot;AUTH-016 Bos alanlarla giris&quot;, &quot;Giris (Login): bos alanlar&quot;)">
+                  </a> <!-- runScenario("AUTH-016 Bos alanlarla giris", "Giris (Login): bos alanlar") -->
+                  <span class="method-name">runScenario</span>
+                  <span class="parameters">("AUTH-016 Bos alanlarla giris","Giris (Login): bos alanlar")</span>
                   <em>
 (Runs Cucumber Scenarios)                  </em>
                 </div> <!-- method-content -->
@@ -241,90 +431,10 @@
               </div> <!-- method -->
               <div class="method">
                 <div class="method-content">
-                  <a name="runScenario(&quot;AUTH-014 Kayitli e-posta, yanlis sifre&quot;, &quot;Giris (Login)&quot;)">
-                  </a> <!-- runScenario("AUTH-014 Kayitli e-posta, yanlis sifre", "Giris (Login)") -->
-                  <span class="method-name">runScenario</span>
-                  <span class="parameters">("AUTH-014 Kayitli e-posta, yanlis sifre","Giris (Login)")</span>
-                  <em>
-(Runs Cucumber Scenarios)                  </em>
-                </div> <!-- method-content -->
-              </div> <!-- method -->
-              <div class="method">
-                <div class="method-content">
-                  <a name="runScenario(&quot;AUTH-019 Oturumu kapatma&quot;, &quot;Cikis (Logout)&quot;)">
-                  </a> <!-- runScenario("AUTH-019 Oturumu kapatma", "Cikis (Logout)") -->
-                  <span class="method-name">runScenario</span>
-                  <span class="parameters">("AUTH-019 Oturumu kapatma","Cikis (Logout)")</span>
-                  <em>
-(Runs Cucumber Scenarios)                  </em>
-                </div> <!-- method-content -->
-              </div> <!-- method -->
-              <div class="method">
-                <div class="method-content">
-                  <a name="runScenario(&quot;PROD-003 Var olan urunu arama, buyuk ve kucuk harf&quot;, &quot;Urunler (Products): arama ve harf buyuklugu&quot;)">
-                  </a> <!-- runScenario("PROD-003 Var olan urunu arama, buyuk ve kucuk harf", "Urunler (Products): arama ve harf buyuklugu") -->
-                  <span class="method-name">runScenario</span>
-                  <span class="parameters">("PROD-003 Var olan urunu arama, buyuk ve kucuk harf","Urunler (Products): arama ve harf buyuklugu")</span>
-                  <em>
-(Runs Cucumber Scenarios)                  </em>
-                </div> <!-- method-content -->
-              </div> <!-- method -->
-              <div class="method">
-                <div class="method-content">
-                  <a name="runScenario(&quot;AUTH-013 Dogru e-posta ve sifre ile giris&quot;, &quot;Giris (Login)&quot;)">
-                  </a> <!-- runScenario("AUTH-013 Dogru e-posta ve sifre ile giris", "Giris (Login)") -->
-                  <span class="method-name">runScenario</span>
-                  <span class="parameters">("AUTH-013 Dogru e-posta ve sifre ile giris","Giris (Login)")</span>
-                  <em>
-(Runs Cucumber Scenarios)                  </em>
-                </div> <!-- method-content -->
-              </div> <!-- method -->
-              <div class="method">
-                <div class="method-content">
-                  <a name="runScenario(&quot;PROD-006 Var olmayan urun arama&quot;, &quot;Urunler (Products)&quot;)">
-                  </a> <!-- runScenario("PROD-006 Var olmayan urun arama", "Urunler (Products)") -->
-                  <span class="method-name">runScenario</span>
-                  <span class="parameters">("PROD-006 Var olmayan urun arama","Urunler (Products)")</span>
-                  <em>
-(Runs Cucumber Scenarios)                  </em>
-                </div> <!-- method-content -->
-              </div> <!-- method -->
-              <div class="method">
-                <div class="method-content">
                   <a name="runScenario(&quot;PROD-004 Var olan urunu arama, buyuk ve kucuk harf&quot;, &quot;Urunler (Products): arama ve harf buyuklugu&quot;)">
                   </a> <!-- runScenario("PROD-004 Var olan urunu arama, buyuk ve kucuk harf", "Urunler (Products): arama ve harf buyuklugu") -->
                   <span class="method-name">runScenario</span>
                   <span class="parameters">("PROD-004 Var olan urunu arama, buyuk ve kucuk harf","Urunler (Products): arama ve harf buyuklugu")</span>
-                  <em>
-(Runs Cucumber Scenarios)                  </em>
-                </div> <!-- method-content -->
-              </div> <!-- method -->
-              <div class="method">
-                <div class="method-content">
-                  <a name="runScenario(&quot;PROD-001 Tum urunlerin goruntulenmesi&quot;, &quot;Urunler (Products)&quot;)">
-                  </a> <!-- runScenario("PROD-001 Tum urunlerin goruntulenmesi", "Urunler (Products)") -->
-                  <span class="method-name">runScenario</span>
-                  <span class="parameters">("PROD-001 Tum urunlerin goruntulenmesi","Urunler (Products)")</span>
-                  <em>
-(Runs Cucumber Scenarios)                  </em>
-                </div> <!-- method-content -->
-              </div> <!-- method -->
-              <div class="method">
-                <div class="method-content">
-                  <a name="runScenario(&quot;AUTH-015 Kayitsiz e-posta ile giris&quot;, &quot;Giris (Login)&quot;)">
-                  </a> <!-- runScenario("AUTH-015 Kayitsiz e-posta ile giris", "Giris (Login)") -->
-                  <span class="method-name">runScenario</span>
-                  <span class="parameters">("AUTH-015 Kayitsiz e-posta ile giris","Giris (Login)")</span>
-                  <em>
-(Runs Cucumber Scenarios)                  </em>
-                </div> <!-- method-content -->
-              </div> <!-- method -->
-              <div class="method">
-                <div class="method-content">
-                  <a name="runScenario(&quot;AUTH-017 Bos alanlarla giris&quot;, &quot;Giris (Login): bos alanlar&quot;)">
-                  </a> <!-- runScenario("AUTH-017 Bos alanlarla giris", "Giris (Login): bos alanlar") -->
-                  <span class="method-name">runScenario</span>
-                  <span class="parameters">("AUTH-017 Bos alanlarla giris","Giris (Login): bos alanlar")</span>
                   <em>
 (Runs Cucumber Scenarios)                  </em>
                 </div> <!-- method-content -->
@@ -342,6 +452,7 @@
 &lt;suite name=&quot;Surefire suite&quot; verbose=&quot;0&quot;&gt;
   &lt;test thread-count=&quot;5&quot; name=&quot;Surefire test&quot; verbose=&quot;0&quot;&gt;
     &lt;classes&gt;
+      &lt;class name=&quot;com.automationexercise.bdd.cucumber.CucumberKnownIssueRunner&quot;/&gt;
       &lt;class name=&quot;com.automationexercise.bdd.cucumber.CucumberRunner&quot;/&gt;
     &lt;/classes&gt;
   &lt;/test&gt; &lt;!-- Surefire test --&gt;
@@ -356,7 +467,7 @@
           <div class="main-panel-content rounded-window-bottom">
             <ul>
               <li>
-                <span class="test-name">Surefire test (1 class)</span>
+                <span class="test-name">Surefire test (2 classes)</span>
               </li>
             </ul>
           </div> <!-- main-panel-content rounded-window-bottom -->
@@ -390,68 +501,76 @@ data.addColumn('number', 'Number');
 data.addColumn('string', 'Method');
 data.addColumn('string', 'Class');
 data.addColumn('number', 'Time (ms)');
-data.addRows(14);
+data.addRows(16);
 data.setCell(0, 0, 0)
 data.setCell(0, 1, 'runScenario')
 data.setCell(0, 2, 'com.automationexercise.bdd.cucumber.CucumberRunner')
-data.setCell(0, 3, 59506);
+data.setCell(0, 3, 38370);
 data.setCell(1, 0, 1)
 data.setCell(1, 1, 'runScenario')
 data.setCell(1, 2, 'com.automationexercise.bdd.cucumber.CucumberRunner')
-data.setCell(1, 3, 52653);
+data.setCell(1, 3, 27146);
 data.setCell(2, 0, 2)
 data.setCell(2, 1, 'runScenario')
 data.setCell(2, 2, 'com.automationexercise.bdd.cucumber.CucumberRunner')
-data.setCell(2, 3, 50030);
+data.setCell(2, 3, 27052);
 data.setCell(3, 0, 3)
 data.setCell(3, 1, 'runScenario')
 data.setCell(3, 2, 'com.automationexercise.bdd.cucumber.CucumberRunner')
-data.setCell(3, 3, 43627);
+data.setCell(3, 3, 17764);
 data.setCell(4, 0, 4)
 data.setCell(4, 1, 'runScenario')
 data.setCell(4, 2, 'com.automationexercise.bdd.cucumber.CucumberRunner')
-data.setCell(4, 3, 34552);
+data.setCell(4, 3, 16632);
 data.setCell(5, 0, 5)
 data.setCell(5, 1, 'runScenario')
-data.setCell(5, 2, 'com.automationexercise.bdd.cucumber.CucumberRunner')
-data.setCell(5, 3, 34262);
+data.setCell(5, 2, 'com.automationexercise.bdd.cucumber.CucumberKnownIssueRunner')
+data.setCell(5, 3, 16551);
 data.setCell(6, 0, 6)
 data.setCell(6, 1, 'runScenario')
 data.setCell(6, 2, 'com.automationexercise.bdd.cucumber.CucumberRunner')
-data.setCell(6, 3, 30913);
+data.setCell(6, 3, 15479);
 data.setCell(7, 0, 7)
 data.setCell(7, 1, 'runScenario')
-data.setCell(7, 2, 'com.automationexercise.bdd.cucumber.CucumberRunner')
-data.setCell(7, 3, 30407);
+data.setCell(7, 2, 'com.automationexercise.bdd.cucumber.CucumberKnownIssueRunner')
+data.setCell(7, 3, 15299);
 data.setCell(8, 0, 8)
 data.setCell(8, 1, 'runScenario')
 data.setCell(8, 2, 'com.automationexercise.bdd.cucumber.CucumberRunner')
-data.setCell(8, 3, 29885);
+data.setCell(8, 3, 9570);
 data.setCell(9, 0, 9)
 data.setCell(9, 1, 'runScenario')
 data.setCell(9, 2, 'com.automationexercise.bdd.cucumber.CucumberRunner')
-data.setCell(9, 3, 28814);
+data.setCell(9, 3, 9176);
 data.setCell(10, 0, 10)
 data.setCell(10, 1, 'runScenario')
 data.setCell(10, 2, 'com.automationexercise.bdd.cucumber.CucumberRunner')
-data.setCell(10, 3, 23831);
+data.setCell(10, 3, 8906);
 data.setCell(11, 0, 11)
 data.setCell(11, 1, 'runScenario')
 data.setCell(11, 2, 'com.automationexercise.bdd.cucumber.CucumberRunner')
-data.setCell(11, 3, 19817);
+data.setCell(11, 3, 8876);
 data.setCell(12, 0, 12)
 data.setCell(12, 1, 'runScenario')
 data.setCell(12, 2, 'com.automationexercise.bdd.cucumber.CucumberRunner')
-data.setCell(12, 3, 17827);
+data.setCell(12, 3, 8278);
 data.setCell(13, 0, 13)
 data.setCell(13, 1, 'runScenario')
 data.setCell(13, 2, 'com.automationexercise.bdd.cucumber.CucumberRunner')
-data.setCell(13, 3, 5272);
+data.setCell(13, 3, 8101);
+data.setCell(14, 0, 14)
+data.setCell(14, 1, 'runScenario')
+data.setCell(14, 2, 'com.automationexercise.bdd.cucumber.CucumberRunner')
+data.setCell(14, 3, 7813);
+data.setCell(15, 0, 15)
+data.setCell(15, 1, 'runScenario')
+data.setCell(15, 2, 'com.automationexercise.bdd.cucumber.CucumberRunner')
+data.setCell(15, 3, 7619);
 window.suiteTableData['Surefire_suite']= { tableData: data, tableDiv: 'times-div-Surefire_suite'}
 return data;
 }
               </script>
-              <span class="suite-total-time">Total running time: 7 minutes</span>
+              <span class="suite-total-time">Total running time: 4 minutes</span>
               <div id="times-div-Surefire_suite">
               </div> <!-- times-div-Surefire_suite -->
             </div> <!-- times-div -->
@@ -477,70 +596,95 @@ return data;
           </div> <!-- main-panel-header rounded-window-top -->
           <div class="main-panel-content rounded-window-bottom">
             <div class="chronological-class">
-              <div class="chronological-class-name">com.automationexercise.bdd.cucumber.CucumberRunner</div> <!-- chronological-class-name -->
+              <div class="chronological-class-name">com.automationexercise.bdd.cucumber.CucumberKnownIssueRunner</div> <!-- chronological-class-name -->
               <div class="configuration-class before">
-                <span class="method-name">setUpClass(org.testng.TestRunner@189e96af)</span>
+                <span class="method-name">setUpClass(org.testng.TestRunner@27d6467)</span>
                 <span class="method-start">0 ms</span>
               </div> <!-- configuration-class before -->
               <div class="test-method">
-                <span class="method-name">runScenario("AUTH-019 Oturumu kapatma", "Cikis (Logout)")</span>
-                <span class="method-start">689 ms</span>
+                <span class="method-name">runScenario("CART-001 Urun listesinden sepete ekleme", "Sepet ve Odeme (karantina)")</span>
+                <span class="method-start">739 ms</span>
               </div> <!-- test-method -->
               <div class="test-method">
-                <span class="method-name">runScenario("AUTH-016 Bos alanlarla giris", "Giris (Login): bos alanlar")</span>
-                <span class="method-start">31112 ms</span>
-              </div> <!-- test-method -->
-              <div class="test-method">
-                <span class="method-name">runScenario("AUTH-017 Bos alanlarla giris", "Giris (Login): bos alanlar")</span>
-                <span class="method-start">48939 ms</span>
-              </div> <!-- test-method -->
-              <div class="test-method">
-                <span class="method-name">runScenario("AUTH-018 Bos alanlarla giris", "Giris (Login): bos alanlar")</span>
-                <span class="method-start">83206 ms</span>
-              </div> <!-- test-method -->
-              <div class="test-method">
-                <span class="method-name">runScenario("AUTH-013 Dogru e-posta ve sifre ile giris", "Giris (Login)")</span>
-                <span class="method-start">114125 ms</span>
-              </div> <!-- test-method -->
-              <div class="test-method">
-                <span class="method-name">runScenario("AUTH-014 Kayitli e-posta, yanlis sifre", "Giris (Login)")</span>
-                <span class="method-start">142939 ms</span>
-              </div> <!-- test-method -->
-              <div class="test-method">
-                <span class="method-name">runScenario("AUTH-015 Kayitsiz e-posta ile giris", "Giris (Login)")</span>
-                <span class="method-start">195592 ms</span>
-              </div> <!-- test-method -->
-              <div class="test-method">
-                <span class="method-name">runScenario("AUTH-001 Yeni kullanici ile basarili kayit", "Kayit (Register)")</span>
-                <span class="method-start">215411 ms</span>
-              </div> <!-- test-method -->
-              <div class="test-method">
-                <span class="method-name">runScenario("AUTH-002 Kayitli e-posta ile tekrar kayit", "Kayit (Register)")</span>
-                <span class="method-start">249965 ms</span>
-              </div> <!-- test-method -->
-              <div class="test-method">
-                <span class="method-name">runScenario("PROD-003 Var olan urunu arama, buyuk ve kucuk harf", "Urunler (Products): arama ve harf buyuklugu")</span>
-                <span class="method-start">309471 ms</span>
-              </div> <!-- test-method -->
-              <div class="test-method">
-                <span class="method-name">runScenario("PROD-004 Var olan urunu arama, buyuk ve kucuk harf", "Urunler (Products): arama ve harf buyuklugu")</span>
-                <span class="method-start">333302 ms</span>
-              </div> <!-- test-method -->
-              <div class="test-method">
-                <span class="method-name">runScenario("PROD-004 Var olan urunu arama, buyuk ve kucuk harf", "Urunler (Products): arama ve harf buyuklugu")</span>
-                <span class="method-start">363200 ms</span>
-              </div> <!-- test-method -->
-              <div class="test-method">
-                <span class="method-name">runScenario("PROD-001 Tum urunlerin goruntulenmesi", "Urunler (Products)")</span>
-                <span class="method-start">413230 ms</span>
-              </div> <!-- test-method -->
-              <div class="test-method">
-                <span class="method-name">runScenario("PROD-006 Var olmayan urun arama", "Urunler (Products)")</span>
-                <span class="method-start">456859 ms</span>
+                <span class="method-name">runScenario("CHK-002 Misafir kullanici odeme akisi engeli", "Sepet ve Odeme (karantina)")</span>
+                <span class="method-start">17297 ms</span>
               </div> <!-- test-method -->
               <div class="configuration-class after">
                 <span class="method-name">tearDownClass</span>
-                <span class="method-start">462135 ms</span>
+                <span class="method-start">32609 ms</span>
+              </div> <!-- configuration-class after -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">com.automationexercise.bdd.cucumber.CucumberRunner</div> <!-- chronological-class-name -->
+              <div class="configuration-class before">
+                <span class="method-name">setUpClass(org.testng.TestRunner@27d6467)</span>
+                <span class="method-start">32687 ms</span>
+              </div> <!-- configuration-class before -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">runScenario("AUTH-019 Oturumu kapatma", "Cikis (Logout)")</span>
+                <span class="method-start">32824 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">runScenario("AUTH-016 Bos alanlarla giris", "Giris (Login): bos alanlar")</span>
+                <span class="method-start">71210 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">runScenario("AUTH-017 Bos alanlarla giris", "Giris (Login): bos alanlar")</span>
+                <span class="method-start">80088 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">runScenario("AUTH-018 Bos alanlarla giris", "Giris (Login): bos alanlar")</span>
+                <span class="method-start">87708 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">runScenario("AUTH-013 Dogru e-posta ve sifre ile giris", "Giris (Login)")</span>
+                <span class="method-start">95521 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">runScenario("AUTH-014 Kayitli e-posta, yanlis sifre", "Giris (Login)")</span>
+                <span class="method-start">122575 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">runScenario("AUTH-015 Kayitsiz e-posta ile giris", "Giris (Login)")</span>
+                <span class="method-start">138054 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">runScenario("AUTH-001 Yeni kullanici ile basarili kayit", "Kayit (Register)")</span>
+                <span class="method-start">154686 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">runScenario("AUTH-002 Kayitli e-posta ile tekrar kayit", "Kayit (Register)")</span>
+                <span class="method-start">172450 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">runScenario("PROD-003 Var olan urunu arama, buyuk ve kucuk harf", "Urunler (Products): arama ve harf buyuklugu")</span>
+                <span class="method-start">199596 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">runScenario("PROD-004 Var olan urunu arama, buyuk ve kucuk harf", "Urunler (Products): arama ve harf buyuklugu")</span>
+                <span class="method-start">208772 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">runScenario("PROD-004 Var olan urunu arama, buyuk ve kucuk harf", "Urunler (Products): arama ve harf buyuklugu")</span>
+                <span class="method-start">216875 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">runScenario("PROD-001 Tum urunlerin goruntulenmesi", "Urunler (Products)")</span>
+                <span class="method-start">226446 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">runScenario("PROD-006 Var olmayan urun arama", "Urunler (Products)")</span>
+                <span class="method-start">235354 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-class after">
+                <span class="method-name">tearDownClass</span>
+                <span class="method-start">243632 ms</span>
               </div> <!-- configuration-class after -->
           </div> <!-- main-panel-content rounded-window-bottom -->
         </div> <!-- panel -->

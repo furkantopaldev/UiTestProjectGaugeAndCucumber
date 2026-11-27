@@ -1,0 +1,189 @@
+{
+  "uuid": "ea1c22b0-5268-407f-a7aa-5a55dfb5955d",
+  "historyId": "0fc01d94141cfcbdb7e994975762df26d875169ee47da619a952bd8820f30736",
+  "testCaseId": "0fc01d94141cfcbdb7e994975762df26d875169ee47da619a952bd8820f30736",
+  "fullName": "specs/01-kimlik-dogrulama/kayit:7",
+  "name": "AUTH-001 Yeni kullanici ile basarili kayit",
+  "links": [],
+  "labels": [
+    {
+      "name": "host",
+      "value": "N101146"
+    },
+    {
+      "name": "thread",
+      "value": "runner-0"
+    },
+    {
+      "name": "framework",
+      "value": "gauge"
+    },
+    {
+      "name": "suite",
+      "value": "Kayit (Register)"
+    },
+    {
+      "name": "parentSuite",
+      "value": "specs/01-kimlik-dogrulama"
+    },
+    {
+      "name": "package",
+      "value": "specs.01-kimlik-dogrulama.kayit"
+    },
+    {
+      "name": "tag",
+      "value": "kimlik-dogrulama"
+    },
+    {
+      "name": "tag",
+      "value": "kayit"
+    },
+    {
+      "name": "tag",
+      "value": "pozitif"
+    },
+    {
+      "name": "tag",
+      "value": "kritik"
+    },
+    {
+      "name": "tag",
+      "value": "AUTH-001"
+    },
+    {
+      "name": "feature",
+      "value": "Kayit (Register)"
+    }
+  ],
+  "status": "passed",
+  "start": 1795698827743,
+  "stop": 1795698833841,
+  "steps": [
+    {
+      "name": "Kullanici ana sayfayi acar",
+      "status": "passed",
+      "start": 1795698827744,
+      "stop": 1795698827780,
+      "steps": [
+        {
+          "name": "Ana sayfa acilir ve dogrulanir",
+          "status": "passed",
+          "start": 1795698827752,
+          "stop": 1795698827779
+        }
+      ]
+    },
+    {
+      "name": "Kullanici Signup Login sayfasini acar",
+      "status": "passed",
+      "start": 1795698827781,
+      "stop": 1795698828694,
+      "steps": [
+        {
+          "name": "Signup Login sayfasi acilir",
+          "status": "passed",
+          "start": 1795698827788,
+          "stop": 1795698828693
+        }
+      ]
+    },
+    {
+      "name": "Kullanici \u0060TestUser\u0060 adi ve \u0060benzersiz bir e-posta\u0060 e-postasi ile kayit formunu baslatir",
+      "status": "passed",
+      "start": 1795698828695,
+      "stop": 1795698829339,
+      "steps": [
+        {
+          "name": "Kayit formuna \u0060TestUser\u0060 adi ve \u0060benzersiz bir e-posta\u0060 e-postasi yazilip Signup butonuna basilir",
+          "status": "passed",
+          "start": 1795698828701,
+          "stop": 1795698829338
+        }
+      ]
+    },
+    {
+      "name": "Hesap bilgileri formu doldurulup hesap olusturulur",
+      "status": "passed",
+      "start": 1795698829339,
+      "stop": 1795698831343,
+      "steps": [
+        {
+          "name": "Hesap bilgileri formu doldurulup Create Account butonuna basilir",
+          "status": "passed",
+          "start": 1795698829346,
+          "stop": 1795698831341
+        }
+      ]
+    },
+    {
+      "name": "Hesap olusturuldu mesaji gorunur",
+      "status": "passed",
+      "start": 1795698831343,
+      "stop": 1795698831386,
+      "steps": [
+        {
+          "name": "Hesap olusturuldu basligi \u0060Account Created!\u0060 olarak gorunur",
+          "status": "passed",
+          "start": 1795698831357,
+          "stop": 1795698831386
+        }
+      ]
+    },
+    {
+      "name": "Kullanici Continue butonuna basar",
+      "status": "passed",
+      "start": 1795698831387,
+      "stop": 1795698833091,
+      "steps": [
+        {
+          "name": "Continue butonuna basilir",
+          "status": "passed",
+          "start": 1795698831394,
+          "stop": 1795698833090
+        }
+      ]
+    },
+    {
+      "name": "Menude giris yapan kullanicinin adi gorunur",
+      "status": "passed",
+      "start": 1795698833092,
+      "stop": 1795698833126,
+      "steps": [
+        {
+          "name": "Menudeki kullanici adi kayit adiyla ayni gorunur",
+          "status": "passed",
+          "start": 1795698833100,
+          "stop": 1795698833125
+        }
+      ]
+    },
+    {
+      "name": "Kullanici hesabini siler",
+      "status": "passed",
+      "start": 1795698833126,
+      "stop": 1795698833585,
+      "steps": [
+        {
+          "name": "Hesap silinir",
+          "status": "passed",
+          "start": 1795698833133,
+          "stop": 1795698833584
+        }
+      ]
+    },
+    {
+      "name": "Hesap silindi mesaji gorunur",
+      "status": "passed",
+      "start": 1795698833585,
+      "stop": 1795698833593,
+      "steps": [
+        {
+          "name": "Hesap silindi basligi \u0060Account Deleted!\u0060 olarak gorunur",
+          "status": "passed",
+          "start": 1795698833588,
+          "stop": 1795698833592
+        }
+      ]
+    }
+  ]
+}

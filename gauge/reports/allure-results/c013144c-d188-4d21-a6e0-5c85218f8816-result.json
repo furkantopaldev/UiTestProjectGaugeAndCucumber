@@ -1,0 +1,145 @@
+{
+  "uuid": "c013144c-d188-4d21-a6e0-5c85218f8816",
+  "historyId": "7d74147707fd69a95eb68037ba0e309ce09418eae2f989014cb3e41bd405b00b",
+  "testCaseId": "7d74147707fd69a95eb68037ba0e309ce09418eae2f989014cb3e41bd405b00b",
+  "fullName": "specs/01-kimlik-dogrulama/giris-bos-alanlar:13",
+  "name": "AUTH-016 AUTH-017 AUTH-018 Bos alanlarla giris",
+  "links": [],
+  "labels": [
+    {
+      "name": "host",
+      "value": "N101146"
+    },
+    {
+      "name": "thread",
+      "value": "runner-0"
+    },
+    {
+      "name": "framework",
+      "value": "gauge"
+    },
+    {
+      "name": "suite",
+      "value": "Giris (Login): bos alanlar"
+    },
+    {
+      "name": "parentSuite",
+      "value": "specs/01-kimlik-dogrulama"
+    },
+    {
+      "name": "package",
+      "value": "specs.01-kimlik-dogrulama.giris-bos-alanlar"
+    },
+    {
+      "name": "tag",
+      "value": "kimlik-dogrulama"
+    },
+    {
+      "name": "tag",
+      "value": "giris"
+    },
+    {
+      "name": "tag",
+      "value": "negatif"
+    },
+    {
+      "name": "tag",
+      "value": "sinir-deger"
+    },
+    {
+      "name": "tag",
+      "value": "AUTH-016"
+    },
+    {
+      "name": "tag",
+      "value": "AUTH-017"
+    },
+    {
+      "name": "tag",
+      "value": "AUTH-018"
+    },
+    {
+      "name": "feature",
+      "value": "Giris (Login): bos alanlar"
+    }
+  ],
+  "status": "passed",
+  "start": 1795698777775,
+  "stop": 1795698778693,
+  "steps": [
+    {
+      "name": "Kullanici ana sayfayi acar",
+      "status": "passed",
+      "start": 1795698777776,
+      "stop": 1795698777818,
+      "steps": [
+        {
+          "name": "Ana sayfa acilir ve dogrulanir",
+          "status": "passed",
+          "start": 1795698777794,
+          "stop": 1795698777817
+        }
+      ]
+    },
+    {
+      "name": "Kullanici Signup Login sayfasini acar",
+      "status": "passed",
+      "start": 1795698777818,
+      "stop": 1795698778281,
+      "steps": [
+        {
+          "name": "Signup Login sayfasi acilir",
+          "status": "passed",
+          "start": 1795698777827,
+          "stop": 1795698778280
+        }
+      ]
+    },
+    {
+      "name": "Kullanici giris formunu \u0060(bos)\u0060 e-postasi ve \u0060(bos)\u0060 sifresiyle gondermeyi dener",
+      "status": "passed",
+      "start": 1795698778282,
+      "stop": 1795698778379,
+      "steps": [
+        {
+          "name": "Giris formuna \u0060(bos)\u0060 e-postasi ve \u0060(bos)\u0060 sifresi yazilip Login butonuna basilir; bos verilen alan bos birakilir",
+          "status": "passed",
+          "start": 1795698778292,
+          "stop": 1795698778378
+        }
+      ]
+    },
+    {
+      "name": "Giris formu gonderilmez ve e-posta alani \u0060evet\u0060 sifre alani \u0060evet\u0060 olarak isaretlenir",
+      "status": "passed",
+      "start": 1795698778379,
+      "stop": 1795698778480,
+      "steps": [
+        {
+          "name": "E-posta alani zorunlu alan durumu \u0060evet\u0060 olur",
+          "status": "passed",
+          "start": 1795698778394,
+          "stop": 1795698778418
+        },
+        {
+          "name": "Sifre alani zorunlu alan durumu \u0060evet\u0060 olur",
+          "status": "passed",
+          "start": 1795698778427,
+          "stop": 1795698778450
+        },
+        {
+          "name": "Login sayfasinda kalinir",
+          "status": "passed",
+          "start": 1795698778456,
+          "stop": 1795698778462
+        },
+        {
+          "name": "Giris hata mesaji gorunmez",
+          "status": "passed",
+          "start": 1795698778469,
+          "stop": 1795698778480
+        }
+      ]
+    }
+  ]
+}

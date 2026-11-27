@@ -1,27 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testng-results ignored="0" total="14" passed="14" failed="0" skipped="0">
+<testng-results ignored="0" total="16" passed="13" failed="3" skipped="0">
   <reporter-output>
   </reporter-output>
-  <suite started-at="2026-11-24T17:15:44 TRT" name="Surefire suite" finished-at="2026-11-24T17:23:27 TRT" duration-ms="462186">
+  <suite started-at="2026-11-26T09:19:34 TRT" name="Surefire suite" finished-at="2026-11-26T09:23:38 TRT" duration-ms="243698">
     <groups>
       <group name="cucumber">
-        <method signature="AbstractTestNGCucumberTests.runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:com.automationexercise.bdd.cucumber.CucumberRunner@1622f1b]" name="runScenario" class="io.cucumber.testng.AbstractTestNGCucumberTests"/>
+        <method signature="AbstractTestNGCucumberTests.runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:com.automationexercise.bdd.cucumber.CucumberKnownIssueRunner@72a7c7e0]" name="runScenario" class="io.cucumber.testng.AbstractTestNGCucumberTests"/>
+        <method signature="AbstractTestNGCucumberTests.runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:com.automationexercise.bdd.cucumber.CucumberRunner@5a63f509]" name="runScenario" class="io.cucumber.testng.AbstractTestNGCucumberTests"/>
       </group> <!-- cucumber -->
     </groups>
-    <test started-at="2026-11-24T17:15:44 TRT" name="Surefire test" finished-at="2026-11-24T17:23:27 TRT" duration-ms="462186">
+    <test started-at="2026-11-26T09:19:34 TRT" name="Surefire test" finished-at="2026-11-26T09:23:38 TRT" duration-ms="243698">
       <class name="com.automationexercise.bdd.cucumber.CucumberRunner">
-        <test-method is-config="true" signature="setUpClass(org.testng.ITestContext)[pri:0, instance:com.automationexercise.bdd.cucumber.CucumberRunner@1622f1b]" started-at="2026-11-24T17:15:44 TRT" name="setUpClass" finished-at="2026-11-24T17:15:45 TRT" duration-ms="674" status="PASS">
+        <test-method is-config="true" signature="setUpClass(org.testng.ITestContext)[pri:0, instance:com.automationexercise.bdd.cucumber.CucumberRunner@5a63f509]" started-at="2026-11-26T09:20:07 TRT" name="setUpClass" finished-at="2026-11-26T09:20:07 TRT" duration-ms="122" status="PASS">
           <params>
             <param index="0">
               <value>
-                <![CDATA[org.testng.TestRunner@189e96af]]>
+                <![CDATA[org.testng.TestRunner@27d6467]]>
               </value>
             </param>
           </params>
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setUpClass -->
-        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:com.automationexercise.bdd.cucumber.CucumberRunner@1622f1b]" started-at="2026-11-24T17:15:45 TRT" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-11-24T17:16:16 TRT" duration-ms="30407" status="PASS">
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:com.automationexercise.bdd.cucumber.CucumberRunner@5a63f509]" started-at="2026-11-26T09:20:07 TRT" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-11-26T09:20:45 TRT" duration-ms="38370" status="FAIL">
           <params>
             <param index="0">
               <value>
@@ -34,10 +35,35 @@
               </value>
             </param>
           </params>
+          <exception class="org.openqa.selenium.TimeoutException">
+            <message>
+              <![CDATA[10 saniye icinde kosul saglanmadi | URL: https://automationexercise.com/signup | Sayfa basligi:  | ORTAM SORUNU: site 'heavy load' sayfasi donduruyor, test kodu degil]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[org.openqa.selenium.TimeoutException: 10 saniye icinde kosul saglanmadi | URL: https://automationexercise.com/signup | Sayfa basligi:  | ORTAM SORUNU: site 'heavy load' sayfasi donduruyor, test kodu degil
+at com.automationexercise.bdd.BddWorld.until(BddWorld.java:119)
+at com.automationexercise.bdd.BddWorld.visible(BddWorld.java:124)
+at com.automationexercise.bdd.BddWorld.text(BddWorld.java:142)
+at com.automationexercise.bdd.BddWorld.assertAccountCreatedTitle(BddWorld.java:232)
+at com.automationexercise.bdd.cucumber.CucumberSteps.adim21(CucumberSteps.java:149)
+at ✽.Sistemde kayitli bir kullanici vardir ve giris yapmistir(file:///C:/Users/furkan.topal/Desktop/ButunProjeler/3.2Hafta_Butun_Test_Senaryolari/cucumber/src/test/resources/features/01-kimlik-dogrulama/cikis.feature:9)
+Caused by: org.openqa.selenium.TimeoutException: Expected condition failed: waiting for visibility of element located by By.cssSelector: [data-qa='account-created'] (tried for 10 second(s) with 500 milliseconds interval)
+Build info: version: '4.25.0', revision: '8a8aea2337'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '17.0.12'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 158.0.8127.37, chrome: {chromedriverVersion: 158.0.8127.88 (0cefb18236a2..., userDataDir: C:\Users\FURKAN~1.TOP\AppDa...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:59858}, goog:processID: 8456, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:59858/devtoo..., se:cdpVersion: 158.0.8127.37, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 7cbfc959c51baf28d98f727689ba26a1
+at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:84)
+at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:228)
+at com.automationexercise.bdd.BddWorld.until(BddWorld.java:116)
+... 5 more
+]]>
+            </full-stacktrace>
+          </exception> <!-- org.openqa.selenium.TimeoutException -->
           <reporter-output>
           </reporter-output>
         </test-method> <!-- runScenario -->
-        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:com.automationexercise.bdd.cucumber.CucumberRunner@1622f1b]" started-at="2026-11-24T17:16:16 TRT" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-11-24T17:16:33 TRT" duration-ms="17827" status="PASS">
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:com.automationexercise.bdd.cucumber.CucumberRunner@5a63f509]" started-at="2026-11-26T09:20:45 TRT" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-11-26T09:20:54 TRT" duration-ms="8876" status="PASS">
           <params>
             <param index="0">
               <value>
@@ -53,7 +79,7 @@
           <reporter-output>
           </reporter-output>
         </test-method> <!-- runScenario -->
-        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:com.automationexercise.bdd.cucumber.CucumberRunner@1622f1b]" started-at="2026-11-24T17:16:33 TRT" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-11-24T17:17:08 TRT" duration-ms="34262" status="PASS">
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:com.automationexercise.bdd.cucumber.CucumberRunner@5a63f509]" started-at="2026-11-26T09:20:54 TRT" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-11-26T09:21:02 TRT" duration-ms="7619" status="PASS">
           <params>
             <param index="0">
               <value>
@@ -69,7 +95,7 @@
           <reporter-output>
           </reporter-output>
         </test-method> <!-- runScenario -->
-        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:com.automationexercise.bdd.cucumber.CucumberRunner@1622f1b]" started-at="2026-11-24T17:17:08 TRT" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-11-24T17:17:39 TRT" duration-ms="30913" status="PASS">
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:com.automationexercise.bdd.cucumber.CucumberRunner@5a63f509]" started-at="2026-11-26T09:21:02 TRT" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-11-26T09:21:10 TRT" duration-ms="7813" status="PASS">
           <params>
             <param index="0">
               <value>
@@ -85,7 +111,7 @@
           <reporter-output>
           </reporter-output>
         </test-method> <!-- runScenario -->
-        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:com.automationexercise.bdd.cucumber.CucumberRunner@1622f1b]" started-at="2026-11-24T17:17:39 TRT" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-11-24T17:18:07 TRT" duration-ms="28814" status="PASS">
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:com.automationexercise.bdd.cucumber.CucumberRunner@5a63f509]" started-at="2026-11-26T09:21:10 TRT" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-11-26T09:21:37 TRT" duration-ms="27052" status="PASS">
           <params>
             <param index="0">
               <value>
@@ -101,7 +127,7 @@
           <reporter-output>
           </reporter-output>
         </test-method> <!-- runScenario -->
-        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:com.automationexercise.bdd.cucumber.CucumberRunner@1622f1b]" started-at="2026-11-24T17:18:07 TRT" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-11-24T17:19:00 TRT" duration-ms="52653" status="PASS">
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:com.automationexercise.bdd.cucumber.CucumberRunner@5a63f509]" started-at="2026-11-26T09:21:37 TRT" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-11-26T09:21:52 TRT" duration-ms="15479" status="FAIL">
           <params>
             <param index="0">
               <value>
@@ -114,10 +140,34 @@
               </value>
             </param>
           </params>
+          <exception class="org.openqa.selenium.TimeoutException">
+            <message>
+              <![CDATA[10 saniye icinde kosul saglanmadi | URL: https://automationexercise.com/login | Sayfa basligi:  | ORTAM SORUNU: site 'heavy load' sayfasi donduruyor, test kodu degil]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[org.openqa.selenium.TimeoutException: 10 saniye icinde kosul saglanmadi | URL: https://automationexercise.com/login | Sayfa basligi:  | ORTAM SORUNU: site 'heavy load' sayfasi donduruyor, test kodu degil
+at com.automationexercise.bdd.BddWorld.until(BddWorld.java:119)
+at com.automationexercise.bdd.BddWorld.visible(BddWorld.java:124)
+at com.automationexercise.bdd.BddWorld.assertLoginFormDisplayed(BddWorld.java:196)
+at com.automationexercise.bdd.cucumber.CucumberSteps.adim10(CucumberSteps.java:69)
+at ✽.Sistemde kayitli bir kullanici vardir ve oturum kapalidir(file:///C:/Users/furkan.topal/Desktop/ButunProjeler/3.2Hafta_Butun_Test_Senaryolari/cucumber/src/test/resources/features/01-kimlik-dogrulama/giris.feature:17)
+Caused by: org.openqa.selenium.TimeoutException: Expected condition failed: waiting for visibility of element located by By.cssSelector: .login-form h2 (tried for 10 second(s) with 500 milliseconds interval)
+Build info: version: '4.25.0', revision: '8a8aea2337'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '17.0.12'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 158.0.8127.37, chrome: {chromedriverVersion: 158.0.8127.88 (0cefb18236a2..., userDataDir: C:\Users\FURKAN~1.TOP\AppDa...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:63825}, goog:processID: 1500, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:63825/devtoo..., se:cdpVersion: 158.0.8127.37, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 8c06a49bd66ee33281c098c0609c491e
+at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:84)
+at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:228)
+at com.automationexercise.bdd.BddWorld.until(BddWorld.java:116)
+... 4 more
+]]>
+            </full-stacktrace>
+          </exception> <!-- org.openqa.selenium.TimeoutException -->
           <reporter-output>
           </reporter-output>
         </test-method> <!-- runScenario -->
-        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:com.automationexercise.bdd.cucumber.CucumberRunner@1622f1b]" started-at="2026-11-24T17:19:00 TRT" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-11-24T17:19:20 TRT" duration-ms="19817" status="PASS">
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:com.automationexercise.bdd.cucumber.CucumberRunner@5a63f509]" started-at="2026-11-26T09:21:52 TRT" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-11-26T09:22:09 TRT" duration-ms="16632" status="FAIL">
           <params>
             <param index="0">
               <value>
@@ -130,10 +180,34 @@
               </value>
             </param>
           </params>
+          <exception class="org.openqa.selenium.TimeoutException">
+            <message>
+              <![CDATA[10 saniye icinde kosul saglanmadi | URL: https://automationexercise.com/login | Sayfa basligi:  | ORTAM SORUNU: site 'heavy load' sayfasi donduruyor, test kodu degil]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[org.openqa.selenium.TimeoutException: 10 saniye icinde kosul saglanmadi | URL: https://automationexercise.com/login | Sayfa basligi:  | ORTAM SORUNU: site 'heavy load' sayfasi donduruyor, test kodu degil
+at com.automationexercise.bdd.BddWorld.until(BddWorld.java:119)
+at com.automationexercise.bdd.BddWorld.visible(BddWorld.java:124)
+at com.automationexercise.bdd.BddWorld.assertLoginFormDisplayed(BddWorld.java:196)
+at com.automationexercise.bdd.cucumber.CucumberSteps.adim02(CucumberSteps.java:27)
+at ✽.Kullanici Signup Login sayfasini acar(file:///C:/Users/furkan.topal/Desktop/ButunProjeler/3.2Hafta_Butun_Test_Senaryolari/cucumber/src/test/resources/features/01-kimlik-dogrulama/giris.feature:26)
+Caused by: org.openqa.selenium.TimeoutException: Expected condition failed: waiting for visibility of element located by By.cssSelector: .login-form h2 (tried for 10 second(s) with 500 milliseconds interval)
+Build info: version: '4.25.0', revision: '8a8aea2337'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '17.0.12'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 158.0.8127.37, chrome: {chromedriverVersion: 158.0.8127.88 (0cefb18236a2..., userDataDir: C:\Users\FURKAN~1.TOP\AppDa...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:53556}, goog:processID: 13904, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:53556/devtoo..., se:cdpVersion: 158.0.8127.37, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 0fc58e52a847509a75c0bc0ee61364aa
+at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:84)
+at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:228)
+at com.automationexercise.bdd.BddWorld.until(BddWorld.java:116)
+... 4 more
+]]>
+            </full-stacktrace>
+          </exception> <!-- org.openqa.selenium.TimeoutException -->
           <reporter-output>
           </reporter-output>
         </test-method> <!-- runScenario -->
-        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:com.automationexercise.bdd.cucumber.CucumberRunner@1622f1b]" started-at="2026-11-24T17:19:20 TRT" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-11-24T17:19:54 TRT" duration-ms="34552" status="PASS">
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:com.automationexercise.bdd.cucumber.CucumberRunner@5a63f509]" started-at="2026-11-26T09:22:09 TRT" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-11-26T09:22:27 TRT" duration-ms="17764" status="PASS">
           <params>
             <param index="0">
               <value>
@@ -149,7 +223,7 @@
           <reporter-output>
           </reporter-output>
         </test-method> <!-- runScenario -->
-        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:com.automationexercise.bdd.cucumber.CucumberRunner@1622f1b]" started-at="2026-11-24T17:19:54 TRT" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-11-24T17:20:54 TRT" duration-ms="59506" status="PASS">
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:com.automationexercise.bdd.cucumber.CucumberRunner@5a63f509]" started-at="2026-11-26T09:22:27 TRT" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-11-26T09:22:54 TRT" duration-ms="27146" status="PASS">
           <params>
             <param index="0">
               <value>
@@ -165,7 +239,7 @@
           <reporter-output>
           </reporter-output>
         </test-method> <!-- runScenario -->
-        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:com.automationexercise.bdd.cucumber.CucumberRunner@1622f1b]" started-at="2026-11-24T17:20:54 TRT" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-11-24T17:21:18 TRT" duration-ms="23831" status="PASS">
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:com.automationexercise.bdd.cucumber.CucumberRunner@5a63f509]" started-at="2026-11-26T09:22:54 TRT" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-11-26T09:23:03 TRT" duration-ms="9176" status="PASS">
           <params>
             <param index="0">
               <value>
@@ -181,7 +255,7 @@
           <reporter-output>
           </reporter-output>
         </test-method> <!-- runScenario -->
-        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:com.automationexercise.bdd.cucumber.CucumberRunner@1622f1b]" started-at="2026-11-24T17:21:18 TRT" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-11-24T17:21:48 TRT" duration-ms="29885" status="PASS">
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:com.automationexercise.bdd.cucumber.CucumberRunner@5a63f509]" started-at="2026-11-26T09:23:03 TRT" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-11-26T09:23:11 TRT" duration-ms="8101" status="PASS">
           <params>
             <param index="0">
               <value>
@@ -197,7 +271,7 @@
           <reporter-output>
           </reporter-output>
         </test-method> <!-- runScenario -->
-        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:com.automationexercise.bdd.cucumber.CucumberRunner@1622f1b]" started-at="2026-11-24T17:21:48 TRT" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-11-24T17:22:38 TRT" duration-ms="50030" status="PASS">
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:com.automationexercise.bdd.cucumber.CucumberRunner@5a63f509]" started-at="2026-11-26T09:23:11 TRT" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-11-26T09:23:21 TRT" duration-ms="9570" status="PASS">
           <params>
             <param index="0">
               <value>
@@ -213,7 +287,7 @@
           <reporter-output>
           </reporter-output>
         </test-method> <!-- runScenario -->
-        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:com.automationexercise.bdd.cucumber.CucumberRunner@1622f1b]" started-at="2026-11-24T17:22:38 TRT" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-11-24T17:23:21 TRT" duration-ms="43627" status="PASS">
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:com.automationexercise.bdd.cucumber.CucumberRunner@5a63f509]" started-at="2026-11-26T09:23:21 TRT" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-11-26T09:23:29 TRT" duration-ms="8906" status="PASS">
           <params>
             <param index="0">
               <value>
@@ -229,7 +303,7 @@
           <reporter-output>
           </reporter-output>
         </test-method> <!-- runScenario -->
-        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:com.automationexercise.bdd.cucumber.CucumberRunner@1622f1b]" started-at="2026-11-24T17:23:21 TRT" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-11-24T17:23:27 TRT" duration-ms="5272" status="PASS">
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:com.automationexercise.bdd.cucumber.CucumberRunner@5a63f509]" started-at="2026-11-26T09:23:29 TRT" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-11-26T09:23:38 TRT" duration-ms="8278" status="PASS">
           <params>
             <param index="0">
               <value>
@@ -245,11 +319,60 @@
           <reporter-output>
           </reporter-output>
         </test-method> <!-- runScenario -->
-        <test-method is-config="true" signature="tearDownClass()[pri:0, instance:com.automationexercise.bdd.cucumber.CucumberRunner@1622f1b]" started-at="2026-11-24T17:23:27 TRT" name="tearDownClass" finished-at="2026-11-24T17:23:27 TRT" duration-ms="28" status="PASS">
+        <test-method is-config="true" signature="tearDownClass()[pri:0, instance:com.automationexercise.bdd.cucumber.CucumberRunner@5a63f509]" started-at="2026-11-26T09:23:38 TRT" name="tearDownClass" finished-at="2026-11-26T09:23:38 TRT" duration-ms="38" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- tearDownClass -->
       </class> <!-- com.automationexercise.bdd.cucumber.CucumberRunner -->
+      <class name="com.automationexercise.bdd.cucumber.CucumberKnownIssueRunner">
+        <test-method is-config="true" signature="setUpClass(org.testng.ITestContext)[pri:0, instance:com.automationexercise.bdd.cucumber.CucumberKnownIssueRunner@72a7c7e0]" started-at="2026-11-26T09:19:34 TRT" name="setUpClass" finished-at="2026-11-26T09:19:35 TRT" duration-ms="719" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[org.testng.TestRunner@27d6467]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUpClass -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:com.automationexercise.bdd.cucumber.CucumberKnownIssueRunner@72a7c7e0]" started-at="2026-11-26T09:19:35 TRT" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-11-26T09:19:51 TRT" duration-ms="16551" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["CART-001 Urun listesinden sepete ekleme"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Sepet ve Odeme (karantina)"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:com.automationexercise.bdd.cucumber.CucumberKnownIssueRunner@72a7c7e0]" started-at="2026-11-26T09:19:51 TRT" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-11-26T09:20:07 TRT" duration-ms="15299" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["CHK-002 Misafir kullanici odeme akisi engeli"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Sepet ve Odeme (karantina)"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method is-config="true" signature="tearDownClass()[pri:0, instance:com.automationexercise.bdd.cucumber.CucumberKnownIssueRunner@72a7c7e0]" started-at="2026-11-26T09:20:07 TRT" name="tearDownClass" finished-at="2026-11-26T09:20:07 TRT" duration-ms="73" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDownClass -->
+      </class> <!-- com.automationexercise.bdd.cucumber.CucumberKnownIssueRunner -->
     </test> <!-- Surefire test -->
   </suite> <!-- Surefire suite -->
 </testng-results>

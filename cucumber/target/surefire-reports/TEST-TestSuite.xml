@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report-3.0.xsd" version="3.0" name="com.automationexercise.bdd.cucumber.CucumberRunner" time="462.674" tests="14" errors="0" skipped="0" failures="0">
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report-3.0.xsd" version="3.0" name="TestSuite" time="244.367" tests="16" errors="0" skipped="0" failures="3">
   <properties>
     <property name="java.specification.version" value="17"/>
     <property name="sun.cpu.isalist" value="amd64"/>
@@ -15,8 +15,9 @@
     <property name="sun.java.launcher" value="SUN_STANDARD"/>
     <property name="user.country" value="TR"/>
     <property name="sun.boot.library.path" value="C:\Program Files\Java\jdk-17\bin"/>
-    <property name="sun.java.command" value="C:\Users\furkan.topal\AppData\Local\Temp\surefire17161220951869352014\surefirebooter-20261124171544206_3.jar C:\Users\furkan.topal\AppData\Local\Temp\surefire17161220951869352014 2026-11-24T17-15-44_047-jvmRun1 surefire-20261124171544206_1tmp surefire_0-20261124171544206_2tmp"/>
+    <property name="sun.java.command" value="C:\Users\furkan.topal\AppData\Local\Temp\surefire2235600631882476639\surefirebooter-20261126091933394_3.jar C:\Users\furkan.topal\AppData\Local\Temp\surefire2235600631882476639 2026-11-26T09-19-33_217-jvmRun1 surefire-20261126091933394_1tmp surefire_0-20261126091933394_2tmp"/>
     <property name="jdk.debug" value="release"/>
+    <property name="test" value="CucumberRunner,CucumberKnownIssueRunner"/>
     <property name="surefire.test.class.path" value="C:\Users\furkan.topal\Desktop\ButunProjeler\3.2Hafta_Butun_Test_Senaryolari\cucumber\target\test-classes;C:\Users\furkan.topal\Desktop\ButunProjeler\3.2Hafta_Butun_Test_Senaryolari\cucumber\target\classes;C:\Users\furkan.topal\.m2\repository\org\seleniumhq\selenium\selenium-java\4.25.0\selenium-java-4.25.0.jar;C:\Users\furkan.topal\.m2\repository\org\seleniumhq\selenium\selenium-api\4.25.0\selenium-api-4.25.0.jar;C:\Users\furkan.topal\.m2\repository\org\jspecify\jspecify\1.0.0\jspecify-1.0.0.jar;C:\Users\furkan.topal\.m2\repository\org\seleniumhq\selenium\selenium-chrome-driver\4.25.0\selenium-chrome-driver-4.25.0.jar;C:\Users\furkan.topal\.m2\repository\com\google\auto\service\auto-service-annotations\1.1.1\auto-service-annotations-1.1.1.jar;C:\Users\furkan.topal\.m2\repository\org\seleniumhq\selenium\selenium-chromium-driver\4.25.0\selenium-chromium-driver-4.25.0.jar;C:\Users\furkan.topal\.m2\repository\org\seleniumhq\selenium\selenium-json\4.25.0\selenium-json-4.25.0.jar;C:\Users\furkan.topal\.m2\repository\org\seleniumhq\selenium\selenium-manager\4.25.0\selenium-manager-4.25.0.jar;C:\Users\furkan.topal\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v127\4.25.0\selenium-devtools-v127-4.25.0.jar;C:\Users\furkan.topal\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v128\4.25.0\selenium-devtools-v128-4.25.0.jar;C:\Users\furkan.topal\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v129\4.25.0\selenium-devtools-v129-4.25.0.jar;C:\Users\furkan.topal\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v85\4.25.0\selenium-devtools-v85-4.25.0.jar;C:\Users\furkan.topal\.m2\repository\org\seleniumhq\selenium\selenium-edge-driver\4.25.0\selenium-edge-driver-4.25.0.jar;C:\Users\furkan.topal\.m2\repository\org\seleniumhq\selenium\selenium-firefox-driver\4.25.0\selenium-firefox-driver-4.25.0.jar;C:\Users\furkan.topal\.m2\repository\org\seleniumhq\selenium\selenium-http\4.25.0\selenium-http-4.25.0.jar;C:\Users\furkan.topal\.m2\repository\dev\failsafe\failsafe\3.3.2\failsafe-3.3.2.jar;C:\Users\furkan.topal\.m2\repository\org\seleniumhq\selenium\selenium-ie-driver\4.25.0\selenium-ie-driver-4.25.0.jar;C:\Users\furkan.topal\.m2\repository\org\seleniumhq\selenium\selenium-remote-driver\4.25.0\selenium-remote-driver-4.25.0.jar;C:\Users\furkan.topal\.m2\repository\com\google\guava\guava\33.3.0-jre\guava-33.3.0-jre.jar;C:\Users\furkan.topal\.m2\repository\com\google\guava\failureaccess\1.0.2\failureaccess-1.0.2.jar;C:\Users\furkan.topal\.m2\repository\com\google\guava\listenablefuture\9999.0-empty-to-avoid-conflict-with-guava\listenablefuture-9999.0-empty-to-avoid-conflict-with-guava.jar;C:\Users\furkan.topal\.m2\repository\com\google\code\findbugs\jsr305\3.0.2\jsr305-3.0.2.jar;C:\Users\furkan.topal\.m2\repository\org\checkerframework\checker-qual\3.43.0\checker-qual-3.43.0.jar;C:\Users\furkan.topal\.m2\repository\com\google\errorprone\error_prone_annotations\2.28.0\error_prone_annotations-2.28.0.jar;C:\Users\furkan.topal\.m2\repository\com\google\j2objc\j2objc-annotations\3.0.0\j2objc-annotations-3.0.0.jar;C:\Users\furkan.topal\.m2\repository\io\opentelemetry\semconv\opentelemetry-semconv\1.25.0-alpha\opentelemetry-semconv-1.25.0-alpha.jar;C:\Users\furkan.topal\.m2\repository\io\opentelemetry\opentelemetry-api\1.42.1\opentelemetry-api-1.42.1.jar;C:\Users\furkan.topal\.m2\repository\io\opentelemetry\opentelemetry-context\1.42.1\opentelemetry-context-1.42.1.jar;C:\Users\furkan.topal\.m2\repository\io\opentelemetry\opentelemetry-exporter-logging\1.42.1\opentelemetry-exporter-logging-1.42.1.jar;C:\Users\furkan.topal\.m2\repository\io\opentelemetry\opentelemetry-sdk-common\1.42.1\opentelemetry-sdk-common-1.42.1.jar;C:\Users\furkan.topal\.m2\repository\io\opentelemetry\opentelemetry-sdk-extension-autoconfigure-spi\1.42.1\opentelemetry-sdk-extension-autoconfigure-spi-1.42.1.jar;C:\Users\furkan.topal\.m2\repository\io\opentelemetry\opentelemetry-sdk-extension-autoconfigure\1.42.1\opentelemetry-sdk-extension-autoconfigure-1.42.1.jar;C:\Users\furkan.topal\.m2\repository\io\opentelemetry\opentelemetry-api-incubator\1.42.1-alpha\opentelemetry-api-incubator-1.42.1-alpha.jar;C:\Users\furkan.topal\.m2\repository\io\opentelemetry\opentelemetry-sdk-trace\1.42.1\opentelemetry-sdk-trace-1.42.1.jar;C:\Users\furkan.topal\.m2\repository\io\opentelemetry\opentelemetry-sdk\1.42.1\opentelemetry-sdk-1.42.1.jar;C:\Users\furkan.topal\.m2\repository\io\opentelemetry\opentelemetry-sdk-metrics\1.42.1\opentelemetry-sdk-metrics-1.42.1.jar;C:\Users\furkan.topal\.m2\repository\io\opentelemetry\opentelemetry-sdk-logs\1.42.1\opentelemetry-sdk-logs-1.42.1.jar;C:\Users\furkan.topal\.m2\repository\net\bytebuddy\byte-buddy\1.15.1\byte-buddy-1.15.1.jar;C:\Users\furkan.topal\.m2\repository\org\seleniumhq\selenium\selenium-os\4.25.0\selenium-os-4.25.0.jar;C:\Users\furkan.topal\.m2\repository\org\apache\commons\commons-exec\1.4.0\commons-exec-1.4.0.jar;C:\Users\furkan.topal\.m2\repository\org\seleniumhq\selenium\selenium-safari-driver\4.25.0\selenium-safari-driver-4.25.0.jar;C:\Users\furkan.topal\.m2\repository\org\seleniumhq\selenium\selenium-support\4.25.0\selenium-support-4.25.0.jar;C:\Users\furkan.topal\.m2\repository\org\testng\testng\7.10.2\testng-7.10.2.jar;C:\Users\furkan.topal\.m2\repository\org\slf4j\slf4j-api\1.7.36\slf4j-api-1.7.36.jar;C:\Users\furkan.topal\.m2\repository\com\beust\jcommander\1.82\jcommander-1.82.jar;C:\Users\furkan.topal\.m2\repository\org\webjars\jquery\3.7.1\jquery-3.7.1.jar;C:\Users\furkan.topal\.m2\repository\io\cucumber\cucumber-java\7.34.3\cucumber-java-7.34.3.jar;C:\Users\furkan.topal\.m2\repository\io\cucumber\cucumber-core\7.34.3\cucumber-core-7.34.3.jar;C:\Users\furkan.topal\.m2\repository\io\cucumber\cucumber-gherkin\7.34.3\cucumber-gherkin-7.34.3.jar;C:\Users\furkan.topal\.m2\repository\io\cucumber\cucumber-gherkin-messages\7.34.3\cucumber-gherkin-messages-7.34.3.jar;C:\Users\furkan.topal\.m2\repository\io\cucumber\gherkin\36.1.0\gherkin-36.1.0.jar;C:\Users\furkan.topal\.m2\repository\io\cucumber\messages\30.1.0\messages-30.1.0.jar;C:\Users\furkan.topal\.m2\repository\io\cucumber\messages-ndjson\0.3.2\messages-ndjson-0.3.2.jar;C:\Users\furkan.topal\.m2\repository\io\cucumber\pretty-formatter\2.4.1\pretty-formatter-2.4.1.jar;C:\Users\furkan.topal\.m2\repository\io\cucumber\query\14.7.0\query-14.7.0.jar;C:\Users\furkan.topal\.m2\repository\io\cucumber\teamcity-formatter\0.2.0\teamcity-formatter-0.2.0.jar;C:\Users\furkan.topal\.m2\repository\io\cucumber\testng-xml-formatter\0.7.0\testng-xml-formatter-0.7.0.jar;C:\Users\furkan.topal\.m2\repository\io\cucumber\usage-formatter\0.1.0\usage-formatter-0.1.0.jar;C:\Users\furkan.topal\.m2\repository\io\cucumber\tag-expressions\8.1.0\tag-expressions-8.1.0.jar;C:\Users\furkan.topal\.m2\repository\io\cucumber\cucumber-expressions\18.1.0\cucumber-expressions-18.1.0.jar;C:\Users\furkan.topal\.m2\repository\io\cucumber\cucumber-json-formatter\0.3.2\cucumber-json-formatter-0.3.2.jar;C:\Users\furkan.topal\.m2\repository\io\cucumber\datatable\7.34.3\datatable-7.34.3.jar;C:\Users\furkan.topal\.m2\repository\io\cucumber\cucumber-plugin\7.34.3\cucumber-plugin-7.34.3.jar;C:\Users\furkan.topal\.m2\repository\io\cucumber\docstring\7.34.3\docstring-7.34.3.jar;C:\Users\furkan.topal\.m2\repository\io\cucumber\html-formatter\22.3.0\html-formatter-22.3.0.jar;C:\Users\furkan.topal\.m2\repository\io\cucumber\junit-xml-formatter\0.11.0\junit-xml-formatter-0.11.0.jar;C:\Users\furkan.topal\.m2\repository\io\cucumber\ci-environment\12.0.0\ci-environment-12.0.0.jar;C:\Users\furkan.topal\.m2\repository\org\apiguardian\apiguardian-api\1.1.2\apiguardian-api-1.1.2.jar;C:\Users\furkan.topal\.m2\repository\io\cucumber\cucumber-testng\7.34.3\cucumber-testng-7.34.3.jar;"/>
     <property name="sun.cpu.endian" value="little"/>
     <property name="user.home" value="C:\Users\furkan.topal"/>
@@ -30,7 +31,7 @@
     <property name="line.separator" value="&#10;"/>
     <property name="java.vm.specification.vendor" value="Oracle Corporation"/>
     <property name="java.specification.name" value="Java Platform API Specification"/>
-    <property name="surefire.real.class.path" value="C:\Users\furkan.topal\AppData\Local\Temp\surefire17161220951869352014\surefirebooter-20261124171544206_3.jar"/>
+    <property name="surefire.real.class.path" value="C:\Users\furkan.topal\AppData\Local\Temp\surefire2235600631882476639\surefirebooter-20261126091933394_3.jar"/>
     <property name="user.script" value=""/>
     <property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers"/>
     <property name="java.runtime.version" value="17.0.12+8-LTS-286"/>
@@ -56,24 +57,94 @@
     <property name="sun.io.unicode.encoding" value="UnicodeLittle"/>
     <property name="java.class.version" value="61.0"/>
   </properties>
-  <testcase name="runScenario[&quot;AUTH-019 Oturumu kapatma&quot;, &quot;Cikis (Logout)&quot;](1)" classname="com.automationexercise.bdd.cucumber.CucumberRunner" time="30.42">
+  <testcase name="runScenario[&quot;CART-001 Urun listesinden sepete ekleme&quot;, &quot;Sepet ve Odeme (karantina)&quot;](1)" classname="com.automationexercise.bdd.cucumber.CucumberKnownIssueRunner" time="16.558">
     <system-out><![CDATA[
-@kimlik-dogrulama @cikis @pozitif @kritik @AUTH-019
-&amp#27;[1mScenario:&amp#27;[22m AUTH-019 Oturumu kapatma                                 &amp#27;[90m# src/test/resources/features/01-kimlik-dogrulama/cikis.feature:6&amp#27;[39m
-  &amp#27;[32mâœ”&amp#27;[39m &amp#27;[32m&amp#27;[1mGiven &amp#27;[22mSistemde kayitli bir kullanici vardir ve giris yapmistir&amp#27;[39m &amp#27;[90m# com.automationexercise.bdd.cucumber.CucumberSteps.adim21()&amp#27;[39m
-  &amp#27;[32mâœ”&amp#27;[39m &amp#27;[32m&amp#27;[1mWhen &amp#27;[22mKullanici oturumu kapatir&amp#27;[39m                                 &amp#27;[90m# com.automationexercise.bdd.cucumber.CucumberSteps.adim22()&amp#27;[39m
-  &amp#27;[32mâœ”&amp#27;[39m &amp#27;[32m&amp#27;[1mAnd &amp#27;[22mCikis sonrasi giris izi kalmaz&amp#27;[39m                             &amp#27;[90m# com.automationexercise.bdd.cucumber.CucumberSteps.adim23()&amp#27;[39m
+@sepet @odeme @known-issue @pozitif @known-issue @CART-001
+&amp#27;[1mScenario:&amp#27;[22m CART-001 Urun listesinden sepete ekleme                                                                                &amp#27;[90m# src/test/resources/features/03-sepet-ve-odeme/sepet-odeme.feature:6&amp#27;[39m
+  &amp#27;[32mâœ”&amp#27;[39m &amp#27;[32m&amp#27;[1mGiven &amp#27;[22mKullanici ana sayfayi acar&amp#27;[39m                                                                                             &amp#27;[90m# com.automationexercise.bdd.cucumber.CucumberSteps.adim01()&amp#27;[39m
+  &amp#27;[32mâœ”&amp#27;[39m &amp#27;[32m&amp#27;[1mAnd &amp#27;[22mKullanici Products sayfasini acar&amp#27;[39m                                                                                        &amp#27;[90m# com.automationexercise.bdd.cucumber.CucumberSteps.adim24()&amp#27;[39m
+  &amp#27;[32mâœ”&amp#27;[39m &amp#27;[32m&amp#27;[1mWhen &amp#27;[22mKullanici &amp#27;[1m"1"&amp#27;[22m numarali urunu sepete ekleyip sepete gider&amp#27;[39m                                                                &amp#27;[90m# com.automationexercise.bdd.cucumber.CucumberSteps.adim30(java.lang.String)&amp#27;[39m
+  &amp#27;[32mâœ”&amp#27;[39m &amp#27;[32m&amp#27;[1mThen &amp#27;[22mSepette &amp#27;[1m"1"&amp#27;[22m urun satiri vardir&amp#27;[39m                                                                                          &amp#27;[90m# com.automationexercise.bdd.cucumber.CucumberSteps.adim31(java.lang.String)&amp#27;[39m
+  &amp#27;[32mâœ”&amp#27;[39m &amp#27;[32m&amp#27;[1mAnd &amp#27;[22m&amp#27;[1m"1"&amp#27;[22m numarali urunun adi &amp#27;[1m"Blue Top"&amp#27;[22m kategorisi &amp#27;[1m"Women > Tops"&amp#27;[22m fiyati &amp#27;[1m"Rs. 500"&amp#27;[22m adedi &amp#27;[1m"1"&amp#27;[22m toplami &amp#27;[1m"Rs. 500"&amp#27;[22m olarak gorunur&amp#27;[39m &amp#27;[90m# com.automationexercise.bdd.cucumber.CucumberSteps.adim32(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String)&amp#27;[39m
 ]]></system-out>
     <system-err><![CDATA[SLF4J: Failed to load class "org.slf4j.impl.StaticLoggerBinder".
 SLF4J: Defaulting to no-operation (NOP) logger implementation
 SLF4J: See http://www.slf4j.org/codes.html#StaticLoggerBinder for further details.
-Kas 24, 2026 5:15:47 ÖS org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+Kas 26, 2026 9:19:37 ÖÖ org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
 WARNING: Unable to find CDP implementation matching 158
-Kas 24, 2026 5:15:47 ÖS org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+Kas 26, 2026 9:19:37 ÖÖ org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
 WARNING: Unable to find version of CDP to use for 158.0.8127.37. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.25.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
 ]]></system-err>
   </testcase>
-  <testcase name="runScenario[&quot;AUTH-016 Bos alanlarla giris&quot;, &quot;Giris (Login): bos alanlar&quot;](2)" classname="com.automationexercise.bdd.cucumber.CucumberRunner" time="17.827">
+  <testcase name="runScenario[&quot;CHK-002 Misafir kullanici odeme akisi engeli&quot;, &quot;Sepet ve Odeme (karantina)&quot;](2)" classname="com.automationexercise.bdd.cucumber.CucumberKnownIssueRunner" time="15.307">
+    <system-out><![CDATA[
+@sepet @odeme @known-issue @negatif @known-issue @CHK-002
+&amp#27;[1mScenario:&amp#27;[22m CHK-002 Misafir kullanici odeme akisi engeli            &amp#27;[90m# src/test/resources/features/03-sepet-ve-odeme/sepet-odeme.feature:16&amp#27;[39m
+  &amp#27;[32mâœ”&amp#27;[39m &amp#27;[32m&amp#27;[1mGiven &amp#27;[22mKullanici ana sayfayi acar&amp#27;[39m                              &amp#27;[90m# com.automationexercise.bdd.cucumber.CucumberSteps.adim01()&amp#27;[39m
+  &amp#27;[32mâœ”&amp#27;[39m &amp#27;[32m&amp#27;[1mAnd &amp#27;[22mKullanici Products sayfasini acar&amp#27;[39m                         &amp#27;[90m# com.automationexercise.bdd.cucumber.CucumberSteps.adim24()&amp#27;[39m
+  &amp#27;[32mâœ”&amp#27;[39m &amp#27;[32m&amp#27;[1mWhen &amp#27;[22mKullanici &amp#27;[1m"1"&amp#27;[22m numarali urunu sepete ekleyip sepete gider&amp#27;[39m &amp#27;[90m# com.automationexercise.bdd.cucumber.CucumberSteps.adim30(java.lang.String)&amp#27;[39m
+  &amp#27;[32mâœ”&amp#27;[39m &amp#27;[32m&amp#27;[1mAnd &amp#27;[22mKullanici misafir olarak odemeye gecmeyi dener&amp#27;[39m            &amp#27;[90m# com.automationexercise.bdd.cucumber.CucumberSteps.adim33()&amp#27;[39m
+  &amp#27;[32mâœ”&amp#27;[39m &amp#27;[32m&amp#27;[1mThen &amp#27;[22mOdeme icin giris uyarisi gorunur&amp#27;[39m                         &amp#27;[90m# com.automationexercise.bdd.cucumber.CucumberSteps.adim34()&amp#27;[39m
+  &amp#27;[32mâœ”&amp#27;[39m &amp#27;[32m&amp#27;[1mAnd &amp#27;[22mKullanici sepet sayfasinda kalir&amp#27;[39m                          &amp#27;[90m# com.automationexercise.bdd.cucumber.CucumberSteps.adim35()&amp#27;[39m
+]]></system-out>
+    <system-err><![CDATA[Kas 26, 2026 9:19:53 ÖÖ org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 158
+Kas 26, 2026 9:19:53 ÖÖ org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 158.0.8127.37. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.25.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="runScenario[&quot;AUTH-019 Oturumu kapatma&quot;, &quot;Cikis (Logout)&quot;](1)" classname="com.automationexercise.bdd.cucumber.CucumberRunner" time="38.385">
+    <failure message="10 saniye icinde kosul saglanmadi | URL: https://automationexercise.com/signup | Sayfa basligi:  | ORTAM SORUNU: site &apos;heavy load&apos; sayfasi donduruyor, test kodu degil" type="org.openqa.selenium.TimeoutException"><![CDATA[org.openqa.selenium.TimeoutException: 10 saniye icinde kosul saglanmadi | URL: https://automationexercise.com/signup | Sayfa basligi:  | ORTAM SORUNU: site 'heavy load' sayfasi donduruyor, test kodu degil
+	at com.automationexercise.bdd.BddWorld.until(BddWorld.java:119)
+	at com.automationexercise.bdd.BddWorld.visible(BddWorld.java:124)
+	at com.automationexercise.bdd.BddWorld.text(BddWorld.java:142)
+	at com.automationexercise.bdd.BddWorld.assertAccountCreatedTitle(BddWorld.java:232)
+	at com.automationexercise.bdd.cucumber.CucumberSteps.adim21(CucumberSteps.java:149)
+	at ✽.Sistemde kayitli bir kullanici vardir ve giris yapmistir(file:///C:/Users/furkan.topal/Desktop/ButunProjeler/3.2Hafta_Butun_Test_Senaryolari/cucumber/src/test/resources/features/01-kimlik-dogrulama/cikis.feature:9)
+Caused by: org.openqa.selenium.TimeoutException: Expected condition failed: waiting for visibility of element located by By.cssSelector: [data-qa='account-created'] (tried for 10 second(s) with 500 milliseconds interval)
+Build info: version: '4.25.0', revision: '8a8aea2337'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '17.0.12'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 158.0.8127.37, chrome: {chromedriverVersion: 158.0.8127.88 (0cefb18236a2..., userDataDir: C:\Users\FURKAN~1.TOP\AppDa...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:59858}, goog:processID: 8456, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:59858/devtoo..., se:cdpVersion: 158.0.8127.37, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 7cbfc959c51baf28d98f727689ba26a1
+	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:84)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:228)
+	at com.automationexercise.bdd.BddWorld.until(BddWorld.java:116)
+	... 5 more
+]]></failure>
+    <system-out><![CDATA[
+@kimlik-dogrulama @cikis @pozitif @kritik @AUTH-019
+&amp#27;[1mScenario:&amp#27;[22m AUTH-019 Oturumu kapatma                                 &amp#27;[90m# src/test/resources/features/01-kimlik-dogrulama/cikis.feature:6&amp#27;[39m
+  &amp#27;[31mâœ˜&amp#27;[39m &amp#27;[31m&amp#27;[1mGiven &amp#27;[22mSistemde kayitli bir kullanici vardir ve giris yapmistir&amp#27;[39m &amp#27;[90m# com.automationexercise.bdd.cucumber.CucumberSteps.adim21()&amp#27;[39m
+        &amp#27;[31morg.openqa.selenium.TimeoutException: 10 saniye icinde kosul saglanmadi | URL: https://automationexercise.com/signup | Sayfa basligi:  | ORTAM SORUNU: site 'heavy load' sayfasi donduruyor, test kodu degil&amp#27;[39m
+        &amp#27;[31m	at com.automationexercise.bdd.BddWorld.until(BddWorld.java:119)&amp#27;[39m
+        &amp#27;[31m	at com.automationexercise.bdd.BddWorld.visible(BddWorld.java:124)&amp#27;[39m
+        &amp#27;[31m	at com.automationexercise.bdd.BddWorld.text(BddWorld.java:142)&amp#27;[39m
+        &amp#27;[31m	at com.automationexercise.bdd.BddWorld.assertAccountCreatedTitle(BddWorld.java:232)&amp#27;[39m
+        &amp#27;[31m	at com.automationexercise.bdd.cucumber.CucumberSteps.adim21(CucumberSteps.java:149)&amp#27;[39m
+        &amp#27;[31m	at âœ½.Sistemde kayitli bir kullanici vardir ve giris yapmistir(file:///C:/Users/furkan.topal/Desktop/ButunProjeler/3.2Hafta_Butun_Test_Senaryolari/cucumber/src/test/resources/features/01-kimlik-dogrulama/cikis.feature:9)&amp#27;[39m
+        &amp#27;[31mCaused by: org.openqa.selenium.TimeoutException: Expected condition failed: waiting for visibility of element located by By.cssSelector: [data-qa='account-created'] (tried for 10 second(s) with 500 milliseconds interval)&amp#27;[39m
+        &amp#27;[31mBuild info: version: '4.25.0', revision: '8a8aea2337'&amp#27;[39m
+        &amp#27;[31mSystem info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '17.0.12'&amp#27;[39m
+        &amp#27;[31mDriver info: org.openqa.selenium.chrome.ChromeDriver&amp#27;[39m
+        &amp#27;[31mCapabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 158.0.8127.37, chrome: {chromedriverVersion: 158.0.8127.88 (0cefb18236a2..., userDataDir: C:\Users\FURKAN~1.TOP\AppDa...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:59858}, goog:processID: 8456, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:59858/devtoo..., se:cdpVersion: 158.0.8127.37, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}&amp#27;[39m
+        &amp#27;[31mSession ID: 7cbfc959c51baf28d98f727689ba26a1&amp#27;[39m
+        &amp#27;[31m	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:84)&amp#27;[39m
+        &amp#27;[31m	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:228)&amp#27;[39m
+        &amp#27;[31m	at com.automationexercise.bdd.BddWorld.until(BddWorld.java:116)&amp#27;[39m
+        &amp#27;[31m	... 5 more&amp#27;[39m
+  &amp#27;[36mâ†·&amp#27;[39m &amp#27;[36m&amp#27;[1mWhen &amp#27;[22mKullanici oturumu kapatir&amp#27;[39m                                 &amp#27;[90m# com.automationexercise.bdd.cucumber.CucumberSteps.adim22()&amp#27;[39m
+  &amp#27;[36mâ†·&amp#27;[39m &amp#27;[36m&amp#27;[1mAnd &amp#27;[22mCikis sonrasi giris izi kalmaz&amp#27;[39m                             &amp#27;[90m# com.automationexercise.bdd.cucumber.CucumberSteps.adim23()&amp#27;[39m
+]]></system-out>
+    <system-err><![CDATA[Kas 26, 2026 9:20:08 ÖÖ org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 158
+Kas 26, 2026 9:20:08 ÖÖ org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 158.0.8127.37. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.25.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+[BASARISIZ] BDD senaryosu: AUTH-019 Oturumu kapatma | URL: https://automationexercise.com/signup
+Temizlik adimi basarisiz: 10 saniye icinde kosul saglanmadi | URL: https://automationexercise.com/login | Sayfa basligi: Automation Exercise - Signup / Login
+]]></system-err>
+  </testcase>
+  <testcase name="runScenario[&quot;AUTH-016 Bos alanlarla giris&quot;, &quot;Giris (Login): bos alanlar&quot;](2)" classname="com.automationexercise.bdd.cucumber.CucumberRunner" time="8.876">
     <system-out><![CDATA[
 @kimlik-dogrulama @giris @negatif @sinir-deger @AUTH-016 @AUTH-017 @AUTH-018
 &amp#27;[1mScenario Outline:&amp#27;[22m AUTH-016 Bos alanlarla giris                                                 &amp#27;[90m# src/test/resources/features/01-kimlik-dogrulama/giris-bos-alanlar.feature:16&amp#27;[39m
@@ -82,13 +153,13 @@ WARNING: Unable to find version of CDP to use for 158.0.8127.37. You may need to
   &amp#27;[32mâœ”&amp#27;[39m &amp#27;[32m&amp#27;[1mWhen &amp#27;[22mKullanici giris formunu &amp#27;[1m"(bos)"&amp#27;[22m e-postasi ve &amp#27;[1m"(bos)"&amp#27;[22m sifresiyle gondermeyi dener&amp#27;[39m      &amp#27;[90m# com.automationexercise.bdd.cucumber.CucumberSteps.adim19(java.lang.String,java.lang.String)&amp#27;[39m
   &amp#27;[32mâœ”&amp#27;[39m &amp#27;[32m&amp#27;[1mThen &amp#27;[22mGiris formu gonderilmez ve e-posta alani &amp#27;[1m"evet"&amp#27;[22m sifre alani &amp#27;[1m"evet"&amp#27;[22m olarak isaretlenir&amp#27;[39m &amp#27;[90m# com.automationexercise.bdd.cucumber.CucumberSteps.adim20(java.lang.String,java.lang.String)&amp#27;[39m
 ]]></system-out>
-    <system-err><![CDATA[Kas 24, 2026 5:16:17 ÖS org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+    <system-err><![CDATA[Kas 26, 2026 9:20:46 ÖÖ org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
 WARNING: Unable to find CDP implementation matching 158
-Kas 24, 2026 5:16:17 ÖS org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+Kas 26, 2026 9:20:46 ÖÖ org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
 WARNING: Unable to find version of CDP to use for 158.0.8127.37. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.25.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
 ]]></system-err>
   </testcase>
-  <testcase name="runScenario[&quot;AUTH-017 Bos alanlarla giris&quot;, &quot;Giris (Login): bos alanlar&quot;](3)" classname="com.automationexercise.bdd.cucumber.CucumberRunner" time="34.264">
+  <testcase name="runScenario[&quot;AUTH-017 Bos alanlarla giris&quot;, &quot;Giris (Login): bos alanlar&quot;](3)" classname="com.automationexercise.bdd.cucumber.CucumberRunner" time="7.62">
     <system-out><![CDATA[
 @kimlik-dogrulama @giris @negatif @sinir-deger @AUTH-016 @AUTH-017 @AUTH-018
 &amp#27;[1mScenario Outline:&amp#27;[22m AUTH-017 Bos alanlarla giris                                                       &amp#27;[90m# src/test/resources/features/01-kimlik-dogrulama/giris-bos-alanlar.feature:17&amp#27;[39m
@@ -97,13 +168,13 @@ WARNING: Unable to find version of CDP to use for 158.0.8127.37. You may need to
   &amp#27;[32mâœ”&amp#27;[39m &amp#27;[32m&amp#27;[1mWhen &amp#27;[22mKullanici giris formunu &amp#27;[1m"test@example.com"&amp#27;[22m e-postasi ve &amp#27;[1m"(bos)"&amp#27;[22m sifresiyle gondermeyi dener&amp#27;[39m &amp#27;[90m# com.automationexercise.bdd.cucumber.CucumberSteps.adim19(java.lang.String,java.lang.String)&amp#27;[39m
   &amp#27;[32mâœ”&amp#27;[39m &amp#27;[32m&amp#27;[1mThen &amp#27;[22mGiris formu gonderilmez ve e-posta alani &amp#27;[1m"hayir"&amp#27;[22m sifre alani &amp#27;[1m"evet"&amp#27;[22m olarak isaretlenir&amp#27;[39m      &amp#27;[90m# com.automationexercise.bdd.cucumber.CucumberSteps.adim20(java.lang.String,java.lang.String)&amp#27;[39m
 ]]></system-out>
-    <system-err><![CDATA[Kas 24, 2026 5:16:34 ÖS org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+    <system-err><![CDATA[Kas 26, 2026 9:20:55 ÖÖ org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
 WARNING: Unable to find CDP implementation matching 158
-Kas 24, 2026 5:16:34 ÖS org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+Kas 26, 2026 9:20:55 ÖÖ org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
 WARNING: Unable to find version of CDP to use for 158.0.8127.37. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.25.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
 ]]></system-err>
   </testcase>
-  <testcase name="runScenario[&quot;AUTH-018 Bos alanlarla giris&quot;, &quot;Giris (Login): bos alanlar&quot;](4)" classname="com.automationexercise.bdd.cucumber.CucumberRunner" time="30.917">
+  <testcase name="runScenario[&quot;AUTH-018 Bos alanlarla giris&quot;, &quot;Giris (Login): bos alanlar&quot;](4)" classname="com.automationexercise.bdd.cucumber.CucumberRunner" time="7.813">
     <system-out><![CDATA[
 @kimlik-dogrulama @giris @negatif @sinir-deger @AUTH-016 @AUTH-017 @AUTH-018
 &amp#27;[1mScenario Outline:&amp#27;[22m AUTH-018 Bos alanlarla giris                                                  &amp#27;[90m# src/test/resources/features/01-kimlik-dogrulama/giris-bos-alanlar.feature:18&amp#27;[39m
@@ -112,13 +183,13 @@ WARNING: Unable to find version of CDP to use for 158.0.8127.37. You may need to
   &amp#27;[32mâœ”&amp#27;[39m &amp#27;[32m&amp#27;[1mWhen &amp#27;[22mKullanici giris formunu &amp#27;[1m"(bos)"&amp#27;[22m e-postasi ve &amp#27;[1m"Test@12345"&amp#27;[22m sifresiyle gondermeyi dener&amp#27;[39m  &amp#27;[90m# com.automationexercise.bdd.cucumber.CucumberSteps.adim19(java.lang.String,java.lang.String)&amp#27;[39m
   &amp#27;[32mâœ”&amp#27;[39m &amp#27;[32m&amp#27;[1mThen &amp#27;[22mGiris formu gonderilmez ve e-posta alani &amp#27;[1m"evet"&amp#27;[22m sifre alani &amp#27;[1m"hayir"&amp#27;[22m olarak isaretlenir&amp#27;[39m &amp#27;[90m# com.automationexercise.bdd.cucumber.CucumberSteps.adim20(java.lang.String,java.lang.String)&amp#27;[39m
 ]]></system-out>
-    <system-err><![CDATA[Kas 24, 2026 5:17:09 ÖS org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+    <system-err><![CDATA[Kas 26, 2026 9:21:03 ÖÖ org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
 WARNING: Unable to find CDP implementation matching 158
-Kas 24, 2026 5:17:09 ÖS org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+Kas 26, 2026 9:21:03 ÖÖ org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
 WARNING: Unable to find version of CDP to use for 158.0.8127.37. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.25.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
 ]]></system-err>
   </testcase>
-  <testcase name="runScenario[&quot;AUTH-013 Dogru e-posta ve sifre ile giris&quot;, &quot;Giris (Login)&quot;](5)" classname="com.automationexercise.bdd.cucumber.CucumberRunner" time="28.812">
+  <testcase name="runScenario[&quot;AUTH-013 Dogru e-posta ve sifre ile giris&quot;, &quot;Giris (Login)&quot;](5)" classname="com.automationexercise.bdd.cucumber.CucumberRunner" time="27.052">
     <system-out><![CDATA[
 @kimlik-dogrulama @giris @pozitif @kritik @AUTH-013
 &amp#27;[1mScenario:&amp#27;[22m AUTH-013 Dogru e-posta ve sifre ile giris                 &amp#27;[90m# src/test/resources/features/01-kimlik-dogrulama/giris.feature:6&amp#27;[39m
@@ -126,43 +197,111 @@ WARNING: Unable to find version of CDP to use for 158.0.8127.37. You may need to
   &amp#27;[32mâœ”&amp#27;[39m &amp#27;[32m&amp#27;[1mWhen &amp#27;[22mKullanici kayitli e-posta ve sifresiyle giris yapar&amp#27;[39m        &amp#27;[90m# com.automationexercise.bdd.cucumber.CucumberSteps.adim13()&amp#27;[39m
   &amp#27;[32mâœ”&amp#27;[39m &amp#27;[32m&amp#27;[1mThen &amp#27;[22mKullanici ana sayfada giris yapmis olarak gorunur&amp#27;[39m          &amp#27;[90m# com.automationexercise.bdd.cucumber.CucumberSteps.adim14()&amp#27;[39m
 ]]></system-out>
-    <system-err><![CDATA[Kas 24, 2026 5:17:40 ÖS org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+    <system-err><![CDATA[Kas 26, 2026 9:21:10 ÖÖ org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
 WARNING: Unable to find CDP implementation matching 158
-Kas 24, 2026 5:17:40 ÖS org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+Kas 26, 2026 9:21:10 ÖÖ org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
 WARNING: Unable to find version of CDP to use for 158.0.8127.37. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.25.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
 ]]></system-err>
   </testcase>
-  <testcase name="runScenario[&quot;AUTH-014 Kayitli e-posta, yanlis sifre&quot;, &quot;Giris (Login)&quot;](6)" classname="com.automationexercise.bdd.cucumber.CucumberRunner" time="52.653">
+  <testcase name="runScenario[&quot;AUTH-014 Kayitli e-posta, yanlis sifre&quot;, &quot;Giris (Login)&quot;](6)" classname="com.automationexercise.bdd.cucumber.CucumberRunner" time="15.479">
+    <failure message="10 saniye icinde kosul saglanmadi | URL: https://automationexercise.com/login | Sayfa basligi:  | ORTAM SORUNU: site &apos;heavy load&apos; sayfasi donduruyor, test kodu degil" type="org.openqa.selenium.TimeoutException"><![CDATA[org.openqa.selenium.TimeoutException: 10 saniye icinde kosul saglanmadi | URL: https://automationexercise.com/login | Sayfa basligi:  | ORTAM SORUNU: site 'heavy load' sayfasi donduruyor, test kodu degil
+	at com.automationexercise.bdd.BddWorld.until(BddWorld.java:119)
+	at com.automationexercise.bdd.BddWorld.visible(BddWorld.java:124)
+	at com.automationexercise.bdd.BddWorld.assertLoginFormDisplayed(BddWorld.java:196)
+	at com.automationexercise.bdd.cucumber.CucumberSteps.adim10(CucumberSteps.java:69)
+	at ✽.Sistemde kayitli bir kullanici vardir ve oturum kapalidir(file:///C:/Users/furkan.topal/Desktop/ButunProjeler/3.2Hafta_Butun_Test_Senaryolari/cucumber/src/test/resources/features/01-kimlik-dogrulama/giris.feature:17)
+Caused by: org.openqa.selenium.TimeoutException: Expected condition failed: waiting for visibility of element located by By.cssSelector: .login-form h2 (tried for 10 second(s) with 500 milliseconds interval)
+Build info: version: '4.25.0', revision: '8a8aea2337'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '17.0.12'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 158.0.8127.37, chrome: {chromedriverVersion: 158.0.8127.88 (0cefb18236a2..., userDataDir: C:\Users\FURKAN~1.TOP\AppDa...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:63825}, goog:processID: 1500, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:63825/devtoo..., se:cdpVersion: 158.0.8127.37, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 8c06a49bd66ee33281c098c0609c491e
+	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:84)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:228)
+	at com.automationexercise.bdd.BddWorld.until(BddWorld.java:116)
+	... 4 more
+]]></failure>
     <system-out><![CDATA[
 @kimlik-dogrulama @giris @negatif @kritik @AUTH-014
 &amp#27;[1mScenario:&amp#27;[22m AUTH-014 Kayitli e-posta, yanlis sifre                                        &amp#27;[90m# src/test/resources/features/01-kimlik-dogrulama/giris.feature:14&amp#27;[39m
-  &amp#27;[32mâœ”&amp#27;[39m &amp#27;[32m&amp#27;[1mGiven &amp#27;[22mSistemde kayitli bir kullanici vardir ve oturum kapalidir&amp#27;[39m                     &amp#27;[90m# com.automationexercise.bdd.cucumber.CucumberSteps.adim10()&amp#27;[39m
-  &amp#27;[32mâœ”&amp#27;[39m &amp#27;[32m&amp#27;[1mWhen &amp#27;[22mKullanici kayitli e-posta ve &amp#27;[1m"YanlisSifre!1"&amp#27;[22m sifresiyle giris yapar&amp#27;[39m            &amp#27;[90m# com.automationexercise.bdd.cucumber.CucumberSteps.adim15(java.lang.String)&amp#27;[39m
-  &amp#27;[32mâœ”&amp#27;[39m &amp#27;[32m&amp#27;[1mThen &amp#27;[22mGiris reddedilir ve &amp#27;[1m"Your email or password is incorrect!"&amp#27;[22m hata mesaji gorunur&amp#27;[39m &amp#27;[90m# com.automationexercise.bdd.cucumber.CucumberSteps.adim16(java.lang.String)&amp#27;[39m
+  &amp#27;[31mâœ˜&amp#27;[39m &amp#27;[31m&amp#27;[1mGiven &amp#27;[22mSistemde kayitli bir kullanici vardir ve oturum kapalidir&amp#27;[39m                     &amp#27;[90m# com.automationexercise.bdd.cucumber.CucumberSteps.adim10()&amp#27;[39m
+        &amp#27;[31morg.openqa.selenium.TimeoutException: 10 saniye icinde kosul saglanmadi | URL: https://automationexercise.com/login | Sayfa basligi:  | ORTAM SORUNU: site 'heavy load' sayfasi donduruyor, test kodu degil&amp#27;[39m
+        &amp#27;[31m	at com.automationexercise.bdd.BddWorld.until(BddWorld.java:119)&amp#27;[39m
+        &amp#27;[31m	at com.automationexercise.bdd.BddWorld.visible(BddWorld.java:124)&amp#27;[39m
+        &amp#27;[31m	at com.automationexercise.bdd.BddWorld.assertLoginFormDisplayed(BddWorld.java:196)&amp#27;[39m
+        &amp#27;[31m	at com.automationexercise.bdd.cucumber.CucumberSteps.adim10(CucumberSteps.java:69)&amp#27;[39m
+        &amp#27;[31m	at âœ½.Sistemde kayitli bir kullanici vardir ve oturum kapalidir(file:///C:/Users/furkan.topal/Desktop/ButunProjeler/3.2Hafta_Butun_Test_Senaryolari/cucumber/src/test/resources/features/01-kimlik-dogrulama/giris.feature:17)&amp#27;[39m
+        &amp#27;[31mCaused by: org.openqa.selenium.TimeoutException: Expected condition failed: waiting for visibility of element located by By.cssSelector: .login-form h2 (tried for 10 second(s) with 500 milliseconds interval)&amp#27;[39m
+        &amp#27;[31mBuild info: version: '4.25.0', revision: '8a8aea2337'&amp#27;[39m
+        &amp#27;[31mSystem info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '17.0.12'&amp#27;[39m
+        &amp#27;[31mDriver info: org.openqa.selenium.chrome.ChromeDriver&amp#27;[39m
+        &amp#27;[31mCapabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 158.0.8127.37, chrome: {chromedriverVersion: 158.0.8127.88 (0cefb18236a2..., userDataDir: C:\Users\FURKAN~1.TOP\AppDa...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:63825}, goog:processID: 1500, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:63825/devtoo..., se:cdpVersion: 158.0.8127.37, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}&amp#27;[39m
+        &amp#27;[31mSession ID: 8c06a49bd66ee33281c098c0609c491e&amp#27;[39m
+        &amp#27;[31m	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:84)&amp#27;[39m
+        &amp#27;[31m	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:228)&amp#27;[39m
+        &amp#27;[31m	at com.automationexercise.bdd.BddWorld.until(BddWorld.java:116)&amp#27;[39m
+        &amp#27;[31m	... 4 more&amp#27;[39m
+  &amp#27;[36mâ†·&amp#27;[39m &amp#27;[36m&amp#27;[1mWhen &amp#27;[22mKullanici kayitli e-posta ve &amp#27;[1m"YanlisSifre!1"&amp#27;[22m sifresiyle giris yapar&amp#27;[39m            &amp#27;[90m# com.automationexercise.bdd.cucumber.CucumberSteps.adim15(java.lang.String)&amp#27;[39m
+  &amp#27;[36mâ†·&amp#27;[39m &amp#27;[36m&amp#27;[1mThen &amp#27;[22mGiris reddedilir ve &amp#27;[1m"Your email or password is incorrect!"&amp#27;[22m hata mesaji gorunur&amp#27;[39m &amp#27;[90m# com.automationexercise.bdd.cucumber.CucumberSteps.adim16(java.lang.String)&amp#27;[39m
 ]]></system-out>
-    <system-err><![CDATA[Kas 24, 2026 5:18:08 ÖS org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+    <system-err><![CDATA[Kas 26, 2026 9:21:38 ÖÖ org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
 WARNING: Unable to find CDP implementation matching 158
-Kas 24, 2026 5:18:08 ÖS org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+Kas 26, 2026 9:21:38 ÖÖ org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
 WARNING: Unable to find version of CDP to use for 158.0.8127.37. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.25.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+[BASARISIZ] BDD senaryosu: AUTH-014 Kayitli e-posta, yanlis sifre | URL: https://automationexercise.com/login
 ]]></system-err>
   </testcase>
-  <testcase name="runScenario[&quot;AUTH-015 Kayitsiz e-posta ile giris&quot;, &quot;Giris (Login)&quot;](7)" classname="com.automationexercise.bdd.cucumber.CucumberRunner" time="19.819">
+  <testcase name="runScenario[&quot;AUTH-015 Kayitsiz e-posta ile giris&quot;, &quot;Giris (Login)&quot;](7)" classname="com.automationexercise.bdd.cucumber.CucumberRunner" time="16.632">
+    <failure message="10 saniye icinde kosul saglanmadi | URL: https://automationexercise.com/login | Sayfa basligi:  | ORTAM SORUNU: site &apos;heavy load&apos; sayfasi donduruyor, test kodu degil" type="org.openqa.selenium.TimeoutException"><![CDATA[org.openqa.selenium.TimeoutException: 10 saniye icinde kosul saglanmadi | URL: https://automationexercise.com/login | Sayfa basligi:  | ORTAM SORUNU: site 'heavy load' sayfasi donduruyor, test kodu degil
+	at com.automationexercise.bdd.BddWorld.until(BddWorld.java:119)
+	at com.automationexercise.bdd.BddWorld.visible(BddWorld.java:124)
+	at com.automationexercise.bdd.BddWorld.assertLoginFormDisplayed(BddWorld.java:196)
+	at com.automationexercise.bdd.cucumber.CucumberSteps.adim02(CucumberSteps.java:27)
+	at ✽.Kullanici Signup Login sayfasini acar(file:///C:/Users/furkan.topal/Desktop/ButunProjeler/3.2Hafta_Butun_Test_Senaryolari/cucumber/src/test/resources/features/01-kimlik-dogrulama/giris.feature:26)
+Caused by: org.openqa.selenium.TimeoutException: Expected condition failed: waiting for visibility of element located by By.cssSelector: .login-form h2 (tried for 10 second(s) with 500 milliseconds interval)
+Build info: version: '4.25.0', revision: '8a8aea2337'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '17.0.12'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 158.0.8127.37, chrome: {chromedriverVersion: 158.0.8127.88 (0cefb18236a2..., userDataDir: C:\Users\FURKAN~1.TOP\AppDa...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:53556}, goog:processID: 13904, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:53556/devtoo..., se:cdpVersion: 158.0.8127.37, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 0fc58e52a847509a75c0bc0ee61364aa
+	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:84)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:228)
+	at com.automationexercise.bdd.BddWorld.until(BddWorld.java:116)
+	... 4 more
+]]></failure>
     <system-out><![CDATA[
 @kimlik-dogrulama @giris @negatif @kritik @AUTH-015
 &amp#27;[1mScenario:&amp#27;[22m AUTH-015 Kayitsiz e-posta ile giris                                           &amp#27;[90m# src/test/resources/features/01-kimlik-dogrulama/giris.feature:22&amp#27;[39m
   &amp#27;[32mâœ”&amp#27;[39m &amp#27;[32m&amp#27;[1mGiven &amp#27;[22mKullanici ana sayfayi acar&amp#27;[39m                                                    &amp#27;[90m# com.automationexercise.bdd.cucumber.CucumberSteps.adim01()&amp#27;[39m
-  &amp#27;[32mâœ”&amp#27;[39m &amp#27;[32m&amp#27;[1mAnd &amp#27;[22mKullanici Signup Login sayfasini acar&amp#27;[39m                                           &amp#27;[90m# com.automationexercise.bdd.cucumber.CucumberSteps.adim02()&amp#27;[39m
-  &amp#27;[32mâœ”&amp#27;[39m &amp#27;[32m&amp#27;[1mThen &amp#27;[22mGiris hata mesaji henuz gorunmez&amp#27;[39m                                               &amp#27;[90m# com.automationexercise.bdd.cucumber.CucumberSteps.adim17()&amp#27;[39m
-  &amp#27;[32mâœ”&amp#27;[39m &amp#27;[32m&amp#27;[1mWhen &amp#27;[22mKullanici kayitsiz bir e-posta ve &amp#27;[1m"Test@12345"&amp#27;[22m sifresiyle giris yapar&amp#27;[39m          &amp#27;[90m# com.automationexercise.bdd.cucumber.CucumberSteps.adim18(java.lang.String)&amp#27;[39m
-  &amp#27;[32mâœ”&amp#27;[39m &amp#27;[32m&amp#27;[1mThen &amp#27;[22mGiris reddedilir ve &amp#27;[1m"Your email or password is incorrect!"&amp#27;[22m hata mesaji gorunur&amp#27;[39m &amp#27;[90m# com.automationexercise.bdd.cucumber.CucumberSteps.adim16(java.lang.String)&amp#27;[39m
+  &amp#27;[31mâœ˜&amp#27;[39m &amp#27;[31m&amp#27;[1mAnd &amp#27;[22mKullanici Signup Login sayfasini acar&amp#27;[39m                                           &amp#27;[90m# com.automationexercise.bdd.cucumber.CucumberSteps.adim02()&amp#27;[39m
+        &amp#27;[31morg.openqa.selenium.TimeoutException: 10 saniye icinde kosul saglanmadi | URL: https://automationexercise.com/login | Sayfa basligi:  | ORTAM SORUNU: site 'heavy load' sayfasi donduruyor, test kodu degil&amp#27;[39m
+        &amp#27;[31m	at com.automationexercise.bdd.BddWorld.until(BddWorld.java:119)&amp#27;[39m
+        &amp#27;[31m	at com.automationexercise.bdd.BddWorld.visible(BddWorld.java:124)&amp#27;[39m
+        &amp#27;[31m	at com.automationexercise.bdd.BddWorld.assertLoginFormDisplayed(BddWorld.java:196)&amp#27;[39m
+        &amp#27;[31m	at com.automationexercise.bdd.cucumber.CucumberSteps.adim02(CucumberSteps.java:27)&amp#27;[39m
+        &amp#27;[31m	at âœ½.Kullanici Signup Login sayfasini acar(file:///C:/Users/furkan.topal/Desktop/ButunProjeler/3.2Hafta_Butun_Test_Senaryolari/cucumber/src/test/resources/features/01-kimlik-dogrulama/giris.feature:26)&amp#27;[39m
+        &amp#27;[31mCaused by: org.openqa.selenium.TimeoutException: Expected condition failed: waiting for visibility of element located by By.cssSelector: .login-form h2 (tried for 10 second(s) with 500 milliseconds interval)&amp#27;[39m
+        &amp#27;[31mBuild info: version: '4.25.0', revision: '8a8aea2337'&amp#27;[39m
+        &amp#27;[31mSystem info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '17.0.12'&amp#27;[39m
+        &amp#27;[31mDriver info: org.openqa.selenium.chrome.ChromeDriver&amp#27;[39m
+        &amp#27;[31mCapabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 158.0.8127.37, chrome: {chromedriverVersion: 158.0.8127.88 (0cefb18236a2..., userDataDir: C:\Users\FURKAN~1.TOP\AppDa...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:53556}, goog:processID: 13904, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:53556/devtoo..., se:cdpVersion: 158.0.8127.37, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}&amp#27;[39m
+        &amp#27;[31mSession ID: 0fc58e52a847509a75c0bc0ee61364aa&amp#27;[39m
+        &amp#27;[31m	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:84)&amp#27;[39m
+        &amp#27;[31m	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:228)&amp#27;[39m
+        &amp#27;[31m	at com.automationexercise.bdd.BddWorld.until(BddWorld.java:116)&amp#27;[39m
+        &amp#27;[31m	... 4 more&amp#27;[39m
+  &amp#27;[36mâ†·&amp#27;[39m &amp#27;[36m&amp#27;[1mThen &amp#27;[22mGiris hata mesaji henuz gorunmez&amp#27;[39m                                               &amp#27;[90m# com.automationexercise.bdd.cucumber.CucumberSteps.adim17()&amp#27;[39m
+  &amp#27;[36mâ†·&amp#27;[39m &amp#27;[36m&amp#27;[1mWhen &amp#27;[22mKullanici kayitsiz bir e-posta ve &amp#27;[1m"Test@12345"&amp#27;[22m sifresiyle giris yapar&amp#27;[39m          &amp#27;[90m# com.automationexercise.bdd.cucumber.CucumberSteps.adim18(java.lang.String)&amp#27;[39m
+  &amp#27;[36mâ†·&amp#27;[39m &amp#27;[36m&amp#27;[1mThen &amp#27;[22mGiris reddedilir ve &amp#27;[1m"Your email or password is incorrect!"&amp#27;[22m hata mesaji gorunur&amp#27;[39m &amp#27;[90m# com.automationexercise.bdd.cucumber.CucumberSteps.adim16(java.lang.String)&amp#27;[39m
 ]]></system-out>
-    <system-err><![CDATA[Kas 24, 2026 5:19:01 ÖS org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+    <system-err><![CDATA[Kas 26, 2026 9:21:53 ÖÖ org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
 WARNING: Unable to find CDP implementation matching 158
-Kas 24, 2026 5:19:01 ÖS org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+Kas 26, 2026 9:21:53 ÖÖ org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
 WARNING: Unable to find version of CDP to use for 158.0.8127.37. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.25.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+[BASARISIZ] BDD senaryosu: AUTH-015 Kayitsiz e-posta ile giris | URL: https://automationexercise.com/login
 ]]></system-err>
   </testcase>
-  <testcase name="runScenario[&quot;AUTH-001 Yeni kullanici ile basarili kayit&quot;, &quot;Kayit (Register)&quot;](8)" classname="com.automationexercise.bdd.cucumber.CucumberRunner" time="34.554">
+  <testcase name="runScenario[&quot;AUTH-001 Yeni kullanici ile basarili kayit&quot;, &quot;Kayit (Register)&quot;](8)" classname="com.automationexercise.bdd.cucumber.CucumberRunner" time="17.764">
     <system-out><![CDATA[
 @kimlik-dogrulama @kayit @pozitif @kritik @AUTH-001
 &amp#27;[1mScenario:&amp#27;[22m AUTH-001 Yeni kullanici ile basarili kayit                                             &amp#27;[90m# src/test/resources/features/01-kimlik-dogrulama/kayit.feature:6&amp#27;[39m
@@ -176,13 +315,13 @@ WARNING: Unable to find version of CDP to use for 158.0.8127.37. You may need to
   &amp#27;[32mâœ”&amp#27;[39m &amp#27;[32m&amp#27;[1mWhen &amp#27;[22mKullanici hesabini siler&amp#27;[39m                                                                &amp#27;[90m# com.automationexercise.bdd.cucumber.CucumberSteps.adim08()&amp#27;[39m
   &amp#27;[32mâœ”&amp#27;[39m &amp#27;[32m&amp#27;[1mThen &amp#27;[22mHesap silindi mesaji gorunur&amp#27;[39m                                                            &amp#27;[90m# com.automationexercise.bdd.cucumber.CucumberSteps.adim09()&amp#27;[39m
 ]]></system-out>
-    <system-err><![CDATA[Kas 24, 2026 5:19:21 ÖS org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+    <system-err><![CDATA[Kas 26, 2026 9:22:10 ÖÖ org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
 WARNING: Unable to find CDP implementation matching 158
-Kas 24, 2026 5:19:21 ÖS org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+Kas 26, 2026 9:22:10 ÖÖ org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
 WARNING: Unable to find version of CDP to use for 158.0.8127.37. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.25.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
 ]]></system-err>
   </testcase>
-  <testcase name="runScenario[&quot;AUTH-002 Kayitli e-posta ile tekrar kayit&quot;, &quot;Kayit (Register)&quot;](9)" classname="com.automationexercise.bdd.cucumber.CucumberRunner" time="59.504">
+  <testcase name="runScenario[&quot;AUTH-002 Kayitli e-posta ile tekrar kayit&quot;, &quot;Kayit (Register)&quot;](9)" classname="com.automationexercise.bdd.cucumber.CucumberRunner" time="27.146">
     <system-out><![CDATA[
 @kimlik-dogrulama @kayit @negatif @kritik @AUTH-002
 &amp#27;[1mScenario:&amp#27;[22m AUTH-002 Kayitli e-posta ile tekrar kayit                                    &amp#27;[90m# src/test/resources/features/01-kimlik-dogrulama/kayit.feature:20&amp#27;[39m
@@ -190,13 +329,13 @@ WARNING: Unable to find version of CDP to use for 158.0.8127.37. You may need to
   &amp#27;[32mâœ”&amp#27;[39m &amp#27;[32m&amp#27;[1mWhen &amp#27;[22mKullanici kayitli kullanicinin adi ve e-postasi ile tekrar kayit olmayi dener&amp#27;[39m &amp#27;[90m# com.automationexercise.bdd.cucumber.CucumberSteps.adim11()&amp#27;[39m
   &amp#27;[32mâœ”&amp#27;[39m &amp#27;[32m&amp#27;[1mThen &amp#27;[22mKayit reddedilir ve &amp#27;[1m"Email Address already exist!"&amp#27;[22m hata mesaji gorunur&amp#27;[39m        &amp#27;[90m# com.automationexercise.bdd.cucumber.CucumberSteps.adim12(java.lang.String)&amp#27;[39m
 ]]></system-out>
-    <system-err><![CDATA[Kas 24, 2026 5:19:55 ÖS org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+    <system-err><![CDATA[Kas 26, 2026 9:22:27 ÖÖ org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
 WARNING: Unable to find CDP implementation matching 158
-Kas 24, 2026 5:19:55 ÖS org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+Kas 26, 2026 9:22:27 ÖÖ org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
 WARNING: Unable to find version of CDP to use for 158.0.8127.37. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.25.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
 ]]></system-err>
   </testcase>
-  <testcase name="runScenario[&quot;PROD-003 Var olan urunu arama, buyuk ve kucuk harf&quot;, &quot;Urunler (Products): arama ve harf buyuklugu&quot;](10)" classname="com.automationexercise.bdd.cucumber.CucumberRunner" time="23.831">
+  <testcase name="runScenario[&quot;PROD-003 Var olan urunu arama, buyuk ve kucuk harf&quot;, &quot;Urunler (Products): arama ve harf buyuklugu&quot;](10)" classname="com.automationexercise.bdd.cucumber.CucumberRunner" time="9.173">
     <system-out><![CDATA[
 @urunler @arama @pozitif @esdeger-bolum @PROD-003 @PROD-004
 &amp#27;[1mScenario Outline:&amp#27;[22m PROD-003 Var olan urunu arama, buyuk ve kucuk harf   &amp#27;[90m# src/test/resources/features/02-urunler/urun-arama.feature:16&amp#27;[39m
@@ -205,13 +344,13 @@ WARNING: Unable to find version of CDP to use for 158.0.8127.37. You may need to
   &amp#27;[32mâœ”&amp#27;[39m &amp#27;[32m&amp#27;[1mWhen &amp#27;[22mKullanici &amp#27;[1m"jeans"&amp#27;[22m terimini arar ve sonuclari bekler&amp#27;[39m           &amp#27;[90m# com.automationexercise.bdd.cucumber.CucumberSteps.adim27(java.lang.String)&amp#27;[39m
   &amp#27;[32mâœ”&amp#27;[39m &amp#27;[32m&amp#27;[1mThen &amp#27;[22mArama sonuclari bos degildir ve hepsi &amp#27;[1m"jeans"&amp#27;[22m terimini icerir&amp#27;[39m &amp#27;[90m# com.automationexercise.bdd.cucumber.CucumberSteps.adim29(java.lang.String)&amp#27;[39m
 ]]></system-out>
-    <system-err><![CDATA[Kas 24, 2026 5:20:55 ÖS org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+    <system-err><![CDATA[Kas 26, 2026 9:22:55 ÖÖ org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
 WARNING: Unable to find CDP implementation matching 158
-Kas 24, 2026 5:20:55 ÖS org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+Kas 26, 2026 9:22:55 ÖÖ org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
 WARNING: Unable to find version of CDP to use for 158.0.8127.37. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.25.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
 ]]></system-err>
   </testcase>
-  <testcase name="runScenario[&quot;PROD-004 Var olan urunu arama, buyuk ve kucuk harf&quot;, &quot;Urunler (Products): arama ve harf buyuklugu&quot;](11)" classname="com.automationexercise.bdd.cucumber.CucumberRunner" time="29.894">
+  <testcase name="runScenario[&quot;PROD-004 Var olan urunu arama, buyuk ve kucuk harf&quot;, &quot;Urunler (Products): arama ve harf buyuklugu&quot;](11)" classname="com.automationexercise.bdd.cucumber.CucumberRunner" time="8.101">
     <system-out><![CDATA[
 @urunler @arama @pozitif @esdeger-bolum @PROD-003 @PROD-004
 &amp#27;[1mScenario Outline:&amp#27;[22m PROD-004 Var olan urunu arama, buyuk ve kucuk harf   &amp#27;[90m# src/test/resources/features/02-urunler/urun-arama.feature:17&amp#27;[39m
@@ -220,13 +359,13 @@ WARNING: Unable to find version of CDP to use for 158.0.8127.37. You may need to
   &amp#27;[32mâœ”&amp#27;[39m &amp#27;[32m&amp#27;[1mWhen &amp#27;[22mKullanici &amp#27;[1m"JEANS"&amp#27;[22m terimini arar ve sonuclari bekler&amp#27;[39m           &amp#27;[90m# com.automationexercise.bdd.cucumber.CucumberSteps.adim27(java.lang.String)&amp#27;[39m
   &amp#27;[32mâœ”&amp#27;[39m &amp#27;[32m&amp#27;[1mThen &amp#27;[22mArama sonuclari bos degildir ve hepsi &amp#27;[1m"JEANS"&amp#27;[22m terimini icerir&amp#27;[39m &amp#27;[90m# com.automationexercise.bdd.cucumber.CucumberSteps.adim29(java.lang.String)&amp#27;[39m
 ]]></system-out>
-    <system-err><![CDATA[Kas 24, 2026 5:21:19 ÖS org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+    <system-err><![CDATA[Kas 26, 2026 9:23:04 ÖÖ org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
 WARNING: Unable to find CDP implementation matching 158
-Kas 24, 2026 5:21:19 ÖS org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+Kas 26, 2026 9:23:04 ÖÖ org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
 WARNING: Unable to find version of CDP to use for 158.0.8127.37. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.25.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
 ]]></system-err>
   </testcase>
-  <testcase name="runScenario[&quot;PROD-004 Var olan urunu arama, buyuk ve kucuk harf&quot;, &quot;Urunler (Products): arama ve harf buyuklugu&quot;](12)" classname="com.automationexercise.bdd.cucumber.CucumberRunner" time="50.028">
+  <testcase name="runScenario[&quot;PROD-004 Var olan urunu arama, buyuk ve kucuk harf&quot;, &quot;Urunler (Products): arama ve harf buyuklugu&quot;](12)" classname="com.automationexercise.bdd.cucumber.CucumberRunner" time="9.565">
     <system-out><![CDATA[
 @urunler @arama @pozitif @esdeger-bolum @PROD-003 @PROD-004
 &amp#27;[1mScenario Outline:&amp#27;[22m PROD-004 Var olan urunu arama, buyuk ve kucuk harf   &amp#27;[90m# src/test/resources/features/02-urunler/urun-arama.feature:18&amp#27;[39m
@@ -235,13 +374,13 @@ WARNING: Unable to find version of CDP to use for 158.0.8127.37. You may need to
   &amp#27;[32mâœ”&amp#27;[39m &amp#27;[32m&amp#27;[1mWhen &amp#27;[22mKullanici &amp#27;[1m"JeAnS"&amp#27;[22m terimini arar ve sonuclari bekler&amp#27;[39m           &amp#27;[90m# com.automationexercise.bdd.cucumber.CucumberSteps.adim27(java.lang.String)&amp#27;[39m
   &amp#27;[32mâœ”&amp#27;[39m &amp#27;[32m&amp#27;[1mThen &amp#27;[22mArama sonuclari bos degildir ve hepsi &amp#27;[1m"JeAnS"&amp#27;[22m terimini icerir&amp#27;[39m &amp#27;[90m# com.automationexercise.bdd.cucumber.CucumberSteps.adim29(java.lang.String)&amp#27;[39m
 ]]></system-out>
-    <system-err><![CDATA[Kas 24, 2026 5:21:49 ÖS org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+    <system-err><![CDATA[Kas 26, 2026 9:23:12 ÖÖ org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
 WARNING: Unable to find CDP implementation matching 158
-Kas 24, 2026 5:21:49 ÖS org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+Kas 26, 2026 9:23:12 ÖÖ org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
 WARNING: Unable to find version of CDP to use for 158.0.8127.37. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.25.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
 ]]></system-err>
   </testcase>
-  <testcase name="runScenario[&quot;PROD-001 Tum urunlerin goruntulenmesi&quot;, &quot;Urunler (Products)&quot;](13)" classname="com.automationexercise.bdd.cucumber.CucumberRunner" time="43.625">
+  <testcase name="runScenario[&quot;PROD-001 Tum urunlerin goruntulenmesi&quot;, &quot;Urunler (Products)&quot;](13)" classname="com.automationexercise.bdd.cucumber.CucumberRunner" time="8.908">
     <system-out><![CDATA[
 @urunler @pozitif @kritik @PROD-001
 &amp#27;[1mScenario:&amp#27;[22m PROD-001 Tum urunlerin goruntulenmesi &amp#27;[90m# src/test/resources/features/02-urunler/urunler.feature:6&amp#27;[39m
@@ -250,13 +389,13 @@ WARNING: Unable to find version of CDP to use for 158.0.8127.37. You may need to
   &amp#27;[32mâœ”&amp#27;[39m &amp#27;[32m&amp#27;[1mThen &amp#27;[22mUrun listesi birden fazla urun icerir&amp#27;[39m  &amp#27;[90m# com.automationexercise.bdd.cucumber.CucumberSteps.adim25()&amp#27;[39m
   &amp#27;[32mâœ”&amp#27;[39m &amp#27;[32m&amp#27;[1mAnd &amp#27;[22mListede &amp#27;[1m"Blue Top"&amp#27;[22m urunu bulunur&amp#27;[39m        &amp#27;[90m# com.automationexercise.bdd.cucumber.CucumberSteps.adim26(java.lang.String)&amp#27;[39m
 ]]></system-out>
-    <system-err><![CDATA[Kas 24, 2026 5:22:39 ÖS org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+    <system-err><![CDATA[Kas 26, 2026 9:23:21 ÖÖ org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
 WARNING: Unable to find CDP implementation matching 158
-Kas 24, 2026 5:22:39 ÖS org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+Kas 26, 2026 9:23:21 ÖÖ org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
 WARNING: Unable to find version of CDP to use for 158.0.8127.37. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.25.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
 ]]></system-err>
   </testcase>
-  <testcase name="runScenario[&quot;PROD-006 Var olmayan urun arama&quot;, &quot;Urunler (Products)&quot;](14)" classname="com.automationexercise.bdd.cucumber.CucumberRunner" time="5.27">
+  <testcase name="runScenario[&quot;PROD-006 Var olmayan urun arama&quot;, &quot;Urunler (Products)&quot;](14)" classname="com.automationexercise.bdd.cucumber.CucumberRunner" time="8.276">
     <system-out><![CDATA[
 @urunler @negatif @sinir-deger @PROD-006
 &amp#27;[1mScenario:&amp#27;[22m PROD-006 Var olmayan urun arama                     &amp#27;[90m# src/test/resources/features/02-urunler/urunler.feature:15&amp#27;[39m
@@ -265,9 +404,9 @@ WARNING: Unable to find version of CDP to use for 158.0.8127.37. You may need to
   &amp#27;[32mâœ”&amp#27;[39m &amp#27;[32m&amp#27;[1mWhen &amp#27;[22mKullanici &amp#27;[1m"asdasd"&amp#27;[22m terimini arar ve sonuclari bekler&amp#27;[39m &amp#27;[90m# com.automationexercise.bdd.cucumber.CucumberSteps.adim27(java.lang.String)&amp#27;[39m
   &amp#27;[32mâœ”&amp#27;[39m &amp#27;[32m&amp#27;[1mThen &amp#27;[22mArama sonuc listesi bos olur&amp#27;[39m                         &amp#27;[90m# com.automationexercise.bdd.cucumber.CucumberSteps.adim28()&amp#27;[39m
 ]]></system-out>
-    <system-err><![CDATA[Kas 24, 2026 5:23:22 ÖS org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+    <system-err><![CDATA[Kas 26, 2026 9:23:30 ÖÖ org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
 WARNING: Unable to find CDP implementation matching 158
-Kas 24, 2026 5:23:22 ÖS org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+Kas 26, 2026 9:23:30 ÖÖ org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
 WARNING: Unable to find version of CDP to use for 158.0.8127.37. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.25.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
 ]]></system-err>
   </testcase>

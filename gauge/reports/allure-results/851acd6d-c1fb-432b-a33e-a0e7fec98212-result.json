@@ -1,0 +1,129 @@
+{
+  "uuid": "851acd6d-c1fb-432b-a33e-a0e7fec98212",
+  "historyId": "ee06b22582f22fa061c87e39a52edb24ac14158b4de9ee4cf163255189277aef",
+  "testCaseId": "ee06b22582f22fa061c87e39a52edb24ac14158b4de9ee4cf163255189277aef",
+  "fullName": "specs/03-sepet-ve-odeme/sepet-odeme:7",
+  "name": "CART-001 Urun listesinden sepete ekleme",
+  "links": [],
+  "labels": [
+    {
+      "name": "host",
+      "value": "N101146"
+    },
+    {
+      "name": "thread",
+      "value": "runner-0"
+    },
+    {
+      "name": "framework",
+      "value": "gauge"
+    },
+    {
+      "name": "suite",
+      "value": "Sepet ve Odeme"
+    },
+    {
+      "name": "parentSuite",
+      "value": "specs/03-sepet-ve-odeme"
+    },
+    {
+      "name": "package",
+      "value": "specs.03-sepet-ve-odeme.sepet-odeme"
+    },
+    {
+      "name": "tag",
+      "value": "sepet"
+    },
+    {
+      "name": "tag",
+      "value": "odeme"
+    },
+    {
+      "name": "tag",
+      "value": "pozitif"
+    },
+    {
+      "name": "tag",
+      "value": "CART-001"
+    },
+    {
+      "name": "feature",
+      "value": "Sepet ve Odeme"
+    }
+  ],
+  "status": "passed",
+  "start": 1795698889742,
+  "stop": 1795698893677,
+  "steps": [
+    {
+      "name": "Kullanici ana sayfayi acar",
+      "status": "passed",
+      "start": 1795698889742,
+      "stop": 1795698889788,
+      "steps": [
+        {
+          "name": "Ana sayfa acilir ve dogrulanir",
+          "status": "passed",
+          "start": 1795698889755,
+          "stop": 1795698889787
+        }
+      ]
+    },
+    {
+      "name": "Kullanici Products sayfasini acar",
+      "status": "passed",
+      "start": 1795698889788,
+      "stop": 1795698891714,
+      "steps": [
+        {
+          "name": "Products sayfasi acilir",
+          "status": "passed",
+          "start": 1795698889807,
+          "stop": 1795698891713
+        }
+      ]
+    },
+    {
+      "name": "Kullanici \u00601\u0060 numarali urunu sepete ekleyip sepete gider",
+      "status": "passed",
+      "start": 1795698891714,
+      "stop": 1795698893279,
+      "steps": [
+        {
+          "name": "\u00601\u0060 numarali urun sepete eklenir ve sepete gidilir",
+          "status": "passed",
+          "start": 1795698891719,
+          "stop": 1795698893277
+        }
+      ]
+    },
+    {
+      "name": "Sepette \u00601\u0060 urun satiri vardir",
+      "status": "passed",
+      "start": 1795698893280,
+      "stop": 1795698893298,
+      "steps": [
+        {
+          "name": "Sepet tablosunda \u00601\u0060 satir bulunur",
+          "status": "passed",
+          "start": 1795698893287,
+          "stop": 1795698893297
+        }
+      ]
+    },
+    {
+      "name": "\u00601\u0060 numarali urunun adi \u0060Blue Top\u0060 kategorisi \u0060Women \u0026gt; Tops\u0060 fiyati \u0060Rs. 500\u0060 adedi \u00601\u0060 toplami \u0060Rs. 500\u0060 olarak gorunur",
+      "status": "passed",
+      "start": 1795698893298,
+      "stop": 1795698893425,
+      "steps": [
+        {
+          "name": "\u00601\u0060 numarali urunun sepet satirinda ad \u0060Blue Top\u0060 kategori \u0060Women \u0026gt; Tops\u0060 fiyat \u0060Rs. 500\u0060 adet \u00601\u0060 ve toplam \u0060Rs. 500\u0060 degerleri vardir",
+          "status": "passed",
+          "start": 1795698893310,
+          "stop": 1795698893424
+        }
+      ]
+    }
+  ]
+}
