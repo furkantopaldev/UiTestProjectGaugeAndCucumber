@@ -1,0 +1,41 @@
+Products sayfasi: urun listesi ve arama.
+Locator sinifi (bdd/pages): ProductsPage. Bu dosyadaki adimlarin Java karsiliklari (bdd/gauge): NavigasyonAdimlari, MetinKutusuAdimlari, UrunListesiDogrulamalari.
+Bu dosyada 6 concept var. Concept basligi spec satiriyla ayni cumledir; spec'teki tirnakli degerler (ornek "asdasd") basliktaki &lt;parametre&gt; yerine gelir.
+Her concept'in altindaki yildizli satirlar, Java'da gercekten calisan adimlardir.
+
+# Kullanici Products sayfasini acar
+Ustteki menuden urunler sayfasi acilir ve "ALL PRODUCTS" basliginin gorundugu kontrol edilir.
+Spec dosyalari: sepet-odeme.spec, siparis-akisi.spec, urun-arama.spec, urunler.spec. Senaryolar: CART-001, CHK-001, CHK-002, E2E-001, PROD-001, PROD-003, PROD-004, PROD-006.
+
+* Products sayfasi acilir
+
+# Urun listesi birden fazla urun icerir
+Urun listesinin bos ya da tek urunlu olmadigi kontrol edilir (belirli bir sayi beklenmez, katalog degisebilir).
+Spec dosyalari: urunler.spec. Senaryolar: PROD-001.
+
+* Urun listesinde birden fazla urun bulunur
+
+# Listede <urun> urunu bulunur
+Bilinen bir urunun listede yer aldigi kontrol edilir.
+Spec dosyalari: urunler.spec. Senaryolar: PROD-001.
+
+* Urun listesinde <urun> urunu vardir
+
+# Kullanici <terim> terimini arar ve sonuclari bekler
+Arama kutusuna terim yazilir, arama butonuna basilir ve sonuc sayfasinin yuklenmesi beklenir.
+Spec dosyalari: urun-arama.spec, urunler.spec. Senaryolar: PROD-003, PROD-004, PROD-006.
+
+* Arama kutusuna <terim> yazilip arama yapilir
+
+# Arama sonuc listesi bos olur
+Var olmayan bir terim aratilinca hicbir urun listelenmez ve sayfa hata vermez.
+Spec dosyalari: urunler.spec. Senaryolar: PROD-006.
+
+* Arama sonuc listesi bostur
+
+# Arama sonuclari bos degildir ve hepsi <terim> terimini icerir
+Arama sonucunda en az bir urun listelenir ve listelenen her urunun adinda aranan terim gecer (harf buyuklugu onemsizdir).
+Spec dosyalari: urun-arama.spec. Senaryolar: PROD-003, PROD-004.
+
+* Arama sonuc listesi bos degildir
+* Sonuc listesindeki her urun <terim> terimini icerir

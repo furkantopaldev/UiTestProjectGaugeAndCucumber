@@ -1,0 +1,40 @@
+Sepete ekleme ve Cart sayfasi.
+Locator sinifi (bdd/pages): ProductsPage, CartPage. Bu dosyadaki adimlarin Java karsiliklari (bdd/gauge): ButonAdimlari, SepetDogrulamalari, MesajDogrulamalari, FormVeAdresDogrulamalari.
+Bu dosyada 6 concept var. Concept basligi spec satiriyla ayni cumledir; spec'teki tirnakli degerler (ornek "asdasd") basliktaki &lt;parametre&gt; yerine gelir.
+Her concept'in altindaki yildizli satirlar, Java'da gercekten calisan adimlardir.
+
+# Kullanici <id> numarali urunu sepete ekleyip sepete gider
+Urun kartinin uzerine gelinince cikan "Add to cart" butonuna basilir, "Added!" penceresindeki "View Cart" baglantisiyla sepete gidilir.
+Spec dosyalari: sepet-odeme.spec, siparis-akisi.spec. Senaryolar: CART-001, CHK-001, CHK-002, E2E-001.
+
+* <id> numarali urun sepete eklenir ve sepete gidilir
+
+# Sepette <adet> urun satiri vardir
+Sepet tablosundaki satir sayisi kontrol edilir.
+Spec dosyalari: sepet-odeme.spec, siparis-akisi.spec. Senaryolar: CART-001, CHK-001, E2E-001.
+
+* Sepet tablosunda <adet> satir bulunur
+
+# <id> numarali urunun adi <ad> kategorisi <kategori> fiyati <fiyat> adedi <adet> toplami <toplam> olarak gorunur
+Sepet satirinda urunun adi, kategorisi, birim fiyati, adedi ve satir toplami kontrol edilir.
+Spec dosyalari: sepet-odeme.spec, siparis-akisi.spec. Senaryolar: CART-001, CHK-001, E2E-001.
+
+* <id> numarali urunun sepet satirinda ad <ad> kategori <kategori> fiyat <fiyat> adet <adet> ve toplam <toplam> degerleri vardir
+
+# Kullanici misafir olarak odemeye gecmeyi dener
+Giris yapmamis (misafir) kullanici sepet sayfasinda "Proceed To Checkout" butonuna basar.
+Spec dosyalari: sepet-odeme.spec. Senaryolar: CHK-002.
+
+* Proceed To Checkout butonuna misafir olarak basilir
+
+# Odeme icin giris uyarisi gorunur
+Misafir odemeye gecemez; "Register / Login account to proceed on checkout" uyarisi ve giris baglantisi gorunur.
+Spec dosyalari: sepet-odeme.spec. Senaryolar: CHK-002.
+
+* Misafire giris ya da kayit uyarisi gorunur
+
+# Kullanici sepet sayfasinda kalir
+Misafir odeme sayfasina gecemedigi icin sepet sayfasinda kalir.
+Spec dosyalari: sepet-odeme.spec. Senaryolar: CHK-002.
+
+* Sepet sayfasinda kalinir

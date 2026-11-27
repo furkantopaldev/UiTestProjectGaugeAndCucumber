@@ -1,0 +1,30 @@
+Sayfalar arasi hazirlik akislari: kullanici kaydetme ve oturum durumu.
+Locator sinifi (bdd/pages): birden fazla sayfa. Bu dosyadaki adimlarin Java karsiliklari (bdd/gauge): NavigasyonAdimlari, MetinKutusuAdimlari, BaslikDogrulamalari, ButonAdimlari, MenuDogrulamalari.
+Bu dosyada 3 concept var. Concept basligi spec satiriyla ayni cumledir; spec'teki tirnakli degerler (ornek "asdasd") basliktaki &lt;parametre&gt; yerine gelir.
+Her concept'in altindaki yildizli satirlar, Java'da gercekten calisan adimlardir.
+
+# Yeni bir kullanici kaydedilir
+Sifirdan yeni bir kullanici olusturulur: Signup, hesap bilgileri formu, hesabi olusturma ve ana sayfaya donus. Sonunda kullanici giris yapmis halde ana sayfadadir. Bircok senaryonun hazirlik adimidir. Test bitince hesap otomatik silinir.
+Spec dosyalari: cikis.spec, giris.spec, kayit.spec, siparis-akisi.spec. Senaryolar: AUTH-002, AUTH-013, AUTH-014, AUTH-019, CHK-001, E2E-001.
+
+* Ana sayfa acilir ve dogrulanir
+* Signup Login sayfasi acilir
+* Kayit formuna "benzersiz bir ad" adi ve "benzersiz bir e-posta" e-postasi yazilip Signup butonuna basilir
+* Hesap bilgileri formu doldurulup Create Account butonuna basilir
+* Hesap olusturuldu basligi "Account Created!" olarak gorunur
+* Continue butonuna basilir
+* Menudeki kullanici adi kayit adiyla ayni gorunur
+
+# Sistemde kayitli bir kullanici vardir ve oturum kapalidir
+Senaryonun baslangic durumu: sistemde kayitli bir kullanici var ama oturumu kapali. Once kullanici kaydedilir, sonra cikis yapilir.
+Spec dosyalari: giris.spec, kayit.spec, siparis-akisi.spec. Senaryolar: AUTH-002, AUTH-013, AUTH-014, CHK-001, E2E-001.
+
+* Yeni bir kullanici kaydedilir
+* Logout baglantisina basilir
+* Menude Signup Login baglantisi gorunur
+
+# Sistemde kayitli bir kullanici vardir ve giris yapmistir
+Senaryonun baslangic durumu: sistemde kayitli bir kullanici var ve oturumu acik.
+Spec dosyalari: cikis.spec. Senaryolar: AUTH-019.
+
+* Yeni bir kullanici kaydedilir

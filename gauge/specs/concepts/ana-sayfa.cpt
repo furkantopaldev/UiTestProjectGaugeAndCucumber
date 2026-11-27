@@ -1,0 +1,33 @@
+Ana sayfa ve ust menu.
+Locator sinifi (bdd/pages): HomePage, Header. Bu dosyadaki adimlarin Java karsiliklari (bdd/gauge): NavigasyonAdimlari, MenuDogrulamalari.
+Bu dosyada 4 concept var. Concept basligi spec satiriyla ayni cumledir; spec'teki tirnakli degerler (ornek "asdasd") basliktaki &lt;parametre&gt; yerine gelir.
+Her concept'in altindaki yildizli satirlar, Java'da gercekten calisan adimlardir.
+
+# Kullanici ana sayfayi acar
+Tarayici acilir ve test sitesinin ana sayfasi yuklenir. Hemen her senaryonun ilk adimidir.
+Spec dosyalari: giris-bos-alanlar.spec, giris.spec, kayit.spec, sepet-odeme.spec, urun-arama.spec, urunler.spec. Senaryolar: 11 case'te kullanilir (ornek: AUTH-001, AUTH-015, AUTH-016, AUTH-017, AUTH-018 ve digerleri).
+
+* Ana sayfa acilir ve dogrulanir
+
+# Menude giris yapan kullanicinin adi gorunur
+Giris yapmis kullanicinin adi ustteki menude "Logged in as" yazisiyla birlikte gosterilir ve kayit sirasinda girilen adla ayni olmalidir.
+Spec dosyalari: kayit.spec. Senaryolar: AUTH-001.
+
+* Menudeki kullanici adi kayit adiyla ayni gorunur
+
+# Kullanici ana sayfada giris yapmis olarak gorunur
+Basarili giristen sonra menude kullanicinin adi ve Logout baglantisi gorunur.
+Spec dosyalari: giris.spec, siparis-akisi.spec. Senaryolar: AUTH-013, CHK-001, E2E-001.
+
+* Menudeki kullanici adi kayit adiyla ayni gorunur
+* Menude Logout baglantisi gorunur
+
+# Cikis sonrasi giris izi kalmaz
+Cikis yapildiktan sonra menude giris izi kalmadigi, ana sayfaya gidilince de oturumun kapali oldugu kontrol edilir.
+Spec dosyalari: cikis.spec. Senaryolar: AUTH-019.
+
+* Menude Signup Login baglantisi gorunur
+* Menude Logged in as yazisi gorunmez
+* Ana sayfaya gidilir
+* Menude Signup Login baglantisi gorunur
+* Kullanici giris yapmamis durumdadir

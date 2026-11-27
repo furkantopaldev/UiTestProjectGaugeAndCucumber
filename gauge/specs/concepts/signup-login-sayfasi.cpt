@@ -1,0 +1,86 @@
+Signup / Login sayfasi: kayit ve giris formlari.
+Locator sinifi (bdd/pages): LoginPage. Bu dosyadaki adimlarin Java karsiliklari (bdd/gauge): NavigasyonAdimlari, MetinKutusuAdimlari, MesajDogrulamalari, FormVeAdresDogrulamalari, ButonAdimlari.
+Bu dosyada 12 concept var. Concept basligi spec satiriyla ayni cumledir; spec'teki tirnakli degerler (ornek "asdasd") basliktaki &lt;parametre&gt; yerine gelir.
+Her concept'in altindaki yildizli satirlar, Java'da gercekten calisan adimlardir.
+
+# Kullanici Signup Login sayfasini acar
+Ustteki menuden giris ve kayit sayfasi acilir. Sayfada solda giris (Login to your account), sagda yeni kayit (New User Signup!) bolumu bulunur.
+Spec dosyalari: giris-bos-alanlar.spec, giris.spec, kayit.spec. Senaryolar: AUTH-001, AUTH-015, AUTH-016, AUTH-017, AUTH-018.
+
+* Signup Login sayfasi acilir
+
+# Kullanici <ad> adi ve <eposta> e-postasi ile kayit formunu baslatir
+Giris sayfasinin sag tarafindaki yeni kayit bolumune ad ve e-posta yazilir ve Signup butonuna basilir.
+Spec dosyalari: kayit.spec. Senaryolar: AUTH-001.
+
+* Kayit formuna <ad> adi ve <eposta> e-postasi yazilip Signup butonuna basilir
+
+# Kullanici kayitli kullanicinin adi ve e-postasi ile tekrar kayit olmayi dener
+Daha once kayit olmus kullanicinin adi ve e-postasi, yeni kayit bolumune yazilir ve Signup butonuna basilir.
+Spec dosyalari: kayit.spec. Senaryolar: AUTH-002.
+
+* Kayitli kullanicinin adi ve e-postasi kayit formuna yazilip Signup butonuna basilir
+
+# Kayit reddedilir ve <mesaj> hata mesaji gorunur
+Kayit reddedilir: hesap bilgileri formu acilmaz, sayfada hata mesaji gorunur ve kullanici giris sayfasinda kalir.
+Spec dosyalari: kayit.spec. Senaryolar: AUTH-002.
+
+* Kayit hata mesaji <mesaj> olarak gorunur
+* Login sayfasinda giris formu gorunur
+
+# Kullanici kayitli e-posta ve sifresiyle giris yapar
+Kayitli kullanici, kayit olurken kullandigi e-posta ve sifreyle giris yapar.
+Spec dosyalari: giris.spec, siparis-akisi.spec. Senaryolar: AUTH-013, CHK-001, E2E-001.
+
+* Signup Login sayfasi acilir
+* Kayitli e-posta ve sifre yazilip Login butonuna basilir
+
+# Kullanici kayitli e-posta ve <sifre> sifresiyle giris yapar
+Kayitli e-posta ile, ama kayitli olmayan bir sifreyle giris denenir.
+Spec dosyalari: giris.spec. Senaryolar: AUTH-014.
+
+* Signup Login sayfasi acilir
+* Kayitli e-posta ve <sifre> sifresi yazilip Login butonuna basilir
+
+# Giris reddedilir ve <mesaj> hata mesaji gorunur
+Giris basarisiz olur: hata mesaji gosterilir ve oturum acilmaz.
+Spec dosyalari: giris.spec. Senaryolar: AUTH-014, AUTH-015.
+
+* Giris hata mesaji <mesaj> olarak gorunur
+* Login sayfasinda kalinir
+* Kullanici giris yapmamis durumdadir
+
+# Giris hata mesaji henuz gorunmez
+Giris denenmeden once ekranda hata mesaji olmadigi kontrol edilir ("once yoktu, sonra cikti" kaniti).
+Spec dosyalari: giris.spec. Senaryolar: AUTH-015.
+
+* Giris hata mesaji gorunmez
+
+# Kullanici kayitsiz bir e-posta ve <sifre> sifresiyle giris yapar
+Sistemde kayitli olmayan bir e-posta ve verilen sifreyle giris denenir.
+Spec dosyalari: giris.spec. Senaryolar: AUTH-015.
+
+* Signup Login sayfasi acilir
+* Kayitsiz e-posta ve <sifre> sifresi yazilip Login butonuna basilir
+
+# Kullanici giris formunu <eposta> e-postasi ve <sifre> sifresiyle gondermeyi dener
+Giris formu verilen degerlerle doldurulup gonderilir. Deger "(bos)" ise o alan bos birakilir. Giris sayfasi onceden acik olmalidir.
+Spec dosyalari: giris-bos-alanlar.spec. Senaryolar: AUTH-016, AUTH-017, AUTH-018.
+
+* Giris formuna <eposta> e-postasi ve <sifre> sifresi yazilip Login butonuna basilir; bos verilen alan bos birakilir
+
+# Giris formu gonderilmez ve e-posta alani <eposta_eksik> sifre alani <sifre_eksik> olarak isaretlenir
+Bos alan nedeniyle tarayici formu gondermez: bos birakilan alan zorunlu alan uyarisi verir, sayfa degismez ve sunucudan hata mesaji gelmez. Durumlar evet ya da hayir olarak verilir.
+Spec dosyalari: giris-bos-alanlar.spec. Senaryolar: AUTH-016, AUTH-017, AUTH-018.
+
+* E-posta alani zorunlu alan durumu <eposta_eksik> olur
+* Sifre alani zorunlu alan durumu <sifre_eksik> olur
+* Login sayfasinda kalinir
+* Giris hata mesaji gorunmez
+
+# Kullanici oturumu kapatir
+Giris yapmis kullanici menuden cikis yapar ve giris sayfasina doner.
+Spec dosyalari: cikis.spec. Senaryolar: AUTH-019.
+
+* Logout baglantisina basilir
+* Login sayfasinda giris formu gorunur

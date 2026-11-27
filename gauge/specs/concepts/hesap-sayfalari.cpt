@@ -1,0 +1,34 @@
+Hesap bilgileri, hesap olusturuldu ve hesap silindi sayfalari.
+Locator sinifi (bdd/pages): SignupPage, AccountCreatedPage, AccountDeletedPage. Bu dosyadaki adimlarin Java karsiliklari (bdd/gauge): MetinKutusuAdimlari, BaslikDogrulamalari, ButonAdimlari.
+Bu dosyada 5 concept var. Concept basligi spec satiriyla ayni cumledir; spec'teki tirnakli degerler (ornek "asdasd") basliktaki &lt;parametre&gt; yerine gelir.
+Her concept'in altindaki yildizli satirlar, Java'da gercekten calisan adimlardir.
+
+# Hesap bilgileri formu doldurulup hesap olusturulur
+Hesap bilgileri formundaki butun zorunlu alanlar gecerli degerlerle doldurulur ve Create Account butonuna basilir.
+Spec dosyalari: kayit.spec. Senaryolar: AUTH-001.
+
+* Hesap bilgileri formu doldurulup Create Account butonuna basilir
+
+# Hesap olusturuldu mesaji gorunur
+Hesap basariyla olusunca "ACCOUNT CREATED!" sayfasi gorunur.
+Spec dosyalari: kayit.spec. Senaryolar: AUTH-001.
+
+* Hesap olusturuldu basligi "Account Created!" olarak gorunur
+
+# Kullanici Continue butonuna basar
+Hesap olusturuldu sayfasindan ana sayfaya donulur ve kullanici giris yapmis olur.
+Spec dosyalari: kayit.spec. Senaryolar: AUTH-001.
+
+* Continue butonuna basilir
+
+# Kullanici hesabini siler
+Test hesabi menudeki "Delete Account" baglantisiyla silinir (sitede cop veri birakmamak icin).
+Spec dosyalari: kayit.spec. Senaryolar: AUTH-001.
+
+* Hesap silinir
+
+# Hesap silindi mesaji gorunur
+Hesap silinince "ACCOUNT DELETED!" sayfasi gorunur.
+Spec dosyalari: kayit.spec. Senaryolar: AUTH-001.
+
+* Hesap silindi basligi "Account Deleted!" olarak gorunur
